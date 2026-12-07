@@ -1,0 +1,37 @@
+# 운영 설정
+# 수집·필터는 GitHub Actions(무료), 요약·발간은 Claude 예약 작업(Pro 플랜 사용량)이 담당 — API 키 불필요
+
+collect:
+  source: auto             # auto(OPENALEX_API_KEY 있으면 OpenAlex, 없거나 실패 시 Crossref) | openalex | crossref | both
+  lookback_days: 14        # 최근 N일 등록분 조회 (이미 본 논문은 state/seen_ids.txt로 제외)
+  per_page: 200
+  max_pages: 15
+  mailto: ""               # 환경변수 OPENALEX_MAILTO 우선
+  max_preprints: 10        # 하루 프리프린트 상한
+  min_total_score: 2.0
+
+publish:
+  max_detailed: 30         # 하루 상세 요약 상한 (실측 평균 10.5편, 최대 24편 → 대부분 전편 요약)
+  featured: 5              # 웹·메일 상단 "정독 추천" 편수
+  max_authors: 10
+
+trends:
+  weeks_chart: 16          # 주간 추이 차트 기간
+  recent_weeks: 4          # 부상 키워드: 최근 구간
+  baseline_weeks: 12       # 부상 키워드: 비교 구간
+  top_n: 15
+  ignore_terms: [china, korea, seoul, beijing, east asia, deposition]
+  synonyms:
+    ai: artificial intelligence
+    nox: no2
+    nitrogen dioxide: no2
+    o3: ozone
+    particulate matter: pm2.5
+    voc: volatile organic compound
+    soa: secondary organic aerosol
+    pmf: source apportionment
+    positive matrix factorization: source apportionment
+    xgboost: gradient boosting
+    lightgbm: gradient boosting
+    random forest: tree ensemble (rf/gbm)
+    gradient boosting: tree ensemble (rf/gbm)

@@ -1,0 +1,82 @@
+# 원문(Full text) 접근 설정
+# ─────────────────────────────────────────────────────────────────────────────
+# 원칙
+#  - 모든 논문은 DOI 링크를 항상 표기 (https://doi.org/...)
+#  - 무료 공개본(OA)이 있으면 PDF 링크를 함께 표기
+#  - 유료 구독·회원가입 사이트는 "공식 API 키" 또는 "기관 프록시"로만 연동
+#    (아이디/비밀번호 자동 로그인, 약관 자동 동의, 웹 스크래핑은 사용하지 않음)
+#  - 키·토큰은 GitHub Secrets/Variables에만 저장 (이 파일에는 이름만 기재)
+#  - 키가 등록되지 않은 항목은 자동으로 건너뜀 → 나중에 키만 추가하면 활성화
+#
+# 각 항목
+#  enabled : true여도 env의 값이 비어 있으면 동작하지 않음
+#  env     : 필요한 환경변수 이름 (GitHub Secrets/Variables에 같은 이름으로 등록)
+#  doi_prefixes : 해당 출판사 DOI 접두어 (이 접두어 논문에만 적용)
+#  provides: abstract(초록 보강 → 필터·요약 정확도 향상) | fulltext(PDF 다운로드) | link(열람 링크)
+
+# 1) 무료 공개본 탐색 (키 불필요, 이메일만 필요)
+unpaywall:
+  enabled: true
+  env: [UNPAYWALL_EMAIL]          # 비어 있으면 OPENALEX_MAILTO 사용
+  provides: [link, fulltext]
+  note: OA PDF 위치를 찾아 '🔓 OA PDF' 링크로 표기
+
+# 2) 기관 구독 프록시 (학교 도서관 EZproxy 등)
+#    예) https://libproxy.OOO.ac.kr/_Lib_Proxy_Url/   또는  https://ezproxy.OOO.ac.kr/login?url=
+#    DOI 링크 앞에 붙여 '🏛️ 기관 구독' 링크 생성 → 클릭 시 학교 계정 로그인 후 원문 열람
+institution_proxy:
+  enabled: true
+  env: [INSTITUTION_PROXY_PREFIX]
+  provides: [link]
+
+# 3) 출판사 공식 API (기관 구독 + 개발자 키 발급 필요) — 추후 키 발급 후 활성화
+publishers:
+  elsevier:
+    enabled: true
+    env: [ELSEVIER_API_KEY]          # dev.elsevier.com 에서 발급
+    optional_env: [ELSEVIER_INSTTOKEN]  # 캠퍼스 밖(GitHub 서버)에서 구독 권한 인증 시 필요 (도서관 문의)
+    doi_prefixes: ["10.1016/"]
+    provides: [abstract, fulltext]
+    journals: [Atmos. Environ., Atmos. Res., Environ. Pollut., J. Clean. Prod., J. Hazard. Mater., ACCR]
+    note: Elsevier 초록은 공개 메타데이터에 거의 없음 → 이 키가 있으면 필터·요약 품질이 가장 크게 개선됨
+
+  springer_nature:
+    enabled: true
+    env: [SPRINGER_API_KEY]          # dev.springernature.com 에서 무료 발급
+    doi_prefixes: ["10.1038/", "10.1007/"]
+    provides: [abstract]
+    journals: [npj CAS, JMCWM]
+
+  wiley:
+    enabled: true
+    env: [WILEY_TDM_TOKEN]           # Wiley TDM(Text & Data Mining) 토큰, 기관 구독 필요
+    doi_prefixes: ["10.1002/", "10.1029/", "10.1111/"]
+    provides: [fulltext]
+    note: 현 화이트리스트에는 없음. AGU 학술지(JGR, GRL) 추가 시 사용
+
+  acs:
+    enabled: false
+    env: []
+    doi_prefixes: ["10.1021/"]
+    provides: [link]
+    note: 공개 API 없음 → 기관 프록시 링크로 열람 (ES&T)
+
+  ams:
+    enabled: false
+    env: []
+    doi_prefixes: ["10.1175/"]
+    provides: [link]
+    note: 공개 API 없음 → 기관 프록시 링크로 열람 (JAS)
+
+# 4) 기타 회원제 사이트 (향후 추가용 템플릿)
+#    공식 API/RSS가 있는 경우에만 추가하세요. 형식 예:
+# custom:
+#   - name: 국립환경과학원 보고서
+#     enabled: false
+#     env: [NIER_API_KEY]
+#     url_template: "https://example.go.kr/api/reports?key={NIER_API_KEY}&from={from}"
+#     provides: [link]
+custom: []
+
+# 다운로드 저장 위치 (로컬 실행 전용, Git에는 올리지 않음)
+download_dir: downloads

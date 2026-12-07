@@ -1,0 +1,93 @@
+# 키워드 필터 규칙
+# 각 트랙의 용어는 제목·초록·키워드에서 대소문자 무시로 매칭 (단어 경계 기준)
+# 점수 = 제목 매칭 × title_weight + 초록 매칭 × 1 (용어별 weight 곱)
+# 자유롭게 추가/삭제하세요. 정규식 사용 가능 (예: "pm ?2\\.5")
+
+title_weight: 3
+
+tracks:
+  # ── 트랙 1: 대기환경 핵심 (본인 연구 분야) ─────────────────────
+  atmos:
+    label: 대기환경
+    min_score: 2          # 이 점수 이상이면 대기환경 논문으로 분류
+    terms:
+      # 오염물질·성분
+      - {t: "air pollut\\w*", w: 1.5, anchor: true}
+      - {t: "air quality", w: 1.5, anchor: true}
+      - {t: "particulate matter", w: 1.5, anchor: true}
+      - {t: "pm ?2\\.5|pm ?10|pm ?1\\b", w: 1.5, anchor: true}
+      - {t: "aerosols?", w: 1.2, anchor: true}
+      - {t: "secondary organic aerosols?|\\bsoa\\b", w: 1.5, anchor: true}
+      - {t: "ozone|\\bo3\\b", w: 1.2, anchor: true}
+      - {t: "nitrogen dioxide|\\bno2\\b|\\bnox\\b", w: 1.2, anchor: true}
+      - {t: "sulfur dioxide|\\bso2\\b", w: 1.0, anchor: true}
+      - {t: "ammonia|\\bnh3\\b", w: 1.0}
+      - {t: "volatile organic compounds?|\\bvocs?\\b", w: 1.2, anchor: true}
+      - {t: "black carbon|brown carbon|elemental carbon", w: 1.2, anchor: true}
+      - {t: "haze|smog", w: 1.0, anchor: true}
+      - {t: "dust storms?|asian dust|mineral dust", w: 1.0, anchor: true}
+      - {t: "ultrafine particles?|new particle formation", w: 1.2, anchor: true}
+      - {t: "methane|\\bch4\\b", w: 0.8}
+      - {t: "greenhouse gas(es)?|\\bghg\\b", w: 0.8}
+      # 배출·발생원
+      - {t: "emission inventor\\w*", w: 1.5, anchor: true}
+      - {t: "source apportionment|positive matrix factorization|\\bpmf\\b", w: 1.5, anchor: true}
+      - {t: "vehicle emissions?|traffic emissions?|ship(ping)? emissions?", w: 1.0, anchor: true}
+      - {t: "biomass burning|wildfire smoke|open burning", w: 1.0, anchor: true}
+      - {t: "incinerat\\w*", w: 0.8}
+      # 모델·관측
+      - {t: "chemical transport model|\\bcmaq\\b|wrf-chem|geos-chem|camx", w: 1.5, anchor: true}
+      - {t: "air quality (model|forecast)\\w*", w: 1.5, anchor: true}
+      - {t: "aerosol optical depth|\\baod\\b", w: 1.2, anchor: true}
+      - {t: "tropomi|\\bomi\\b|\\bgems\\b|satellite retriev\\w*", w: 1.0, anchor: true}
+      - {t: "planetary boundary layer|\\bpbl\\b", w: 0.8}
+      - {t: "lidar|ceilometer", w: 0.6}
+      - {t: "atmospheric chemistry|atmospheric oxidation", w: 1.2, anchor: true}
+      - {t: "photochemi\\w*", w: 0.8}
+      - {t: "deposition", w: 0.5}
+      # 영향
+      - {t: "health (impact|effect|risk)s?|premature mortality|exposure assessment", w: 0.8}
+      - {t: "(east asia|korea|seoul|china|beijing)\\b", w: 0.3}
+
+  # ── 트랙 2: AI·데이터과학 기법 (벤치마킹용) ────────────────────
+  ai:
+    label: AI 기법
+    min_score: 2
+    terms:
+      - {t: "machine learning", w: 1.5}
+      - {t: "deep learning", w: 1.5}
+      - {t: "artificial intelligence|\\bai\\b", w: 1.5}
+      - {t: "neural networks?|\\bann\\b|\\bdnn\\b", w: 1.2}
+      - {t: "convolutional|\\bcnn\\b|u-net", w: 1.2}
+      - {t: "lstm|\\bgru\\b|recurrent neural", w: 1.2}
+      - {t: "transformers?|attention mechanism", w: 1.0}
+      - {t: "graph neural|\\bgnn\\b", w: 1.2}
+      - {t: "random forests?|xgboost|lightgbm|gradient boost\\w*", w: 1.0}
+      - {t: "support vector", w: 0.8}
+      - {t: "explainable|interpretab\\w*|\\bshap\\b", w: 1.0}
+      - {t: "physics-informed|physics-guided|hybrid model\\w*", w: 1.2}
+      - {t: "emulat(or|ion)s?|surrogate model\\w*", w: 1.0}
+      - {t: "foundation models?|large language models?|\\bllms?\\b", w: 1.5}
+      - {t: "data-driven", w: 0.8}
+      - {t: "super-resolution|downscal\\w*", w: 0.6}
+      - {t: "data fusion|data assimilation", w: 0.6}
+      - {t: "reinforcement learning|generative|diffusion model|\\bgan\\b", w: 1.0}
+
+# 분류 규칙 (filtering.py)
+#  - atmos ≥ min & ai ≥ min  → "AI×대기환경"   (최우선)
+#  - atmos ≥ min              → "대기환경"
+#  - ai ≥ min                 → "AI×환경(벤치마킹)"
+#  - 그 외                     → 제외
+
+# 엄격 모드: journals.yaml에서 strict: true 인 학술지(범위가 넓은 환경 학술지)에 적용
+#  - 대기환경: anchor(핵심 대기 용어) 1개 이상 필수 + 점수 기준 상향
+#  - AI: 점수 기준 상향 (제목에 명시적 AI 용어가 있어야 통과하는 수준)
+strict:
+  atmos_min: 3
+  ai_min: 4
+  require_anchor: true
+
+# 제외 규칙: 제목에 아래 표현이 있으면 제외
+exclude_title:
+  - "^(corrigendum|erratum|retraction|correction to|editorial board|retracted)"
+  - "^(graphical abstract|issue information|table of contents)"

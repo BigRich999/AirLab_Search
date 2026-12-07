@@ -1,0 +1,124 @@
+# 수집 대상 학술지 화이트리스트
+# - issn: OpenAlex 필터에 사용 (print / electronic 중 하나만 맞아도 수집됨)
+# - jif: 2025 JIF (2026.6 JCR 발표). 매년 7월 JCR로 갱신 권장
+# - weight: 정렬 시 가산점 (0~1). 관련도가 같을 때 우선순위 결정용
+# - oa: 완전 오픈액세스 학술지 (기관 구독 링크 생략, 무료 열람 표기)
+# - strict: 범위가 넓은 학술지 → 엄격 필터 (keywords.yaml의 strict 참조)
+# - note: 예외 사유 등 메모
+# 모든 학술지는 "키워드 필터 후 수신" 원칙 적용
+
+journals:
+  - name: Environmental Science & Technology
+    abbr: ES&T
+    strict: true
+    publisher: ACS
+    issn: [0013-936X, 1520-5851]
+    jif: 12.2
+    weight: 0.6
+    note: JIF는 2차 출처 값, JCR 확인 필요
+
+  - name: npj Climate and Atmospheric Science
+    abbr: npj CAS
+    oa: true            # 완전 오픈액세스 → 항상 무료 열람
+    publisher: Springer Nature
+    issn: [2397-3722]
+    jif: 9.6
+    weight: 1.0
+
+  - name: Environmental Pollution
+    abbr: Environ. Pollut.
+    strict: true
+    publisher: Elsevier
+    issn: [0269-7491, 1873-6424]
+    jif: 7.2
+    weight: 0.5
+
+  - name: Atmospheric Chemistry and Physics
+    abbr: ACP
+    oa: true            # 완전 오픈액세스 → 항상 무료 열람
+    publisher: Copernicus (EGU)
+    issn: [1680-7316, 1680-7324]
+    jif: 5.7
+    weight: 1.0
+
+  - name: Advances in Climate Change Research
+    abbr: ACCR
+    oa: true            # 완전 오픈액세스 → 항상 무료 열람
+    strict: true
+    publisher: KeAi
+    issn: [1674-9278]
+    jif: 5.6
+    weight: 0.5
+
+  - name: Atmospheric Research
+    abbr: Atmos. Res.
+    publisher: Elsevier
+    issn: [0169-8095, 1873-2895]
+    jif: 4.5
+    weight: 0.8
+
+  - name: Atmospheric Environment
+    abbr: Atmos. Environ.
+    publisher: Elsevier
+    issn: [1352-2310, 1873-2844]
+    jif: 3.8
+    weight: 0.9
+    note: JIF 출처별 상이, JCR 확인 필요
+
+  - name: Atmospheric Measurement Techniques
+    abbr: AMT
+    oa: true            # 완전 오픈액세스 → 항상 무료 열람
+    publisher: Copernicus (EGU)
+    issn: [1867-1381, 1867-8548]
+    jif: 3.7
+    weight: 0.8
+
+  - name: Journal of the Atmospheric Sciences
+    abbr: JAS
+    publisher: AMS
+    issn: [0022-4928, 1520-0469]
+    jif: 3.3
+    weight: 0.6
+    note: IF 3.0 경계 — 분야 핵심 예외로 고정
+
+  - name: Journal of Cleaner Production
+    abbr: J. Clean. Prod.
+    strict: true
+    publisher: Elsevier
+    issn: [0959-6526, 1879-1786]
+    jif: 10.7
+    weight: 0.3
+
+  - name: Journal of Hazardous Materials
+    abbr: J. Hazard. Mater.
+    strict: true
+    publisher: Elsevier
+    issn: [0304-3894, 1873-3336]
+    jif: 10.6
+    weight: 0.3
+
+  - name: Environmental Engineering Research
+    abbr: EER
+    oa: true            # 완전 오픈액세스 → 항상 무료 열람
+    strict: true
+    publisher: KSEE (대한환경공학회)
+    issn: [1226-1025, 2005-968X]
+    jif: 3.6
+    weight: 0.4
+    note: 국내 학회 예외 (JCR Q3)
+
+  - name: Journal of Material Cycles and Waste Management
+    abbr: JMCWM
+    strict: true
+    publisher: Springer
+    issn: [1438-4957, 1611-8227]
+    jif: 3.8
+    weight: 0.3
+    note: 국내 학회 연계 예외
+
+# 프리프린트 (IF 조건 미적용, 동향 파악용 — 다이제스트에 별도 섹션으로 표시)
+preprints:
+  arxiv:
+    enabled: true
+    categories: [physics.ao-ph]
+    max_results: 100

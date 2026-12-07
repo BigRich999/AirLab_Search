@@ -1,0 +1,94 @@
+# 매일 발간 런북 (자동 실행용)
+
+이 파일은 **매일 23:00 KST(실제 시작 22:57)** Claude 예약 작업이 따르는 절차입니다.
+역할 분담: **수집·필터·서지·링크 = GitHub Actions(무료, 22:07)** / **요약·발간·메일 = Claude 예약 작업(Pro 플랜 사용량)**. API 키는 쓰지 않습니다.
+
+## 0. 날짜
+- 발간일 D = 오늘(KST, `TZ=Asia/Seoul date +%F`).
+- `data/D.json`이 이미 있으면 다시 만들어 덮어씁니다(재실행 안전). 다른 날짜의 `data/`·`raw/`·`notes/` 파일은 수정하지 않습니다.
+- **밀린 날 처리**: 최근 3일 안에 `raw/X.json`은 있는데 `data/X.json`이 없는 날짜 X가 있으면, D보다 먼저 X부터 같은 절차로 발간합니다(메일은 X마다 따로 보냄). 논문은 날마다 다르므로 빠뜨리지 않습니다.
+
+## 1. 수집 확인
+- GitHub Actions `collect.yml`이 매일 22:07에 `raw/D.json`을 만들어 커밋합니다.
+- **발간 작업 시작 시 수집을 한 번 직접 실행합니다**: GitHub MCP `actions_run_trigger`(method=run_workflow, owner=BigRich999, repo=AirLab_Search, workflow_id=collect.yml, ref=main) → 약 3분 뒤 `git pull`. 22:07 예약이 늦어져도 최신분을 합치기 위함입니다(같은 날 여러 번 실행해도 `raw/D.json`에 합쳐짐). 트리거가 실패하면 있는 파일로 진행합니다.
+- 출판사·Crossref·OpenAlex 사이트를 셸로 직접 긁지 않습니다(수집은 Actions의 일).
+- `raw/D.json` 구조: `date`, `window`, `source`, `runs[]`, `counts`(fetchedNew·journals·preprints·noAbstract), `access`, `items[]`.
+  - `items[]`: `id`, `category`(AI×대기환경 | 대기환경 | AI×환경(벤치마킹)), `score`, `terms_atmos`, `terms_ai`, `title`, `authors`, `journal`, `journal_abbr`, `publisher`, `jif`, `pub_date`, `created`, `doi`, `doi_url`, `pdf_url`, `proxy_url`, `is_oa`, `has_abstract`, `preprint`.
+- `raw/D.json`이 **없으면** 발간을 중단하고 `raw/_state.json`의 `lastRunAt`과 함께 원인을 알림으로 보냅니다(사실을 지어내지 않음). 수동 재수집: GitHub → Actions → "논문 수집" → Run workflow.
+- `items`가 **비어 있으면**(주말 등) 짧은 헤드라인("오늘은 필터를 통과한 신규 논문이 없습니다")으로 발간하고 메일도 보냅니다.
+
+## 2. 초록 확보
+- `python3 -m atd.cli abstracts --date D` → `.cache/abstracts/D.json`(`{id: 초록}`, Git 제외).
+- 초록은 공개 저장소에 저장·게시하지 않습니다(출판사 저작물). 요약의 근거로만 씁니다.
+- 초록이 빈 논문(주로 Elsevier, 약 절반)은 WebSearch로 제목(따옴표)을 검색해 공개 초록을 찾습니다. **검색 결과에 나온 주소만** WebFetch 합니다(최대 10편, 실패해도 진행).
+  - 찾으면 `basis: "web"`, 못 찾으면 `basis: "title"`.
+
+## 3. 선정·순위
+- 학술지 논문은 **전편 상세 요약**합니다(상한 `config/settings.yaml`의 `publish.max_detailed` = 30편). 30편을 넘으면 점수(`score`)와 관련도 순으로 30편만 요약하고 나머지는 notes에 넣지 않습니다(자동으로 '서지만' 수록).
+- 프리프린트(`preprint: true`)도 요약합니다(상한 안에서).
+- `rank`: **학술지 논문에 1부터** 중요도 순으로 매기고, **프리프린트는 그 다음 번호**를 이어 붙입니다. 이렇게 하면 웹의 번호 `#n` = `rank`가 됩니다.
+  - 중요도: 대기환경 연구자에게의 의미 40%, 방법·데이터의 새로움 25%, AI×대기환경 우선 20%, 학술지 영향력 15%. 상위 5편이 "정독 추천"이 됩니다.
+
+## 4. 요약 작성 — `notes/D.json`
+```json
+{
+  "date": "YYYY-MM-DD",
+  "headline": "그날 논문들의 흐름을 한 문장으로 (60~90자)",
+  "trends": ["눈에 띄는 연구 흐름 3~5개. 근거 논문 번호를 [n]으로 표기"],
+  "aiWatch": "AI 기법 활용에서 주목할 점 1~2문장 (해당 논문 없으면 빈 문자열)",
+  "items": {
+    "<raw의 id 그대로>": {
+      "rank": 1,
+      "oneLiner": "핵심 한 문장 (80자 이내)",
+      "question": "연구 질문·목적",
+      "dataMethod": "사용 데이터·관측·모델·실험·분석 방법",
+      "findings": ["핵심 결과 2~3개 (수치는 근거에 있는 것만)"],
+      "limitations": "근거에서 드러나는 한계 (없으면 '초록상 언급 없음')",
+      "aiMethod": "AI/ML 기법과 역할 (없으면 '해당 없음')",
+      "benchmark": "벤치마킹 포인트: 대기환경 논문은 내 연구에 줄 시사점, AI 논문은 따라 해 볼 데이터 구성·모델·검증 설계",
+      "tags": ["영어 소문자 3~6개 (예: pm2.5, source apportionment, lstm)"],
+      "basis": "abstract | web | title"
+    }
+  }
+}
+```
+작성 원칙
+- 한국어로 쓰고, 전문용어는 처음 나올 때 `한국어(영어)`로 병기합니다. 예: 2차 유기 에어로졸(SOA).
+- **근거에 있는 사실·수치만** 씁니다. 초록 문장을 그대로 옮기지 않고 새로 씁니다.
+- `basis: "title"`이면 결과를 지어내지 않습니다: `findings: ["초록 미제공 — 결과는 원문 확인 필요"]`, `question`·`dataMethod`는 제목에서 드러나는 범위만 "제목상 ~로 보임"처럼 씁니다.
+- 서지 정보(제목·저자·학술지·DOI)는 notes에 적지 않습니다. `build_day.py`가 raw에서 그대로 가져옵니다.
+- 기존 발간분(`notes/*.json`)의 문체·분량을 참고합니다.
+
+## 5. 일요일·매월 1일 브리핑 (해당 날만)
+- 먼저 `python3 build_day.py D && python3 build_index.py`로 `data/trends.json`을 최신화합니다.
+- **일요일**: `data/weekly/YYYY-Www.json`(그 주 월~일). **매월 1일**: `data/monthly/YYYY-MM.json`(직전 달).
+- 근거: 해당 기간 `data/*.json`의 요약 + `data/trends.json`(부상 키워드·AI 기법·학술지 분포).
+```json
+{
+  "period": "week | month", "from": "YYYY-MM-DD", "to": "YYYY-MM-DD", "publishedOn": "D",
+  "summary": "기간 전체 동향 3~4문장",
+  "hotTopics": ["부상 주제와 근거 (논문 제목 또는 키워드 배율)"],
+  "aiMethods": "AI 기법 활용 경향과 벤치마킹 포인트",
+  "readingList": [{"date": "발간일", "n": 3, "title": "논문 제목", "why": "읽어야 할 이유"}],
+  "nextActions": ["내 연구(대기환경)에 적용해 볼 아이디어 1~3개"]
+}
+```
+
+## 6. 빌드
+1. `python3 build_day.py D` — notes 검증 후 raw와 합쳐 `data/D.json` 생성 (오류 메시지대로 notes를 고쳐 다시 실행)
+2. `python3 build_index.py` — 전체 검증, `data/index.json`·`data/catalog.json`·`data/trends.json` 갱신
+3. `python3 build_email.py D` — `email/D.html`, `email/D.txt`, `email/D.subject.txt`
+
+## 7. 게시
+- `git add data notes email && git commit -m "AirLab 데일리: D 발간"` → `git pull --rebase` → `git push origin main`(거부되면 pull --rebase 후 최대 3회).
+- 2분쯤 뒤 GitHub MCP `actions_list`(list_workflow_runs)로 이 커밋 이후 `pages-build-deployment`가 success인지 확인(최대 3회, 2분 간격). github.io는 WebFetch·curl로 확인하지 않습니다.
+
+## 8. 안내 메일
+- Gmail `send_message`: to=`dr.jimi99@gmail.com`, subject=`email/D.subject.txt`, htmlBody=`email/D.html` 전체, body=`email/D.txt`.
+- 메일 내용을 손으로 다시 쓰지 않습니다(웹과 항상 일치하도록 생성 파일 그대로).
+
+## 9. 실패 처리
+- push가 끝내 거부: data·email 파일은 만들어 둔 채 원인을 알림으로 보내고, 메일 본문 맨 위에 "웹 반영 지연" 한 줄만 덧붙여 발송.
+- Pages 배포 실패: 메일은 보내고 알림으로 알림.
+- 플랜 사용 한도 등으로 요약을 다 못 하면: 완성된 만큼만 notes에 넣고(나머지는 자동 '서지만') 발간을 끝냅니다. 다음 날 다시 요약하지 않습니다.
+- 정상 발간이면 알림은 보내지 않습니다(메일이 그 역할). 마지막에 무엇을 했는지 3줄로 요약합니다.

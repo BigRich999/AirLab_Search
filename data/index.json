@@ -1,0 +1,38 @@
+{
+ "updated": "2026-12-07T22:55+09:00",
+ "categories": [
+  "AI×대기환경",
+  "대기환경",
+  "AI×환경(벤치마킹)"
+ ],
+ "dates": [
+  {
+   "date": "2026-12-07",
+   "headline": "위성·지상 관측의 간극과 배출원 정량화가 화두 — AI 기상·기후 에뮬레이터가 '통계는 맞히지만 물리는 놓친다'는 검증 연구도 잇따라",
+   "counts": {
+    "journals": 11,
+    "preprints": 10,
+    "detailed": 21,
+    "titleOnly": 0,
+    "fetchedNew": 128,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 9,
+     "AI×환경(벤치마킹)": 2
+    }
+   },
+   "top": [
+    "Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024)",
+    "Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden",
+    "Monitoring Indian CO 2 emissions: An integrated satellite-based dual-species approach using TROPOMI and CO2M retrievals"
+   ]
+  }
+ ],
+ "weekly": [],
+ "monthly": [],
+ "totals": {
+  "published": 21,
+  "catalog": 788,
+  "days": 1
+ }
+}

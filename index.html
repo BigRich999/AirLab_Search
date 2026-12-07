@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirLab Search · 대기환경 연구동향 데일리</title>
+<meta name="description" content="IF 3.0 이상 대기환경 학술지와 arXiv 프리프린트에서 매일 대기환경·AI×환경 논문을 골라 요약하고, 누적 동향을 보여줍니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8fc; --paper:#fff; --ink:#2b2f3a; --ink-2:#596071; --ink-3:#959cad;
+  --rule:#e8edf5; --rule-2:#d9e1ee; --chip:#eef2f9;
+  --accent:#2f7fb8; --accent-soft:#e3f0fa; --mint:#2f8f67; --mint-soft:#e2f5ec;
+  --c1:#7c55c4; --c1s:#f0e9fc; --c2:#3f72c4; --c2s:#e5eefd; --c3:#a8740f; --c3s:#fff1d6; --c4:#0f8aa6; --c4s:#e3f4f7;
+  --warn:#c4553f; --warn-soft:#fde9e4;
+  --hero:linear-gradient(120deg,#e3f0fa 0%,#f0e9fc 50%,#e2f5ec 100%);
+  --shadow:0 1px 2px rgba(40,70,120,.05),0 10px 30px -16px rgba(60,90,150,.28);
+  --sans:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#171a21; --paper:#20242d; --ink:#eef1f7; --ink-2:#c2c8d6; --ink-3:#848b9c; --rule:#2b303b; --rule-2:#373d4a; --chip:#282d38;
+  --accent:#7db8e6; --accent-soft:#1f2f3d; --mint:#7fd4ad; --mint-soft:#1f3229;
+  --c1:#c3a6f0; --c1s:#2c2540; --c2:#93b8f2; --c2s:#222c3f; --c3:#e6c27a; --c3s:#382f1c; --c4:#7fd0e2; --c4s:#1d3238;
+  --warn:#f0a08f; --warn-soft:#3a2622; --hero:linear-gradient(120deg,#1f2f3d 0%,#2c2540 50%,#1f3229 100%);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7);}}
+:root[data-theme="dark"]{
+  --bg:#171a21; --paper:#20242d; --ink:#eef1f7; --ink-2:#c2c8d6; --ink-3:#848b9c; --rule:#2b303b; --rule-2:#373d4a; --chip:#282d38;
+  --accent:#7db8e6; --accent-soft:#1f2f3d; --mint:#7fd4ad; --mint-soft:#1f3229;
+  --c1:#c3a6f0; --c1s:#2c2540; --c2:#93b8f2; --c2s:#222c3f; --c3:#e6c27a; --c3s:#382f1c; --c4:#7fd0e2; --c4s:#1d3238;
+  --warn:#f0a08f; --warn-soft:#3a2622; --hero:linear-gradient(120deg,#1f2f3d 0%,#2c2540 50%,#1f3229 100%);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7);}
+*{box-sizing:border-box} html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit} button,input,select{font:inherit;color:inherit}
+.mast{background:var(--hero)}
+.mast-in{max-width:1240px;margin:0 auto;padding:26px 20px 20px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.brand h1{font-weight:900;font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin:2px 0 0;letter-spacing:-.03em}
+.brand h1 span{background:linear-gradient(90deg,var(--accent),var(--c1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand p{margin:6px 0 0;color:var(--ink-2);font-size:14px}
+.icon-btn{border:1px solid var(--rule-2);background:color-mix(in srgb,var(--paper) 75%,transparent);border-radius:999px;height:38px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink-2)}
+.icon-btn:hover{border-color:var(--ink-3);color:var(--ink)}
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.bar-in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.seg{display:inline-flex;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-size:15px;color:var(--ink-3)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.search{flex:1;min-width:200px;display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:0 14px;height:40px}
+.search input{border:0;outline:0;background:transparent;flex:1;min-width:0;font-size:15px}
+.kbd{font-family:var(--mono);font-size:11px;border:1px solid var(--rule-2);border-radius:4px;padding:0 5px;color:var(--ink-3);background:var(--paper)}
+.wrap{max-width:1240px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px}
+.wrap.full{grid-template-columns:minmax(0,1fr)}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:14px}}
+.wrap>*{min-width:0}
+.rail{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto}
+.rail h2{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 10px;font-weight:500}
+.dates{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.dates button{width:100%;text-align:left;border:1px solid transparent;background:transparent;padding:10px 12px;cursor:pointer;border-radius:14px}
+.dates button:hover{background:var(--chip)}
+.dates button[aria-current="true"]{background:var(--paper);border-color:var(--rule-2);box-shadow:var(--shadow)}
+.d-date{display:flex;align-items:baseline;gap:8px}
+.d-day{font-weight:900;font-size:20px;line-height:1;letter-spacing:-.02em}
+.dates button[aria-current="true"] .d-day{color:var(--accent)}
+.d-week{font-size:12px;color:var(--ink-3)}
+.d-n{font-family:var(--mono);font-size:10.5px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 8px;margin-left:auto}
+.d-head{font-size:12.5px;color:var(--ink-2);line-height:1.5;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rail-foot{margin-top:18px;font-size:12px;color:var(--ink-3);line-height:1.6}
+@media (max-width:900px){.rail{position:static;max-height:none;overflow:visible}.dates{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px}.dates li{flex:0 0 auto}.dates button{border:1px solid var(--rule-2);background:var(--paper);padding:8px 12px;width:auto}.d-head,.rail-foot{display:none}}
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:22px}
+.meta{font-family:var(--mono);font-size:12px;color:var(--ink-3);display:flex;gap:14px;flex-wrap:wrap}
+.dayhead h2{font-weight:900;font-size:clamp(20px,2.6vw,26px);line-height:1.45;margin:8px 0 10px;letter-spacing:-.02em}
+.trend-list{margin:0;padding-left:20px;color:var(--ink-2);font-size:15px}
+.trend-list li{margin:3px 0}
+.aiwatch{margin-top:12px;padding:10px 14px;background:var(--c1s);border-radius:12px;font-size:14.5px;color:var(--ink-2)}
+.aiwatch b{color:var(--c1)}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stat{background:var(--chip);border-radius:12px;padding:6px 12px;font-size:13px;color:var(--ink-2)}
+.stat b{color:var(--ink);font-size:15px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.fchip{border:1px solid var(--rule-2);background:transparent;border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;color:var(--ink-2)}
+.fchip[aria-pressed="true"]{background:var(--cs,var(--chip));color:var(--cc,var(--ink));border-color:transparent;font-weight:700}
+.fsel{border:1px solid var(--rule-2);background:var(--paper);border-radius:999px;padding:4px 10px;font-size:13px;color:var(--ink-2)}
+.section-label{font-size:13px;font-weight:700;color:var(--ink-3);margin:22px 0 12px;display:flex;align-items:center;gap:10px}
+.section-label::after{content:"";flex:1;height:1px;background:var(--rule-2)}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:18px 20px;margin-bottom:14px;box-shadow:var(--shadow);scroll-margin-top:80px;transition:border-color .3s,box-shadow .3s}
+.card.flash{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.card.feat{border-top:5px solid transparent;border-image:var(--hero) 1;border-image-slice:1 0 0 0}
+.c-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cat{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--cs);color:var(--cc)}
+.num{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+.badge{font-size:11.5px;border-radius:999px;padding:1px 8px;background:var(--chip);color:var(--ink-2)}
+.badge.warn{background:var(--warn-soft);color:var(--warn)}
+.card h3{font-size:18px;line-height:1.5;margin:8px 0 6px;font-weight:800;letter-spacing:-.01em}
+.card.compact h3{font-size:16px}
+.bib{font-size:13.5px;color:var(--ink-2);line-height:1.65}
+.bib .jr{font-style:italic}
+.links{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.lk{font-size:13px;text-decoration:none;border-radius:999px;padding:3px 11px;border:1px solid var(--rule-2);color:var(--ink-2);white-space:nowrap}
+.lk:hover{border-color:var(--ink-3);color:var(--ink)}
+.lk.doi{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-family:var(--mono);font-size:12px;white-space:normal}
+.lk.oa{background:var(--mint-soft);color:var(--mint);border-color:transparent;font-weight:700}
+.lk.lock{color:var(--ink-3);border-style:dashed}
+.lk.copy{cursor:pointer;background:transparent}
+.one{margin-top:12px;padding:10px 14px;background:var(--accent-soft);border-radius:12px;font-size:15px;line-height:1.65}
+.one b{color:var(--accent)}
+.det{margin-top:12px;display:grid;gap:8px}
+.det .row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.65}
+@media (max-width:600px){.det .row{grid-template-columns:minmax(0,1fr);gap:0}}
+.det .k{font-weight:700;color:var(--ink-3);font-size:13px;padding-top:2px}
+.det ul{margin:0;padding-left:18px}
+.bench{background:var(--mint-soft);border-radius:12px;padding:8px 12px}
+.bench .k{color:var(--mint)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{font-family:var(--mono);font-size:11.5px;background:var(--chip);color:var(--ink-2);border-radius:6px;padding:1px 7px;cursor:pointer;border:0}
+.tag:hover{color:var(--accent)}
+details.more{margin-top:8px}
+details.more summary{cursor:pointer;font-size:13px;color:var(--accent);font-weight:700;list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+.tlist{list-style:none;padding:0;margin:0}
+.tlist li{padding:12px 0;border-top:1px dashed var(--rule-2)}
+.tlist li:first-child{border-top:0}
+.tlist .t{font-weight:700;line-height:1.5}
+.empty{color:var(--ink-3);text-align:center;padding:40px 0}
+/* trends */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:26px;font-weight:900;letter-spacing:-.02em}
+.kpi .l{font-size:13px;color:var(--ink-3)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.panel h3{margin:0 0 4px;font-size:17px;font-weight:800}
+.panel .sub{font-size:13px;color:var(--ink-3);margin-bottom:12px}
+.hbar{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr) 46px;gap:8px;align-items:center;font-size:13.5px;margin:5px 0}
+.hbar .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink-2);cursor:pointer}
+.hbar .lab:hover{color:var(--accent)}
+.hbar .tr{display:block;background:var(--chip);border-radius:999px;height:10px;overflow:hidden}
+.hbar .fl{display:block;height:100%;border-radius:999px;background:var(--accent)}
+.hbar .vv{font-family:var(--mono);font-size:12px;color:var(--ink-3);text-align:right}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+svg text{font-family:var(--mono);fill:var(--ink-3);font-size:10px}
+.brief{border-left:4px solid var(--mint);padding-left:14px;margin:12px 0}
+.brief h4{margin:0;font-size:15px}
+/* search */
+.result{padding:12px 0;border-top:1px dashed var(--rule-2)}
+.result:first-child{border-top:0}
+mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
+.foot{max-width:1240px;margin:0 auto;padding:0 20px 40px;color:var(--ink-3);font-size:12.5px;line-height:1.7}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="mast"><div class="mast-in">
+  <div class="brand">
+    <div class="kicker">AirLab Search · Daily</div>
+    <h1>대기환경 <span>연구동향</span> 데일리</h1>
+    <p>IF 3.0 이상 대기환경 학술지 13종 + arXiv 프리프린트 · 매일 밤 11시 발간 · 대기환경 / AI×대기환경 / AI×환경(벤치마킹)</p>
+  </div>
+  <div style="display:flex;gap:8px">
+    <button class="icon-btn" id="themeBtn" title="화면 모드">◐ 모드</button>
+  </div>
+</div></header>
+
+<nav class="bar"><div class="bar-in">
+  <div class="seg" role="tablist">
+    <button data-v="daily" aria-pressed="true">데일리 <span class="kbd">D</span></button>
+    <button data-v="trends" aria-pressed="false">동향 <span class="kbd">T</span></button>
+    <button data-v="search" aria-pressed="false">누적 검색 <span class="kbd">/</span></button>
+  </div>
+  <label class="search"><span aria-hidden="true">🔎</span><input id="q" type="search" placeholder="제목·저자·학술지·키워드 검색 (전체 기간)" autocomplete="off"></label>
+</div></nav>
+
+<main class="wrap" id="wrap">
+  <aside class="rail" id="rail">
+    <h2>발간일</h2>
+    <ul class="dates" id="dates"></ul>
+    <div class="rail-foot">← → 날짜 이동 · / 검색 · T 동향<br>요약은 초록·공개 정보 기반 AI 생성 결과입니다. 인용 전 원문을 확인하세요.</div>
+  </aside>
+  <section id="view"><div class="empty">불러오는 중…</div></section>
+</main>
+<footer class="foot">
+  원문 링크: <b>DOI</b>는 항상 표기 · 🔓 무료 공개본 · 🏛️ 기관 구독(설정 시) · 🔒 구독 필요 — 서지 정보는 Crossref/OpenAlex/arXiv 메타데이터를 그대로 사용합니다.
+  초록 원문은 게시하지 않습니다. · 필터 기준과 학술지 목록은 저장소의 <code>config/</code>에 있습니다.
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS = ["AI×대기환경","대기환경","AI×환경(벤치마킹)"];
+const CC = {"AI×대기환경":["--c1","--c1s"],"대기환경":["--c2","--c2s"],"AI×환경(벤치마킹)":["--c3","--c3s"],"프리프린트":["--c4","--c4s"]};
+const WEEK = "일월화수목금토";
+const S = {index:null, day:{}, trends:null, catalog:null, view:"daily", date:null, cat:"all", journal:"all", oa:false, q:""};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const css = v => `var(${v})`;
+const catStyle = c => { const k = CC[c] || ["--ink-2","--chip"]; return `--cc:${css(k[0])};--cs:${css(k[1])}`; };
+async function getJSON(u){ const r = await fetch(u, {cache:"no-cache"}); if(!r.ok) throw new Error(u+" "+r.status); return r.json(); }
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("on"); setTimeout(()=>el.classList.remove("on"),1500); }
+
+// theme (per-viewer convenience)
+function setTheme(t){ if(t) document.documentElement.dataset.theme=t; else delete document.documentElement.dataset.theme; try{ t?localStorage.setItem("airlab-theme",t):localStorage.removeItem("airlab-theme"); }catch(e){} }
+try{ const t=localStorage.getItem("airlab-theme"); if(t) document.documentElement.dataset.theme=t; }catch(e){}
+$("#themeBtn").onclick = () => { const cur=document.documentElement.dataset.theme; setTheme(cur==="dark"?"light":cur==="light"?null:"dark"); toast(document.documentElement.dataset.theme? (document.documentElement.dataset.theme==="dark"?"다크 모드":"라이트 모드") : "시스템 설정 따름"); };
+
+function fmtDate(d){ const x=new Date(d+"T00:00:00"); return {md:`${x.getMonth()+1}.${x.getDate()}`, w:WEEK[x.getDay()], full:`${x.getFullYear()}년 ${x.getMonth()+1}월 ${x.getDate()}일 (${WEEK[x.getDay()]})`}; }
+function authors(a, n=10){ if(!a||!a.length) return "저자 정보 없음"; return a.slice(0,n).join(", ")+(a.length>n?` 외 ${a.length-n}명`:""); }
+function dateLabel(it){ const p=it.pubDate||"", c=it.created||""; if(p&&c&&p>c) return `온라인 ${c} (권호 ${p.slice(0,7)})`; return p||c||""; }
+function linksHTML(it){
+  const o=[];
+  if(it.doi) o.push(`<a class="lk doi" href="https://doi.org/${esc(it.doi)}" target="_blank" rel="noopener">DOI ${esc(it.doi)}</a>`);
+  else o.push(`<a class="lk doi" href="${esc(it.url)}" target="_blank" rel="noopener">원문 페이지</a>`);
+  if(it.pdfUrl) o.push(`<a class="lk oa" href="${esc(it.pdfUrl)}" target="_blank" rel="noopener">🔓 PDF</a>`);
+  else if(it.oaLanding) o.push(`<a class="lk oa" href="${esc(it.oaLanding)}" target="_blank" rel="noopener">🔓 무료 공개본</a>`);
+  else if(it.isOA) o.push(`<span class="lk oa">🔓 오픈액세스</span>`);
+  if(it.proxyUrl) o.push(`<a class="lk" href="${esc(it.proxyUrl)}" target="_blank" rel="noopener">🏛️ 기관 구독</a>`);
+  if(!(it.pdfUrl||it.oaLanding||it.isOA||it.proxyUrl)) o.push(`<span class="lk lock">🔒 구독 필요</span>`);
+  if(it.doi) o.push(`<button class="lk copy" data-copy="${esc(citation(it))}" title="인용 정보 복사">📋 인용 복사</button>`);
+  return `<div class="links">${o.join("")}</div>`;
+}
+function citation(it){ const a=it.authors||[]; const au=a.length>3? a.slice(0,3).join(", ")+" et al." : a.join(", "); const y=(it.pubDate||it.created||"").slice(0,4); return `${au} (${y}). ${it.title}. ${it.journal}. https://doi.org/${it.doi}`; }
+function bib(it){
+  const pub = it.publisher? ` (${esc(it.publisher)})`:"", jif = it.jif? ` · IF ${esc(it.jif)}`:"";
+  return `<div class="bib">👥 ${esc(authors(it.authors))}</div><div class="bib">📰 <span class="jr">${esc(it.journal)}</span>${pub}${jif} · ${esc(dateLabel(it))}</div>${linksHTML(it)}`;
+}
+function card(it, date, full){
+  const s=it.summary||{}, cat=it.preprint?"프리프린트":it.category;
+  const basis = s.basis==="title"? `<span class="badge warn">초록 미제공 · 제목 기반</span>` : s.basis==="web"? `<span class="badge">공개 정보 보강</span>`:"";
+  const ai = (it.category!=="대기환경" && s.aiMethod && s.aiMethod!=="해당 없음")? `<span class="badge" style="background:var(--c1s);color:var(--c1)">🤖 AI</span>`:"";
+  const rows = `
+    <div class="row"><div class="k">연구 질문</div><div>${esc(s.question)}</div></div>
+    <div class="row"><div class="k">데이터·방법</div><div>${esc(s.dataMethod)}</div></div>
+    <div class="row"><div class="k">핵심 결과</div><div><ul>${(s.findings||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div></div>
+    ${s.limitations?`<div class="row"><div class="k">한계</div><div>${esc(s.limitations)}</div></div>`:""}
+    ${s.aiMethod && s.aiMethod!=="해당 없음"?`<div class="row"><div class="k">AI 기법</div><div>${esc(s.aiMethod)}</div></div>`:""}
+    <div class="row bench"><div class="k">💡 벤치마킹</div><div>${esc(s.benchmark)}</div></div>`;
+  const tags = (it.tags||[]).length? `<div class="tags">${it.tags.map(t=>`<button class="tag" data-q="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:"";
+  return `<article class="card ${full?"feat":"compact"}" id="n${it.n}" style="${catStyle(cat)}">
+    <div class="c-top"><span class="cat">${esc(cat)}</span><span class="num">#${it.n}</span>${ai}${basis}${it.featured?`<span class="badge" style="background:var(--accent-soft);color:var(--accent)">⭐ 정독 추천</span>`:""}</div>
+    <h3>${esc(it.title)}</h3>${bib(it)}
+    <div class="one"><b>한 줄 요약</b> ${esc(s.oneLiner)}</div>
+    ${full? `<div class="det">${rows}</div>${tags}` : `<details class="more"><summary>▸ 자세히 (질문·방법·결과·벤치마킹)</summary><div class="det">${rows}</div>${tags}</details>`}
+  </article>`;
+}
+
+function renderRail(){
+  const ds = S.index?.dates||[];
+  $("#dates").innerHTML = ds.length? ds.map(d=>{ const f=fmtDate(d.date); const n=(d.counts.journals||0)+(d.counts.preprints||0);
+    return `<li><button data-date="${d.date}" aria-current="${d.date===S.date}"><div class="d-date"><span class="d-day">${f.md}</span><span class="d-week">${f.w}</span><span class="d-n">${n}편</span></div><div class="d-head">${esc(d.headline)}</div></button></li>`; }).join("")
+    : `<li class="empty" style="padding:10px 0">아직 발간 없음</li>`;
+}
+
+function passFilter(it){
+  if(S.cat!=="all"){ if(S.cat==="프리프린트"){ if(!it.preprint) return false; } else if(it.category!==S.cat || it.preprint) return false; }
+  if(S.journal!=="all" && it.journalAbbr!==S.journal) return false;
+  if(S.oa && !(it.pdfUrl||it.oaLanding||it.isOA)) return false;
+  return true;
+}
+
+async function renderDaily(){
+  $("#wrap").classList.remove("full"); $("#rail").style.display="";
+  if(!S.date){ $("#view").innerHTML = `<div class="panel empty">아직 발간된 날이 없습니다. 첫 발간 후 이곳에 표시됩니다.</div>`; return; }
+  let d = S.day[S.date];
+  if(!d){ try{ d = S.day[S.date] = await getJSON(`data/${S.date}.json`); }catch(e){ $("#view").innerHTML=`<div class="panel empty">데이터를 불러오지 못했습니다.</div>`; return; } }
+  const f=fmtDate(d.date), c=d.counts, items=d.items;
+  const journals=[...new Set(items.map(x=>x.journalAbbr))].sort();
+  const vis = items.filter(passFilter);
+  const feat = vis.filter(x=>x.featured), rest = vis.filter(x=>!x.featured && !x.titleOnly && !x.preprint), pre = vis.filter(x=>x.preprint && !x.titleOnly), tonly = vis.filter(x=>x.titleOnly);
+  const brief = (S.index.weekly||[]).concat(S.index.monthly||[]).filter(b=>b.to<=d.date && b.to>=addDays(d.date,-1));
+  const chips = [["all","전체"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>{ const n = v==="all"? items.length : v==="프리프린트"? items.filter(x=>x.preprint).length : items.filter(x=>x.category===v&&!x.preprint).length;
+    return `<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":catStyle(v)}">${esc(l)} ${n}</button>`; }).join("");
+  $("#view").innerHTML = `
+    <div class="panel dayhead">
+      <div class="meta"><span>${esc(f.full)}</span><span>수집 ${esc(d.window)}</span><span>${esc(d.source)}</span></div>
+      <h2>${esc(d.headline)}</h2>
+      ${(d.trends||[]).length?`<ul class="trend-list">${d.trends.map(t=>`<li>${linkRefs(esc(t))}</li>`).join("")}</ul>`:""}
+      ${d.aiWatch?`<div class="aiwatch"><b>🤖 AI Watch</b> ${linkRefs(esc(d.aiWatch))}</div>`:""}
+      <div class="stats"><span class="stat">학술지 <b>${c.journals}</b>편</span><span class="stat">프리프린트 <b>${c.preprints}</b>편</span><span class="stat">상세 요약 <b>${c.detailed}</b>편</span>${c.titleOnly?`<span class="stat">서지만 <b>${c.titleOnly}</b>편</span>`:""}<span class="stat">신규 확인 <b>${c.fetchedNew??"-"}</b>편</span></div>
+      ${brief.map(b=>`<div class="brief"><h4>📈 ${b.period==="week"?"주간":"월간"} 동향 (${esc(b.from)} ~ ${esc(b.to)})</h4><div style="font-size:14.5px;color:var(--ink-2)">${esc(b.summary)}</div><a href="#trends" style="font-size:13px;color:var(--mint);font-weight:700">동향 화면에서 자세히 →</a></div>`).join("")}
+    </div>
+    <div class="filters">${chips}
+      <select class="fsel" id="jsel"><option value="all">모든 학술지</option>${journals.map(j=>`<option ${S.journal===j?"selected":""}>${esc(j)}</option>`).join("")}</select>
+      <button class="fchip" id="oaBtn" aria-pressed="${S.oa}" style="--cc:var(--mint);--cs:var(--mint-soft)">🔓 무료 원문만</button>
+    </div>
+    ${feat.length?`<div class="section-label">⭐ 정독 추천</div>${feat.map(x=>card(x,d.date,true)).join("")}`:""}
+    ${rest.length?`<div class="section-label">📚 함께 볼 논문 (${rest.length})</div>${rest.map(x=>card(x,d.date,false)).join("")}`:""}
+    ${pre.length?`<div class="section-label">📝 프리프린트 · 동료심사 전 (${pre.length})</div>${pre.map(x=>card(x,d.date,false)).join("")}`:""}
+    ${tonly.length?`<div class="section-label">➕ 서지만 수록 (${tonly.length})</div><div class="panel"><ul class="tlist">${tonly.map(x=>`<li id="n${x.n}" style="${catStyle(x.preprint?"프리프린트":x.category)}"><span class="cat">${esc(x.preprint?"프리프린트":x.category)}</span> <span class="num">#${x.n}</span><div class="t">${esc(x.title)}</div>${bib(x)}</li>`).join("")}</ul></div>`:""}
+    ${!vis.length?`<div class="panel empty">조건에 맞는 논문이 없습니다.</div>`:""}`;
+  $("#jsel").onchange = e => { S.journal=e.target.value; renderDaily(); };
+  $("#oaBtn").onclick = () => { S.oa=!S.oa; renderDaily(); };
+  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{ S.cat=b.dataset.cat; renderDaily(); });
+}
+function linkRefs(t){ return t.replace(/\[(\d{1,3})\]/g, (m,n)=>`<a href="#${S.date}/n${n}" style="color:var(--accent);text-decoration:none;font-weight:700">[${n}]</a>`); }
+function addDays(d,k){ const x=new Date(d+"T00:00:00"); x.setDate(x.getDate()+k); return x.toISOString().slice(0,10); }
+
+function hbars(rows, key, color, onclickQ){
+  const mx = Math.max(1,...rows.map(r=>r[key]));
+  return rows.map(r=>`<div class="hbar"><span class="lab" ${onclickQ?`data-q="${esc(r.term||r.j)}"`:""} title="${esc(r.term||r.j)}">${esc(r.term||r.j)}</span><span class="tr"><span class="fl" style="width:${(100*r[key]/mx).toFixed(1)}%;background:${color}"></span></span><span class="vv">${r[key]}${key==="ratio"?"×":""}</span></div>`).join("") || `<div class="empty" style="padding:10px">데이터 부족</div>`;
+}
+function weeklySVG(w){
+  const W=640,H=200,pl=28,pb=34,pt=10, n=w.length, bw=(W-pl-10)/n;
+  const tot=w.map(x=>CATS.reduce((a,c)=>a+x[c],0)), mx=Math.max(5,...tot);
+  const cs=getComputedStyle(document.documentElement); const col=[cs.getPropertyValue("--c1"),cs.getPropertyValue("--c2"),cs.getPropertyValue("--c3")];
+  let g=""; for(let k=0;k<=4;k++){ const y=pt+(H-pt-pb)*(1-k/4); g+=`<line x1="${pl}" x2="${W-6}" y1="${y}" y2="${y}" stroke="var(--rule)"/><text x="${pl-4}" y="${y+3}" text-anchor="end">${Math.round(mx*k/4)}</text>`; }
+  w.forEach((x,i)=>{ let y=H-pb; CATS.forEach((c,j)=>{ const h=(H-pt-pb)*x[c]/mx; if(h>0){ y-=h; g+=`<rect x="${pl+i*bw+bw*.15}" y="${y}" width="${bw*.7}" height="${h}" rx="2" fill="${col[j]}"><title>${x.week} ${c}: ${x[c]}편</title></rect>`; } });
+    if(i%2===n%2||n<10) g+=`<text x="${pl+i*bw+bw/2}" y="${H-pb+14}" text-anchor="middle">${x.week.slice(5)}</text>`; });
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="주간 논문 수 추이">${g}</svg><div class="legend">${CATS.map((c,j)=>`<span><i style="background:${col[j]}"></i>${c}</span>`).join("")}</div>`;
+}
+async function renderTrends(){
+  $("#wrap").classList.add("full"); $("#rail").style.display="none";
+  if(!S.trends){ try{ S.trends = await getJSON("data/trends.json"); }catch(e){ $("#view").innerHTML=`<div class="panel empty">동향 데이터가 아직 없습니다.</div>`; return; } }
+  const t=S.trends, briefs=(S.index.weekly||[]).map(b=>({...b,k:"주간"})).concat((S.index.monthly||[]).map(b=>({...b,k:"월간"}))).sort((a,b)=>b.to.localeCompare(a.to));
+  const top=t.emerging[0];
+  $("#view").innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><div class="v">${t.recentN}</div><div class="l">최근 ${t.recentWeeks}주 수집 논문</div></div>
+      ${CATS.map(c=>`<div class="kpi" style="${catStyle(c)}"><div class="v" style="color:var(--cc)">${t.categories[c]||0}</div><div class="l">${c}</div></div>`).join("")}
+      <div class="kpi"><div class="v" style="font-size:20px;line-height:1.5">${top?esc(top.term):"-"}</div><div class="l">가장 빠르게 늘어난 키워드${top?` (${top.ratio}×)`:""}</div></div>
+    </div>
+    ${briefs.length?`<div class="panel"><h3>🧭 동향 브리핑</h3><div class="sub">매주 일요일·매월 1일 발간</div>${briefs.slice(0,6).map((b,i)=>`<details class="more" ${i===0?"open":""}><summary>▸ ${b.k} ${esc(b.from)} ~ ${esc(b.to)}</summary><div class="brief" data-brief="${esc(b.id)}" data-kind="${b.k==="주간"?"weekly":"monthly"}">${esc(b.summary)}</div></details>`).join("")}</div>`:""}
+    <div class="panel"><h3>주간 논문 수 추이</h3><div class="sub">최근 ${t.weekly.length}주 · 학술지 논문(프리프린트 제외) · 기준일 = DOI 등록일</div>${weeklySVG(t.weekly)}</div>
+    <div class="grid2">
+      <div class="panel"><h3>🚀 부상 키워드</h3><div class="sub">최근 ${t.recentWeeks}주 비중 ÷ 이전 ${t.baselineWeeks}주 비중 (최근 3편 이상) · 클릭하면 검색</div>${hbars(t.emerging,"ratio","var(--c3)",true)}${t.baseN<100?`<div class="sub" style="margin-top:8px">기준 구간 표본 ${t.baseN}편 — 해석에 주의</div>`:""}</div>
+      <div class="panel"><h3>🔤 상위 키워드</h3><div class="sub">최근 ${t.recentWeeks}주 출현 논문 수</div>${hbars(t.topTerms,"n","var(--accent)",true)}</div>
+      <div class="panel"><h3>🤖 AI 기법</h3><div class="sub">최근 ${t.recentWeeks}주, AI 트랙 용어 기준</div>${hbars(t.aiMethods,"n","var(--c1)",true)}</div>
+      <div class="panel"><h3>📰 학술지 분포</h3><div class="sub">최근 ${t.recentWeeks}주</div>${hbars(t.journals,"n","var(--mint)",false)}</div>
+    </div>`;
+  document.querySelectorAll("[data-brief]").forEach(async el=>{ try{ const b=await getJSON(`data/${el.dataset.kind}/${el.dataset.brief}.json`);
+    el.innerHTML = `<div style="font-size:15px">${esc(b.summary)}</div>
+      ${b.hotTopics?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">부상 주제</div><ul class="trend-list">${b.hotTopics.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+      ${b.aiMethods?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">AI 기법 경향</div><div style="font-size:14.5px;color:var(--ink-2)">${esc(b.aiMethods)}</div>`:""}
+      ${b.readingList?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">꼭 읽을 논문</div><ul class="trend-list">${b.readingList.map(r=>`<li>${r.date?`<a href="#${esc(r.date)}/n${esc(r.n)}" style="color:var(--accent)">${esc(r.title)}</a>`:esc(r.title)} — ${esc(r.why)}</li>`).join("")}</ul>`:""}
+      ${b.nextActions?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--mint)">내 연구에 적용해 볼 아이디어</div><ul class="trend-list">${b.nextActions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}`; }catch(e){} });
+}
+
+async function renderSearch(){
+  $("#wrap").classList.add("full"); $("#rail").style.display="none";
+  if(!S.catalog){ $("#view").innerHTML=`<div class="empty">누적 데이터를 불러오는 중…</div>`; try{ S.catalog = await getJSON("data/catalog.json"); }catch(e){ $("#view").innerHTML=`<div class="panel empty">누적 데이터가 아직 없습니다.</div>`; return; } }
+  const q=S.q.trim().toLowerCase(), terms=q.split(/\s+/).filter(Boolean);
+  const hay = c => [c.t,c.a,c.j,c.doi,c.o,(c.tg||[]).join(" "),(c.tm||[]).join(" ")].join(" ").toLowerCase();
+  let res = S.catalog.filter(c => (S.cat==="all" || (S.cat==="프리프린트"? c.x : (c.c===S.cat && !c.x))) && terms.every(t=>hay(c).includes(t)));
+  const total=res.length; res=res.slice(0,300);
+  const hl = s => { let h=esc(s); terms.forEach(t=>{ if(t.length>1) h=h.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi"),m=>`<mark>${m}</mark>`); }); return h; };
+  const chips = [["all","전체"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>`<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":catStyle(v)}">${esc(l)}</button>`).join("");
+  $("#view").innerHTML = `<div class="filters">${chips}<span class="sub" style="font-size:13px;color:var(--ink-3)">${q?`"${esc(S.q)}" `:""}${total.toLocaleString()}편 ${total>300?"(상위 300편 표시)":""} · 발간분 + 동향 기준선(요약 없음)</span></div>
+    <div class="panel">${res.length? res.map(c=>`<div class="result" style="${catStyle(c.x?"프리프린트":c.c)}">
+      <div class="c-top"><span class="cat">${esc(c.x?"프리프린트":c.c)}</span><span class="num">${esc(c.e)}</span>${c.p?`<a class="badge" href="#${c.d}/n${c.n}" style="text-decoration:none;background:var(--accent-soft);color:var(--accent)">📄 ${esc(c.d)} 발간호 #${c.n}</a>`:`<span class="badge">기준선 · 요약 없음</span>`}</div>
+      <div style="font-weight:700;margin-top:4px">${hl(c.t)}</div>
+      <div class="bib">${c.a?hl(c.a)+" · ":""}<span class="jr">${hl(c.j)}</span>${c.doi?` · <a href="https://doi.org/${esc(c.doi)}" target="_blank" rel="noopener" style="color:var(--accent)">DOI ${esc(c.doi)}</a>`:c.u?` · <a href="${esc(c.u)}" target="_blank" rel="noopener" style="color:var(--accent)">원문</a>`:""}</div>
+      ${c.o?`<div style="font-size:14px;color:var(--ink-2);margin-top:2px">💬 ${hl(c.o)}</div>`:""}
+    </div>`).join("") : `<div class="empty">검색 결과가 없습니다.</div>`}</div>`;
+  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{ S.cat=b.dataset.cat; renderSearch(); });
+}
+
+function setView(v){ S.view=v; document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.v===v)); }
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  let m;
+  if(h==="trends"){ setView("trends"); await renderTrends(); }
+  else if(h.startsWith("search")){ setView("search"); const q=h.split("?q=")[1]; if(q!==undefined){ S.q=q; $("#q").value=q; } await renderSearch(); }
+  else { setView("daily"); m=h.match(/^(\d{4}-\d{2}-\d{2})(?:\/n(\d+))?/);
+    const dates=(S.index?.dates||[]).map(x=>x.date);
+    const nd = m && dates.includes(m[1]) ? m[1] : dates[0];
+    if(nd!==S.date){ S.date=nd; S.journal="all"; }
+    renderRail(); await renderDaily();
+    if(m&&m[2]){ S.cat="all"; S.oa=false; await renderDaily(); const el=document.getElementById("n"+m[2]); if(el){ el.scrollIntoView({behavior:"smooth",block:"start"}); el.classList.add("flash"); setTimeout(()=>el.classList.remove("flash"),2200); const det=el.querySelector("details"); if(det) det.open=true; } }
+    else window.scrollTo({top:0});
+  }
+}
+document.addEventListener("click", e=>{
+  const db=e.target.closest("[data-date]"); if(db){ location.hash=db.dataset.date; return; }
+  const vb=e.target.closest(".seg button"); if(vb){ location.hash = vb.dataset.v==="daily"? (S.date||"") : vb.dataset.v==="trends"? "trends" : "search?q="+encodeURIComponent(S.q); return; }
+  const qb=e.target.closest("[data-q]"); if(qb){ S.q=qb.dataset.q; $("#q").value=S.q; S.cat="all"; location.hash="search?q="+encodeURIComponent(S.q); return; }
+  const cb=e.target.closest("[data-copy]"); if(cb){ navigator.clipboard?.writeText(cb.dataset.copy).then(()=>toast("인용 정보를 복사했습니다")).catch(()=>toast("복사 실패")); }
+});
+let qt; $("#q").addEventListener("input", e=>{ clearTimeout(qt); qt=setTimeout(()=>{ S.q=e.target.value; const nh="search?q="+encodeURIComponent(S.q); if(location.hash.slice(1)!==nh) history.replaceState(null,"","#"+nh); setView("search"); renderSearch(); },180); });
+document.addEventListener("keydown", e=>{
+  if(e.target.matches("input,select,textarea")){ if(e.key==="Escape") e.target.blur(); return; }
+  if(e.key==="/"){ e.preventDefault(); $("#q").focus(); }
+  else if(e.key==="t"||e.key==="T") location.hash="trends";
+  else if(e.key==="d"||e.key==="D") location.hash=S.date||"";
+  else if((e.key==="ArrowLeft"||e.key==="ArrowRight") && S.view==="daily"){ const ds=(S.index?.dates||[]).map(x=>x.date); const i=ds.indexOf(S.date); const j=e.key==="ArrowLeft"? i+1 : i-1; if(ds[j]) location.hash=ds[j]; }
+});
+window.addEventListener("hashchange", route);
+(async()=>{ try{ S.index = await getJSON("data/index.json"); }catch(e){ S.index={dates:[],weekly:[],monthly:[]}; } route(); })();
+</script>
+</body>
+</html>
