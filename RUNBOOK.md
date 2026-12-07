@@ -1,7 +1,7 @@
 # 매일 발간 런북 (자동 실행용)
 
 이 파일은 **매일 23:00 KST(실제 시작 22:57)** Claude 예약 작업이 따르는 절차입니다.
-역할 분담: **수집·필터·서지·링크 = GitHub Actions(무료, 22:07)** / **요약·발간·메일 = Claude 예약 작업(Pro 플랜 사용량)**. API 키는 쓰지 않습니다.
+역할 분담: **수집·필터·서지·링크 = GitHub Actions(무료, 22:07)** / **요약·발간 파일 작성 = Claude 예약 작업(Pro 플랜 사용량)** / **메일 발송 = GitHub Actions(`send-mail.yml`, push 후 자동)**. API 키는 쓰지 않습니다.
 
 ## 0. 날짜
 - 발간일 D = 오늘(KST, `TZ=Asia/Seoul date +%F`).
@@ -86,12 +86,14 @@
 - `git add data notes email && git commit -m "AirLab 데일리: D 발간"` → `git pull --rebase` → `git push origin main`(거부되면 pull --rebase 후 최대 3회).
 - 2분쯤 뒤 GitHub MCP `actions_list`(list_workflow_runs)로 이 커밋 이후 `pages-build-deployment`가 success인지 확인(최대 3회, 2분 간격). github.io는 WebFetch·curl로 확인하지 않습니다.
 
-## 8. 안내 메일
-- Gmail `send_message`: to=`dr.jimi99@gmail.com`, subject=`email/D.subject.txt`, htmlBody=`email/D.html` 전체, body=`email/D.txt`.
-- 메일 내용을 손으로 다시 쓰지 않습니다(웹과 항상 일치하도록 생성 파일 그대로).
+## 8. 안내 메일 — GitHub Actions가 자동 발송 (Claude는 보내지 않음)
+- 7단계 push에 `email/D.html`이 포함되면 `.github/workflows/send-mail.yml`이 자동 실행되어, Pages 반영을 2분 기다린 뒤 Gmail SMTP로 발송합니다.
+- 발송 계정·앱 비밀번호·수신자는 GitHub Secrets(`GMAIL_USER`, `GMAIL_APP_PASSWORD`, `MAIL_TO`, 선택 `MAIL_BCC`)에만 있습니다. 예약 작업은 이 값을 읽거나 다루지 않으며, Gmail 도구로 메일을 보내지 않습니다.
+- 발송 기록: `state/mail_sent.json`(날짜·시각·수신자 수). 같은 날짜는 한 번만 보냅니다. 재발송은 Actions → "메일 발송" → Run workflow(date, force=true).
+- 메일 파일은 손으로 다시 쓰지 않습니다(`build_email.py` 생성물 그대로, 웹과 항상 일치).
 
 ## 9. 실패 처리
-- push가 끝내 거부: data·email 파일은 만들어 둔 채 원인을 알림으로 보내고, 메일 본문 맨 위에 "웹 반영 지연" 한 줄만 덧붙여 발송.
-- Pages 배포 실패: 메일은 보내고 알림으로 알림.
+- push가 끝내 거부: 메일도 발송되지 않으므로(Actions가 push로 동작) 원인을 알림으로 보냅니다. 다음 실행에서 밀린 날짜로 다시 발간됩니다.
+- Pages 배포 실패: 알림으로 알림(메일은 Actions가 그대로 발송).
 - 플랜 사용 한도 등으로 요약을 다 못 하면: 완성된 만큼만 notes에 넣고(나머지는 자동 '서지만') 발간을 끝냅니다. 다음 날 다시 요약하지 않습니다.
-- 정상 발간이면 알림은 보내지 않습니다(메일이 그 역할). 마지막에 무엇을 했는지 3줄로 요약합니다.
+- 정상 발간이면 알림은 보내지 않습니다(Actions 메일이 그 역할). 마지막에 무엇을 했는지 3줄로 요약합니다.

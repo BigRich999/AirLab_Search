@@ -1,0 +1,64 @@
+name: 메일 발송
+
+# Claude 예약 작업이 발간 파일(email/*.html)을 push하면 자동 실행 → Gmail SMTP로 발송
+# 비밀값은 GitHub Secrets 에만 둡니다: GMAIL_USER, GMAIL_APP_PASSWORD, MAIL_TO, (선택) MAIL_BCC
+on:
+  push:
+    branches: [main]
+    paths:
+      - "email/*.html"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "보낼 발간일 (YYYY-MM-DD). 비우면 아직 안 보낸 최근 3일분"
+        required: false
+      force:
+        description: "이미 보낸 날짜도 다시 보내기 (true/false)"
+        default: "false"
+
+permissions:
+  contents: write          # 발송 기록(state/mail_sent.json) 커밋용
+
+concurrency:
+  group: mail
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 웹 반영 대기
+        if: github.event_name == 'push'
+        run: sleep 120   # Pages 배포(약 1~2분)가 끝난 뒤 보내 메일 링크가 바로 열리도록
+
+      - name: 발송
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MAIL_BCC: ${{ secrets.MAIL_BCC }}
+          IN_DATE: ${{ github.event.inputs.date }}
+          IN_FORCE: ${{ github.event.inputs.force }}
+        run: |
+          args=""
+          [ -n "$IN_DATE" ] && args="--date $IN_DATE"
+          [ "$IN_FORCE" = "true" ] && args="$args --force"
+          python3 tools/send_mail.py $args
+
+      - name: 발송 기록 커밋
+        run: |
+          git config user.name "airlab-mailer"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/mail_sent.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "메일 발송 기록: $(date +%F_%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

@@ -11,7 +11,8 @@ IF 3.0 이상 대기환경 학술지 13종과 arXiv 프리프린트에서 매일
 | 단계 | 담당 | 시각 (KST) | 비용 |
 |---|---|---|---|
 | 수집·필터·서지·DOI·원문 링크 → `raw/D.json` | GitHub Actions (`collect.yml`) | 매일 22:07 | 무료 |
-| 요약·순위·동향 브리핑 → `notes/D.json` → 웹·메일 | Claude 예약 작업 (`RUNBOOK.md`) | 매일 23:00 | Pro 플랜 사용량 (API 키 불필요) |
+| 요약·순위·동향 브리핑 → `notes/D.json` → 웹·메일 파일 | Claude 예약 작업 (`RUNBOOK.md`) | 매일 23:00 | Pro 플랜 사용량 (API 키 불필요) |
+| 메일 발송 (Gmail SMTP) | GitHub Actions (`send-mail.yml`) | 발간 push 2분 뒤 | 무료 |
 
 실측 분량(2026-11-09~12-06, 4주): 하루 신규 약 45편 → **필터 통과 평균 10.5편**(중앙값 10, 최대 24, 평일 13·주말 4) + 프리프린트 1~2편.
 
@@ -34,6 +35,19 @@ email/       발송한 메일 (html·txt·제목)
 state/       중복 방지 목록, 동향 기준선(backfill.jsonl)
 build_day.py · build_index.py · build_email.py · index.html · RUNBOOK.md
 ```
+
+## 메일 발송 설정 (필수)
+Settings → Secrets and variables → Actions → **Secrets** 탭에 등록 (저장소 파일에는 절대 적지 않음)
+
+| Secret | 값 |
+|---|---|
+| `GMAIL_USER` | 발송할 Gmail 주소 (발송 전용 계정 권장) |
+| `GMAIL_APP_PASSWORD` | 그 계정의 앱 비밀번호 16자리 (2단계 인증 필요 · myaccount.google.com/apppasswords) |
+| `MAIL_TO` | 받는 사람, 쉼표로 구분 (예: `a@gmail.com, b@jnu.ac.kr`) |
+| `MAIL_BCC` | (선택) 숨은 참조, 쉼표로 구분 |
+
+수신자 추가·변경은 `MAIL_TO`/`MAIL_BCC` 값만 고치면 다음 발송부터 적용됩니다. 시험 발송: Actions → "메일 발송" → Run workflow → date `2026-12-07`, force `true`.
+앱 비밀번호가 유출되면 Google 계정 → 보안 → 앱 비밀번호에서 즉시 폐기하고 새로 만들어 Secret을 덮어쓰세요.
 
 ## 설정 (선택)
 Settings → Secrets and variables → Actions
