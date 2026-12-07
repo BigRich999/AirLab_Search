@@ -2,15 +2,16 @@
  "date": "2026-12-07",
  "window": "2026-12-07 22:49 ~ 2026-12-07 22:49 (KST, 신규 등록 기준)",
  "source": "Crossref + arXiv",
- "generatedAt": "2026-12-07T22:54+09:00",
+ "generatedAt": "2026-12-07T23:07+09:00",
  "headline": "위성·지상 관측의 간극과 배출원 정량화가 화두 — AI 기상·기후 에뮬레이터가 '통계는 맞히지만 물리는 놓친다'는 검증 연구도 잇따라",
  "trends": [
-  "관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [1], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [4] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호",
-  "위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [3], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [2]",
-  "에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [6], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]",
+  "🎯 연구 초점(폐가스·VOC 저감): Cu 도핑 페로브스카이트 촉매가 질소함유 VOC 산화에서 내부 SCR로 NH3·NOx 부산물을 억제하며 활성과 N2 선택성의 상충을 해소 [1]",
+  "관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [2], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [5] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호",
+  "위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [4], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [3]",
+  "에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [7], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]",
   "AI 에뮬레이터 검증 흐름: 결합 학습 시 인과 민감도 붕괴 [17], 지면 기억(land memory) 손실 [18], ENSO 생성 과정의 불완전 재현 [19] — 통계 재현과 물리 과정 재현은 다르다는 점을 정량화"
  ],
- "aiWatch": "물리 지식을 입력 구조에 넣는 설계가 성능을 좌우했습니다. 비행 궤적·바람장으로 비행운 위치를 먼저 예측해 탐지 정확도를 높이고 [5], 입자 혼합상태를 학습된 잠재변수 10개로 압축해 WRF에서 그대로 수송합니다 [13]. 대기질 쪽에서는 Aurora 등 AI 예보 모델을 자연어로 연결하는 다중 에이전트 플랫폼이 나왔습니다 [12].",
+ "aiWatch": "물리 지식을 입력 구조에 넣는 설계가 성능을 좌우했습니다. 비행 궤적·바람장으로 비행운 위치를 먼저 예측해 탐지 정확도를 높이고 [6], 입자 혼합상태를 학습된 잠재변수 10개로 압축해 WRF에서 그대로 수송합니다 [13]. 대기질 쪽에서는 Aurora 등 AI 예보 모델을 자연어로 연결하는 다중 에이전트 플랫폼이 나왔습니다 [12].",
  "counts": {
   "journals": 11,
   "preprints": 10,
@@ -21,7 +22,8 @@
    "AI×대기환경": 0,
    "대기환경": 9,
    "AI×환경(벤치마킹)": 2
-  }
+  },
+  "focus": 1
  },
  "access": {
   "unpaywall": true,
@@ -33,6 +35,79 @@
   "ams": false
  },
  "items": [
+  {
+   "id": "10.1021/acs.est.6c09433",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation",
+   "authors": [
+    "Mudi Ma",
+    "Tao Yang",
+    "Haiyang Gao",
+    "Xiangbo Feng",
+    "Yutao Chen",
+    "Jihui Xiang",
+    "Roong Jien Wong",
+    "Qiyuan Liu",
+    "Lu Li",
+    "Chi He"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-07",
+   "created": "2026-12-07",
+   "doi": "10.1021/acs.est.6c09433",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c09433",
+   "url": "https://doi.org/10.1021/acs.est.6c09433",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": true,
+   "termsFocus": [
+    "catalytic oxidation",
+    "scr",
+    "selective catalytic reduction"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 21.2,
+   "termsAtmos": [
+    "nh3",
+    "no2",
+    "o3",
+    "volatile organic compounds"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "Cu를 도핑한 페로브스카이트 촉매가 질소함유 VOC 산화에서 활성과 N2 선택성의 상충을 동시에 해결했다",
+    "question": "질소함유 VOC(NVOC) 촉매 산화에서 높은 활성과 N2 선택성을 동시에 얻을 수 있는가",
+    "dataMethod": "Cu 도핑량으로 산소 결함을 조절한 메조다공성 LaCuxMn1–xO3 페로브스카이트를 합성해 n-부틸아민 산화 성능과 반응 기작을 분석",
+    "findings": [
+     "LaCu0.4Mn0.6O3가 300 °C에서 CO2 수율 100%, 350 °C에서 N2 선택성 최대 93.9%(LaMnO3는 85.5%)",
+     "격자산소가 250 °C 이하에서 NO2 생성을 촉진해 내부 fast SCR을 가속, 250 °C 이상에서는 Cu 사이트가 내부 SCR 효율을 좌우",
+     "넓은 온도 범위에서 NH3·NOx 같은 유독 부산물을 억제"
+    ],
+    "limitations": "단일 모델 화합물(n-부틸아민) 실험으로, 실제 배가스 혼합물·장기 내구성은 초록상 언급 없음",
+    "aiMethod": "해당 없음",
+    "benchmark": "폐가스 VOC·NOx 동시 저감 촉매 연구에서, 온도 구간별(250 °C 전후) 작동 기작을 격자산소와 Cu 사이트로 나눠 설명하는 분석 틀과 N2 선택성 평가 방식을 그대로 참고할 만함",
+    "basis": "abstract"
+   },
+   "tags": [
+    "voc",
+    "catalytic oxidation",
+    "perovskite",
+    "selective catalytic reduction",
+    "n2 selectivity"
+   ],
+   "n": 1,
+   "featured": true
+  },
   {
    "id": "10.5194/acp-26-17513-2026",
    "category": "대기환경",
@@ -58,6 +133,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 4.8,
@@ -69,7 +148,7 @@
     "data assimilation"
    ],
    "titleOnly": false,
-   "rank": 1,
+   "rank": 2,
    "summary": {
     "oneLiner": "위성과 지상 CO 관측의 배출 추정 차이는 관측 체계에 내재한 구조적 문제이며, 두 자료를 함께 써야 한다",
     "question": "위성(MOPITT)과 지상 관측소 CO 자료가 서로 다른 배출 추정치를 내는 원인은 무엇인가",
@@ -91,7 +170,7 @@
     "representation error",
     "inverse modeling"
    ],
-   "n": 1,
+   "n": 2,
    "featured": true
   },
   {
@@ -121,6 +200,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 11.0,
@@ -133,7 +216,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 2,
+   "rank": 3,
    "summary": {
     "oneLiner": "스웨덴 양계·양돈·낙농 농가 주변 1년 NH3 관측에서 모든 지점이 이끼·지의류 임계수준(1 µg m⁻³)을 넘었다",
     "question": "북유럽 축종별 농가 주변 암모니아(NH3) 농도의 시공간 변동과 그 결정 요인(기온, 관리 방식, 거리)은 무엇인가",
@@ -155,7 +238,7 @@
     "passive sampling",
     "nitrogen deposition"
    ],
-   "n": 2,
+   "n": 3,
    "featured": true
   },
   {
@@ -182,6 +265,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 6.4,
@@ -191,7 +278,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 3,
+   "rank": 4,
    "summary": {
     "oneLiner": "TROPOMI NO2로 CO2 플룸을 먼저 찾아내는 방식으로 인도 석탄발전소 CO2 배출을 위성으로 정량화하는 체계를 시험했다",
     "question": "배출원이 밀집한 인도에서 위성으로 대형 점오염원 CO2 배출을 정량화할 수 있는가",
@@ -213,7 +300,7 @@
     "point source",
     "osse"
    ],
-   "n": 3,
+   "n": 4,
    "featured": true
   },
   {
@@ -246,6 +333,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 5.5,
@@ -256,7 +347,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 4,
+   "rank": 5,
    "summary": {
     "oneLiner": "남반구 원격지 CO 증가는 메탄 증가(약 50%)와 생물기원 VOC 증가(약 45%)가 함께 이끈 것으로 모의됐다",
     "question": "2008~2022년 대류권 메탄 약 7% 증가가 남반구 원격지 CO 증가로 이어졌는가",
@@ -278,7 +369,7 @@
     "southern hemisphere",
     "trend analysis"
    ],
-   "n": 4,
+   "n": 5,
    "featured": true
   },
   {
@@ -303,6 +394,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 5.2,
@@ -311,7 +406,7 @@
     "physics-informed"
    ],
    "titleOnly": false,
-   "rank": 5,
+   "rank": 6,
    "summary": {
     "oneLiner": "비행 궤적과 바람장으로 비행운 위치를 먼저 예측하는 '비행 우선' 물리정보 AI로 지상 카메라 비행운 탐지·귀속 정확도를 높였다",
     "question": "지상 카메라 영상에서 비행운을 탐지·추적하고 어떤 항공기가 만들었는지 정확히 귀속할 수 있는가",
@@ -333,8 +428,7 @@
     "attribution",
     "aviation"
    ],
-   "n": 5,
-   "featured": true
+   "n": 6
   },
   {
    "id": "10.5194/acp-26-17471-2026",
@@ -360,6 +454,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 6.8,
@@ -368,7 +466,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 6,
+   "rank": 7,
    "summary": {
     "oneLiner": "2020년 호주 산불이 성층권에 올린 에어로졸의 전구 복사강제력은 구름 조건에 따라 양(+)과 음(−)으로 갈렸다",
     "question": "2020년 호주 신년 대규모 산불(ANYSO)이 성층권에 주입한 에어로졸의 전구 복사강제력은 얼마인가",
@@ -389,7 +487,7 @@
     "pyrocb",
     "biomass burning"
    ],
-   "n": 6
+   "n": 7
   },
   {
    "id": "10.1038/s41612-026-01597-0",
@@ -423,6 +521,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": false,
    "score": 5.6,
@@ -431,7 +533,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 7,
+   "rank": 8,
    "summary": {
     "oneLiner": "정체 조건에서 잔류층에 남은 OVOC가 아침에 광분해되며 다음 날 오존 생성을 화학적으로 증폭한다는 연구(초록 미제공)",
     "question": "제목상, 야간 잔류층(residual layer)에 축적된 산소함유 VOC(OVOC)의 아침 광분해가 다음 날 지표 오존을 얼마나 높이는지 규명하려는 연구로 보임",
@@ -451,7 +553,7 @@
     "photolysis",
     "stagnation"
    ],
-   "n": 7
+   "n": 8
   },
   {
    "id": "10.1038/s41612-026-01621-3",
@@ -484,6 +586,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": false,
    "score": 5.9,
@@ -493,7 +599,7 @@
    ],
    "termsAi": [],
    "titleOnly": false,
-   "rank": 8,
+   "rank": 9,
    "summary": {
     "oneLiner": "위성 산출물로 보면 중국 도시·비도시의 오염 빈도는 비슷하지만 발생원 양상은 다르다는 연구(초록 미제공)",
     "question": "제목상, 위성 자료로 중국 도시와 비도시 지역의 대기오염 발생 빈도와 발생원 패턴을 비교하려는 연구로 보임",
@@ -511,70 +617,6 @@
     "urban-rural",
     "china",
     "source pattern"
-   ],
-   "n": 8
-  },
-  {
-   "id": "10.1021/acs.est.6c09433",
-   "category": "대기환경",
-   "preprint": false,
-   "title": "Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation",
-   "authors": [
-    "Mudi Ma",
-    "Tao Yang",
-    "Haiyang Gao",
-    "Xiangbo Feng",
-    "Yutao Chen",
-    "Jihui Xiang",
-    "Roong Jien Wong",
-    "Qiyuan Liu",
-    "Lu Li",
-    "Chi He"
-   ],
-   "journal": "Environmental Science & Technology",
-   "journalAbbr": "ES&T",
-   "publisher": "ACS",
-   "jif": 12.2,
-   "pubDate": "2026-12-07",
-   "created": "2026-12-07",
-   "doi": "10.1021/acs.est.6c09433",
-   "doiUrl": "https://doi.org/10.1021/acs.est.6c09433",
-   "url": "https://doi.org/10.1021/acs.est.6c09433",
-   "pdfUrl": null,
-   "oaLanding": null,
-   "proxyUrl": null,
-   "isOA": false,
-   "hasAbstract": true,
-   "score": 8.2,
-   "termsAtmos": [
-    "nh3",
-    "no2",
-    "o3",
-    "volatile organic compounds"
-   ],
-   "termsAi": [],
-   "titleOnly": false,
-   "rank": 9,
-   "summary": {
-    "oneLiner": "Cu를 도핑한 페로브스카이트 촉매가 질소함유 VOC 산화에서 활성과 N2 선택성의 상충을 동시에 해결했다",
-    "question": "질소함유 VOC(NVOC) 촉매 산화에서 높은 활성과 N2 선택성을 동시에 얻을 수 있는가",
-    "dataMethod": "Cu 도핑량으로 산소 결함을 조절한 메조다공성 LaCuxMn1–xO3 페로브스카이트를 합성해 n-부틸아민 산화 성능과 반응 기작을 분석",
-    "findings": [
-     "LaCu0.4Mn0.6O3가 300 °C에서 CO2 수율 100%, 350 °C에서 N2 선택성 최대 93.9%(LaMnO3는 85.5%)",
-     "격자산소가 250 °C 이하에서 NO2 생성을 촉진해 내부 fast SCR을 가속, 250 °C 이상에서는 Cu 사이트가 내부 SCR 효율을 좌우",
-     "넓은 온도 범위에서 NH3·NOx 같은 유독 부산물을 억제"
-    ],
-    "limitations": "단일 모델 화합물(n-부틸아민) 실험으로, 실제 배가스 혼합물·장기 내구성은 초록상 언급 없음",
-    "aiMethod": "해당 없음",
-    "benchmark": "VOC 저감 기술 연구 시, 반응 온도 구간별로 작동 기작이 바뀌는 점을 분리해 설명하는 방식이 참고됨",
-    "basis": "abstract"
-   },
-   "tags": [
-    "voc",
-    "catalytic oxidation",
-    "perovskite",
-    "selective catalytic reduction",
-    "n2 selectivity"
    ],
    "n": 9
   },
@@ -609,6 +651,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosenv.2026.122538",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
    "isOA": false,
    "hasAbstract": false,
    "score": 6.3,
@@ -661,6 +707,10 @@
    "pdfUrl": null,
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.jclepro.2026.150167",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
    "isOA": false,
    "hasAbstract": false,
    "score": 5.1,
@@ -711,6 +761,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.00613",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 17.2,
@@ -774,6 +828,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2611.36744",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 5.2,
@@ -828,6 +886,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.06265",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 6.4,
@@ -882,6 +944,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2611.28455",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 5.2,
@@ -934,6 +1000,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.06736",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 10.4,
@@ -989,6 +1059,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.03601",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 11.9,
@@ -1043,6 +1117,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2611.40084",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 10.4,
@@ -1099,6 +1177,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.02784",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 10.4,
@@ -1157,6 +1239,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2612.04572",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 11.0,
@@ -1213,6 +1299,10 @@
    "pdfUrl": "https://arxiv.org/pdf/2611.30198",
    "oaLanding": null,
    "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
    "isOA": true,
    "hasAbstract": true,
    "score": 12.4,

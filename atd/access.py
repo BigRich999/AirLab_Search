@@ -40,6 +40,8 @@ def status(acc=None):
     acc = acc or load_access()
     out = {"unpaywall": bool(acc.get("unpaywall", {}).get("enabled") and _email()),
            "institution_proxy": _active(acc.get("institution_proxy"))}
+    for sub in acc.get("subscriptions") or []:
+        out[sub["name"]] = bool(sub.get("enabled"))
     for k, v in (acc.get("publishers") or {}).items():
         out[k] = _active(v) and bool(v.get("env"))
     return out
@@ -60,6 +62,13 @@ def proxy_url(url, acc):
     prefix = os.environ["INSTITUTION_PROXY_PREFIX"]
     # 'login?url=' 형식은 원본 URL을 그대로, 그 외에는 그대로 이어붙임
     return prefix + (urllib.parse.quote(url, safe=":/") if prefix.endswith("=") else url)
+
+
+def subscription_for(doi, acc):
+    for sub in acc.get("subscriptions") or []:
+        if sub.get("enabled") and any(doi.startswith(x) for x in sub.get("doi_prefixes", [])):
+            return sub
+    return None
 
 
 def _publisher_for(doi, acc):
@@ -88,14 +97,18 @@ def unpaywall(doi):
 
 # ── 출판사 API: 초록 보강 ──────────────────────────────────────────────────
 def _elsevier_abstract(doi):
+    """ScienceDirect Article Retrieval → (없으면) Scopus Abstract Retrieval 순으로 초록 조회."""
     h = {"X-ELS-APIKey": os.environ["ELSEVIER_API_KEY"], "Accept": "application/json", **UA}
     if os.getenv("ELSEVIER_INSTTOKEN"):
         h["X-ELS-Insttoken"] = os.environ["ELSEVIER_INSTTOKEN"]
-    r = requests.get(f"https://api.elsevier.com/content/abstract/doi/{doi}", headers=h, timeout=30)
-    if r.status_code != 200:
-        return None
-    core = r.json().get("abstracts-retrieval-response", {}).get("coredata", {})
-    return core.get("dc:description")
+    for url, root in ((f"https://api.elsevier.com/content/article/doi/{doi}", "full-text-retrieval-response"),
+                      (f"https://api.elsevier.com/content/abstract/doi/{doi}", "abstracts-retrieval-response")):
+        r = requests.get(url, headers=h, params={"view": "META_ABS"} if "article" in url else None, timeout=30)
+        if r.status_code == 200:
+            ab = (r.json().get(root, {}).get("coredata", {}) or {}).get("dc:description")
+            if ab:
+                return ab
+    return None
 
 
 def _springer_abstract(doi):
@@ -162,6 +175,10 @@ def attach_links(papers, acc=None, use_unpaywall=True):
             time.sleep(0.1)
         p["pdf_url"] = pdf
         p["proxy_url"] = proxy_url(p["doi_url"], acc) if not p.get("is_oa") else None
+        sub = subscription_for(p.get("doi") or "", acc)
+        if sub and not p.get("is_oa"):
+            p["sub_url"] = sub["url"].format(doi=p["doi"])
+            p["sub_label"] = sub["label"]
     return papers
 
 
@@ -223,4 +240,7 @@ def download(paper, acc=None, out_dir=None):
             return name, str(fname)
 
     link = proxy_url(doi_url(doi), acc) or doi_url(doi) or paper.get("url")
+    sub = subscription_for(doi, acc)
+    if sub:
+        return "manual", f"{link}  ← {sub['howto']}"
     return "manual", link

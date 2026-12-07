@@ -103,6 +103,9 @@ a{color:inherit} button,input,select{font:inherit;color:inherit}
 .lk.doi{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-family:var(--mono);font-size:12px;white-space:normal}
 .lk.oa{background:var(--mint-soft);color:var(--mint);border-color:transparent;font-weight:700}
 .lk.lock{color:var(--ink-3);border-style:dashed}
+.lk.sub{background:var(--c3s);color:var(--c3);border-color:transparent;font-weight:700}
+.badge.focus{background:var(--warn-soft);color:var(--warn);font-weight:700}
+.card.is-focus{box-shadow:inset 5px 0 0 var(--warn),var(--shadow)}
 .lk.copy{cursor:pointer;background:transparent}
 .one{margin-top:12px;padding:10px 14px;background:var(--accent-soft);border-radius:12px;font-size:15px;line-height:1.65}
 .one b{color:var(--accent)}
@@ -158,7 +161,7 @@ mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
   <div class="brand">
     <div class="kicker">AirLab Search · Daily</div>
     <h1>대기환경 <span>연구동향</span> 데일리</h1>
-    <p>IF 3.0 이상 대기환경 학술지 13종 + arXiv 프리프린트 · 매일 밤 11시 발간 · 대기환경 / AI×대기환경 / AI×환경(벤치마킹)</p>
+    <p>IF 3.0 이상 대기환경 학술지 13종 + arXiv 프리프린트 · 매일 밤 11시 발간 · 🎯 대기오염물질·저감·탄소저감·폐가스 연구 우선</p>
   </div>
   <div style="display:flex;gap:8px">
     <button class="icon-btn" id="themeBtn" title="화면 모드">◐ 모드</button>
@@ -183,7 +186,7 @@ mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
   <section id="view"><div class="empty">불러오는 중…</div></section>
 </main>
 <footer class="foot">
-  원문 링크: <b>DOI</b>는 항상 표기 · 🔓 무료 공개본 · 🏛️ 기관 구독(설정 시) · 🔒 구독 필요 — 서지 정보는 Crossref/OpenAlex/arXiv 메타데이터를 그대로 사용합니다.
+  원문 링크: <b>DOI</b>는 항상 표기 · 🔓 무료 공개본 · 🏛️ ScienceDirect(전남대 계정 로그인 후 열기) · 🔒 구독 필요 — 서지 정보는 Crossref/OpenAlex/arXiv 메타데이터를 그대로 사용합니다.
   초록 원문은 게시하지 않습니다. · 필터 기준과 학술지 목록은 저장소의 <code>config/</code>에 있습니다.
 </footer>
 <div class="toast" id="toast"></div>
@@ -215,8 +218,9 @@ function linksHTML(it){
   if(it.pdfUrl) o.push(`<a class="lk oa" href="${esc(it.pdfUrl)}" target="_blank" rel="noopener">🔓 PDF</a>`);
   else if(it.oaLanding) o.push(`<a class="lk oa" href="${esc(it.oaLanding)}" target="_blank" rel="noopener">🔓 무료 공개본</a>`);
   else if(it.isOA) o.push(`<span class="lk oa">🔓 오픈액세스</span>`);
+  if(it.subUrl) o.push(`<a class="lk sub" href="${esc(it.subUrl)}" target="_blank" rel="noopener" title="sciencedirect.com에서 전남대 계정으로 로그인한 상태에서 열면 원문을 볼 수 있습니다">${esc(it.subLabel||"🏛️ 기관 구독 계정")}</a>`);
   if(it.proxyUrl) o.push(`<a class="lk" href="${esc(it.proxyUrl)}" target="_blank" rel="noopener">🏛️ 기관 구독</a>`);
-  if(!(it.pdfUrl||it.oaLanding||it.isOA||it.proxyUrl)) o.push(`<span class="lk lock">🔒 구독 필요</span>`);
+  if(!(it.pdfUrl||it.oaLanding||it.isOA||it.proxyUrl||it.subUrl)) o.push(`<span class="lk lock">🔒 구독 필요</span>`);
   if(it.doi) o.push(`<button class="lk copy" data-copy="${esc(citation(it))}" title="인용 정보 복사">📋 인용 복사</button>`);
   return `<div class="links">${o.join("")}</div>`;
 }
@@ -237,8 +241,8 @@ function card(it, date, full){
     ${s.aiMethod && s.aiMethod!=="해당 없음"?`<div class="row"><div class="k">AI 기법</div><div>${esc(s.aiMethod)}</div></div>`:""}
     <div class="row bench"><div class="k">💡 벤치마킹</div><div>${esc(s.benchmark)}</div></div>`;
   const tags = (it.tags||[]).length? `<div class="tags">${it.tags.map(t=>`<button class="tag" data-q="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:"";
-  return `<article class="card ${full?"feat":"compact"}" id="n${it.n}" style="${catStyle(cat)}">
-    <div class="c-top"><span class="cat">${esc(cat)}</span><span class="num">#${it.n}</span>${ai}${basis}${it.featured?`<span class="badge" style="background:var(--accent-soft);color:var(--accent)">⭐ 정독 추천</span>`:""}</div>
+  return `<article class="card ${full?"feat":"compact"} ${it.focus?"is-focus":""}" id="n${it.n}" style="${catStyle(cat)}">
+    <div class="c-top"><span class="cat">${esc(cat)}</span><span class="num">#${it.n}</span>${it.focus?`<span class="badge focus" title="${esc((it.termsFocus||[]).join(", "))}">🎯 연구 초점</span>`:""}${ai}${basis}${it.featured?`<span class="badge" style="background:var(--accent-soft);color:var(--accent)">⭐ 정독 추천</span>`:""}</div>
     <h3>${esc(it.title)}</h3>${bib(it)}
     <div class="one"><b>한 줄 요약</b> ${esc(s.oneLiner)}</div>
     ${full? `<div class="det">${rows}</div>${tags}` : `<details class="more"><summary>▸ 자세히 (질문·방법·결과·벤치마킹)</summary><div class="det">${rows}</div>${tags}</details>`}
@@ -253,7 +257,7 @@ function renderRail(){
 }
 
 function passFilter(it){
-  if(S.cat!=="all"){ if(S.cat==="프리프린트"){ if(!it.preprint) return false; } else if(it.category!==S.cat || it.preprint) return false; }
+  if(S.cat!=="all"){ if(S.cat==="프리프린트"){ if(!it.preprint) return false; } else if(S.cat==="focus"){ if(!it.focus) return false; } else if(it.category!==S.cat || it.preprint) return false; }
   if(S.journal!=="all" && it.journalAbbr!==S.journal) return false;
   if(S.oa && !(it.pdfUrl||it.oaLanding||it.isOA)) return false;
   return true;
@@ -269,15 +273,15 @@ async function renderDaily(){
   const vis = items.filter(passFilter);
   const feat = vis.filter(x=>x.featured), rest = vis.filter(x=>!x.featured && !x.titleOnly && !x.preprint), pre = vis.filter(x=>x.preprint && !x.titleOnly), tonly = vis.filter(x=>x.titleOnly);
   const brief = (S.index.weekly||[]).concat(S.index.monthly||[]).filter(b=>b.to<=d.date && b.to>=addDays(d.date,-1));
-  const chips = [["all","전체"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>{ const n = v==="all"? items.length : v==="프리프린트"? items.filter(x=>x.preprint).length : items.filter(x=>x.category===v&&!x.preprint).length;
-    return `<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":catStyle(v)}">${esc(l)} ${n}</button>`; }).join("");
+  const chips = [["all","전체"],["focus","🎯 연구 초점"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>{ const n = v==="all"? items.length : v==="focus"? items.filter(x=>x.focus).length : v==="프리프린트"? items.filter(x=>x.preprint).length : items.filter(x=>x.category===v&&!x.preprint).length;
+    return `<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":v==="focus"?"--cc:var(--warn);--cs:var(--warn-soft)":catStyle(v)}">${esc(l)} ${n}</button>`; }).join("");
   $("#view").innerHTML = `
     <div class="panel dayhead">
       <div class="meta"><span>${esc(f.full)}</span><span>수집 ${esc(d.window)}</span><span>${esc(d.source)}</span></div>
       <h2>${esc(d.headline)}</h2>
       ${(d.trends||[]).length?`<ul class="trend-list">${d.trends.map(t=>`<li>${linkRefs(esc(t))}</li>`).join("")}</ul>`:""}
       ${d.aiWatch?`<div class="aiwatch"><b>🤖 AI Watch</b> ${linkRefs(esc(d.aiWatch))}</div>`:""}
-      <div class="stats"><span class="stat">학술지 <b>${c.journals}</b>편</span><span class="stat">프리프린트 <b>${c.preprints}</b>편</span><span class="stat">상세 요약 <b>${c.detailed}</b>편</span>${c.titleOnly?`<span class="stat">서지만 <b>${c.titleOnly}</b>편</span>`:""}<span class="stat">신규 확인 <b>${c.fetchedNew??"-"}</b>편</span></div>
+      <div class="stats">${c.focus?`<span class="stat" style="background:var(--warn-soft)">🎯 연구 초점 <b>${c.focus}</b>편</span>`:""}<span class="stat">학술지 <b>${c.journals}</b>편</span><span class="stat">프리프린트 <b>${c.preprints}</b>편</span><span class="stat">상세 요약 <b>${c.detailed}</b>편</span>${c.titleOnly?`<span class="stat">서지만 <b>${c.titleOnly}</b>편</span>`:""}<span class="stat">신규 확인 <b>${c.fetchedNew??"-"}</b>편</span></div>
       ${brief.map(b=>`<div class="brief"><h4>📈 ${b.period==="week"?"주간":"월간"} 동향 (${esc(b.from)} ~ ${esc(b.to)})</h4><div style="font-size:14.5px;color:var(--ink-2)">${esc(b.summary)}</div><a href="#trends" style="font-size:13px;color:var(--mint);font-weight:700">동향 화면에서 자세히 →</a></div>`).join("")}
     </div>
     <div class="filters">${chips}
@@ -317,6 +321,7 @@ async function renderTrends(){
   $("#view").innerHTML = `
     <div class="kpis">
       <div class="kpi"><div class="v">${t.recentN}</div><div class="l">최근 ${t.recentWeeks}주 수집 논문</div></div>
+      <div class="kpi" style="border-color:var(--warn)"><div class="v" style="color:var(--warn)">${t.focusN||0}</div><div class="l">🎯 연구 초점 (저감·탄소)</div></div>
       ${CATS.map(c=>`<div class="kpi" style="${catStyle(c)}"><div class="v" style="color:var(--cc)">${t.categories[c]||0}</div><div class="l">${c}</div></div>`).join("")}
       <div class="kpi"><div class="v" style="font-size:20px;line-height:1.5">${top?esc(top.term):"-"}</div><div class="l">가장 빠르게 늘어난 키워드${top?` (${top.ratio}×)`:""}</div></div>
     </div>
@@ -325,6 +330,7 @@ async function renderTrends(){
     <div class="grid2">
       <div class="panel"><h3>🚀 부상 키워드</h3><div class="sub">최근 ${t.recentWeeks}주 비중 ÷ 이전 ${t.baselineWeeks}주 비중 (최근 3편 이상) · 클릭하면 검색</div>${hbars(t.emerging,"ratio","var(--c3)",true)}${t.baseN<100?`<div class="sub" style="margin-top:8px">기준 구간 표본 ${t.baseN}편 — 해석에 주의</div>`:""}</div>
       <div class="panel"><h3>🔤 상위 키워드</h3><div class="sub">최근 ${t.recentWeeks}주 출현 논문 수</div>${hbars(t.topTerms,"n","var(--accent)",true)}</div>
+      <div class="panel" style="border-color:var(--warn)"><h3>🎯 연구 초점 키워드</h3><div class="sub">대기오염물질 저감·폐가스 처리·탄소저감, 최근 ${t.recentWeeks}주 · 클릭하면 검색</div>${hbars(t.focusTerms||[],"n","var(--warn)",true)}</div>
       <div class="panel"><h3>🤖 AI 기법</h3><div class="sub">최근 ${t.recentWeeks}주, AI 트랙 용어 기준</div>${hbars(t.aiMethods,"n","var(--c1)",true)}</div>
       <div class="panel"><h3>📰 학술지 분포</h3><div class="sub">최근 ${t.recentWeeks}주</div>${hbars(t.journals,"n","var(--mint)",false)}</div>
     </div>`;
@@ -341,13 +347,14 @@ async function renderSearch(){
   if(!S.catalog){ $("#view").innerHTML=`<div class="empty">누적 데이터를 불러오는 중…</div>`; try{ S.catalog = await getJSON("data/catalog.json"); }catch(e){ $("#view").innerHTML=`<div class="panel empty">누적 데이터가 아직 없습니다.</div>`; return; } }
   const q=S.q.trim().toLowerCase(), terms=q.split(/\s+/).filter(Boolean);
   const hay = c => [c.t,c.a,c.j,c.doi,c.o,(c.tg||[]).join(" "),(c.tm||[]).join(" ")].join(" ").toLowerCase();
-  let res = S.catalog.filter(c => (S.cat==="all" || (S.cat==="프리프린트"? c.x : (c.c===S.cat && !c.x))) && terms.every(t=>hay(c).includes(t)));
+  let res = S.catalog.filter(c => (S.cat==="all" || (S.cat==="focus"? c.f : S.cat==="프리프린트"? c.x : (c.c===S.cat && !c.x))) && terms.every(t=>hay(c).includes(t)));
+  res.sort((a,b)=> (b.f||0)-(a.f||0) || b.e.localeCompare(a.e));
   const total=res.length; res=res.slice(0,300);
   const hl = s => { let h=esc(s); terms.forEach(t=>{ if(t.length>1) h=h.replace(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi"),m=>`<mark>${m}</mark>`); }); return h; };
-  const chips = [["all","전체"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>`<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":catStyle(v)}">${esc(l)}</button>`).join("");
+  const chips = [["all","전체"],["focus","🎯 연구 초점"],...CATS.map(x=>[x,x]),["프리프린트","프리프린트"]].map(([v,l])=>`<button class="fchip" data-cat="${esc(v)}" aria-pressed="${S.cat===v}" style="${v==="all"?"":v==="focus"?"--cc:var(--warn);--cs:var(--warn-soft)":catStyle(v)}">${esc(l)}</button>`).join("");
   $("#view").innerHTML = `<div class="filters">${chips}<span class="sub" style="font-size:13px;color:var(--ink-3)">${q?`"${esc(S.q)}" `:""}${total.toLocaleString()}편 ${total>300?"(상위 300편 표시)":""} · 발간분 + 동향 기준선(요약 없음)</span></div>
     <div class="panel">${res.length? res.map(c=>`<div class="result" style="${catStyle(c.x?"프리프린트":c.c)}">
-      <div class="c-top"><span class="cat">${esc(c.x?"프리프린트":c.c)}</span><span class="num">${esc(c.e)}</span>${c.p?`<a class="badge" href="#${c.d}/n${c.n}" style="text-decoration:none;background:var(--accent-soft);color:var(--accent)">📄 ${esc(c.d)} 발간호 #${c.n}</a>`:`<span class="badge">기준선 · 요약 없음</span>`}</div>
+      <div class="c-top"><span class="cat">${esc(c.x?"프리프린트":c.c)}</span>${c.f?`<span class="badge focus">🎯 연구 초점</span>`:""}<span class="num">${esc(c.e)}</span>${c.p?`<a class="badge" href="#${c.d}/n${c.n}" style="text-decoration:none;background:var(--accent-soft);color:var(--accent)">📄 ${esc(c.d)} 발간호 #${c.n}</a>`:`<span class="badge">기준선 · 요약 없음</span>`}</div>
       <div style="font-weight:700;margin-top:4px">${hl(c.t)}</div>
       <div class="bib">${c.a?hl(c.a)+" · ":""}<span class="jr">${hl(c.j)}</span>${c.doi?` · <a href="https://doi.org/${esc(c.doi)}" target="_blank" rel="noopener" style="color:var(--accent)">DOI ${esc(c.doi)}</a>`:c.u?` · <a href="${esc(c.u)}" target="_blank" rel="noopener" style="color:var(--accent)">원문</a>`:""}</div>
       ${c.o?`<div style="font-size:14px;color:var(--ink-2);margin-top:2px">💬 ${hl(c.o)}</div>`:""}

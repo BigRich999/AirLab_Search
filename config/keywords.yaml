@@ -73,15 +73,45 @@ tracks:
       - {t: "data fusion|data assimilation", w: 0.6}
       - {t: "reinforcement learning|generative|diffusion model|\\bgan\\b", w: 1.0}
 
+  # ── 트랙 3: 연구 초점 — 대기오염물질 저감·폐가스 처리·탄소저감 (상위 노출) ──────
+  # anchor: 범위가 넓은 학술지(엄격 모드)에서도 이 용어만으로 대기 관련성이 인정됨
+  focus:
+    label: 연구 초점
+    min_score: 2
+    terms:
+      # 폐가스·배가스 처리
+      - {t: "flue gas(es)?|exhaust gas(es)?|waste gas(es)?|off-gas|tail gas|stack gas", w: 1.5, anchor: true}
+      - {t: "selective catalytic reduction|selective non-catalytic reduction|\\bscr\\b|\\bsncr\\b|denitration|de-?nox|nh3-scr", w: 1.5, anchor: true}
+      - {t: "desulfuri[sz]ation|\\bfgd\\b|denitrification and desulfuri\\w*|simultaneous (removal|desulfuri\\w*)", w: 1.5, anchor: true}
+      - {t: "(nox|no|so2|h2s|nh3|hg0?|elemental mercury|mercury|vocs?|volatile organic compounds?|formaldehyde|toluene|benzene|odou?rs?|n2o|ch4|methane) (removal|abatement|elimination|control|capture|adsorption|oxidation|decomposition|degradation|conversion)", w: 1.8, anchor: true}
+      - {t: "catalytic (oxidation|combustion)|thermal oxidi[sz]er|regenerative thermal", w: 1.0}
+      - {t: "electrostatic precipitat\\w*|bag ?filters?|fabric filters?|wet scrubb\\w*|scrubbers?|cyclone separat\\w*", w: 1.5, anchor: true}
+      - {t: "particulate (matter )?(removal|control|filtration|capture)|dust removal|particle filtration", w: 1.5, anchor: true}
+      - {t: "non-thermal plasma|plasma[- ]catal\\w*", w: 1.2}
+      - {t: "photocatalytic (oxidation|degradation) of (gaseous|vocs?|toluene|formaldehyde|nox|no)", w: 1.5, anchor: true}
+      - {t: "air purification|air purifiers?|air cleaners?|indoor air (purification|cleaning)", w: 1.2, anchor: true}
+      - {t: "(emission|pollution|pollutant) (control|abatement|mitigation|reduction) (technolog\\w*|system|device|strateg\\w*)", w: 1.2, anchor: true}
+      - {t: "after-?treatment|diesel particulate filter|three-way catalyst|catalytic converter|soot oxidation", w: 1.5, anchor: true}
+      # 탄소저감
+      - {t: "carbon capture|co2 capture|\\bccus?\\b|direct air capture|post-combustion capture", w: 1.8, anchor: true}
+      - {t: "co2 (adsorption|absorption|conversion|utili[sz]ation|hydrogenation|reduction|mineraliz\\w*|sequestration|storage|methanation)|co2-to-\\w+", w: 1.6, anchor: true}
+      - {t: "carbon (emission )?reduction|ghg (emission )?reduction|greenhouse gas (mitigation|reduction)|emission reduction", w: 1.0}
+      - {t: "decarboni[sz]ation|carbon neutral\\w*|net[- ]zero|low[- ]carbon", w: 0.8}
+      - {t: "methane (mitigation|abatement|oxidation)|n2o (abatement|decomposition|mitigation)", w: 1.5, anchor: true}
+
 # 분류 규칙 (filtering.py)
 #  - atmos ≥ min & ai ≥ min  → "AI×대기환경"   (최우선)
 #  - atmos ≥ min              → "대기환경"
 #  - ai ≥ min                 → "AI×환경(벤치마킹)"
 #  - 그 외                     → 제외
+#  연구 초점(focus): atmos 점수에 합산되어 대기 관련성 판단에 쓰이고, focus ≥ min 이면 '🎯 연구 초점'
+#  표시 + 점수 가산(focus_bonus)으로 목록·발간 순위 최상위에 노출
 
 # 엄격 모드: journals.yaml에서 strict: true 인 학술지(범위가 넓은 환경 학술지)에 적용
 #  - 대기환경: anchor(핵심 대기 용어) 1개 이상 필수 + 점수 기준 상향
 #  - AI: 점수 기준 상향 (제목에 명시적 AI 용어가 있어야 통과하는 수준)
+focus_bonus: 6            # 연구 초점 논문 가산점
+
 strict:
   atmos_min: 3
   ai_min: 4

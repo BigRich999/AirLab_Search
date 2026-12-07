@@ -52,11 +52,17 @@ def classify(papers, keywords, min_total=2.0):
             continue
         sc = score(p, tracks, title_w)
         a, ai = sc["atmos"][0], sc["ai"][0]
+        fo = sc["focus"][0] if "focus" in sc else 0.0
+        fo_anchor = sc["focus"][2] if "focus" in sc else False
+        # 'low-carbon', 'net-zero' 같은 약한 용어만으로는 연구 초점으로 보지 않음 (기술 용어 anchor 또는 점수 4 이상)
+        is_focus = "focus" in tracks and fo >= tracks["focus"]["min"] and (fo_anchor or fo >= 4)
+        air = a + fo  # 저감·탄소 용어도 대기 관련성으로 인정
         if p.get("strict"):
-            is_a = a >= strict.get("atmos_min", 3) and (sc["atmos"][2] or not strict.get("require_anchor"))
+            is_a = air >= strict.get("atmos_min", 3) and (
+                sc["atmos"][2] or fo_anchor or not strict.get("require_anchor"))
             is_ai = ai >= strict.get("ai_min", 4)
         else:
-            is_a, is_ai = a >= tracks["atmos"]["min"], ai >= tracks["ai"]["min"]
+            is_a, is_ai = air >= tracks["atmos"]["min"], ai >= tracks["ai"]["min"]
         if is_a and is_ai:
             cat = CATS[0]
         elif is_a:
@@ -65,17 +71,20 @@ def classify(papers, keywords, min_total=2.0):
             cat = CATS[2]
         else:
             continue
-        total = a + ai + (3 if cat == CATS[0] else 0) + 2 * p.get("journal_weight", 0.5)
+        total = air + ai + (3 if cat == CATS[0] else 0) + 2 * p.get("journal_weight", 0.5)
+        if is_focus:
+            total += keywords.get("focus_bonus", 6)
         if total < min_total:
             continue
         p.update({
-            "category": cat,
-            "score_atmos": a, "score_ai": ai, "score": round(total, 2),
+            "category": cat, "focus": is_focus,
+            "score_atmos": a, "score_ai": ai, "score_focus": fo, "score": round(total, 2),
             "terms_atmos": sc["atmos"][1], "terms_ai": sc["ai"][1],
+            "terms_focus": sc["focus"][1] if "focus" in sc else [],
         })
         kept.append(p)
     # 정렬: 카테고리 우선순위 → 점수
-    kept.sort(key=lambda p: (CATS.index(p["category"]), -p["score"]))
+    kept.sort(key=lambda p: (not p["focus"], CATS.index(p["category"]), -p["score"]))
     return kept
 
 
@@ -96,5 +105,5 @@ def select_by_quota(papers, quota, max_total):
         chosen.sort(key=lambda p: -p["score"])
         rest = chosen[max_total:] + rest
         chosen = chosen[:max_total]
-    key = lambda p: (CATS.index(p["category"]), -p["score"])
+    key = lambda p: (not p.get("focus"), CATS.index(p["category"]), -p["score"])
     return sorted(chosen, key=key), sorted(rest, key=key)

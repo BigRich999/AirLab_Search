@@ -13,13 +13,14 @@
 - **발간 작업 시작 시 수집을 한 번 직접 실행합니다**: GitHub MCP `actions_run_trigger`(method=run_workflow, owner=BigRich999, repo=AirLab_Search, workflow_id=collect.yml, ref=main) → 약 3분 뒤 `git pull`. 22:07 예약이 늦어져도 최신분을 합치기 위함입니다(같은 날 여러 번 실행해도 `raw/D.json`에 합쳐짐). 트리거가 실패하면 있는 파일로 진행합니다.
 - 출판사·Crossref·OpenAlex 사이트를 셸로 직접 긁지 않습니다(수집은 Actions의 일).
 - `raw/D.json` 구조: `date`, `window`, `source`, `runs[]`, `counts`(fetchedNew·journals·preprints·noAbstract), `access`, `items[]`.
-  - `items[]`: `id`, `category`(AI×대기환경 | 대기환경 | AI×환경(벤치마킹)), `score`, `terms_atmos`, `terms_ai`, `title`, `authors`, `journal`, `journal_abbr`, `publisher`, `jif`, `pub_date`, `created`, `doi`, `doi_url`, `pdf_url`, `proxy_url`, `is_oa`, `has_abstract`, `preprint`.
+  - `items[]`: `id`, `category`(AI×대기환경 | 대기환경 | AI×환경(벤치마킹)), `focus`(🎯 연구 초점: 저감·폐가스·탄소저감), `terms_focus`, `score`, `terms_atmos`, `terms_ai`, `title`, `authors`, `journal`, `journal_abbr`, `publisher`, `jif`, `pub_date`, `created`, `doi`, `doi_url`, `pdf_url`, `proxy_url`, `is_oa`, `has_abstract`, `preprint`.
 - `raw/D.json`이 **없으면** 발간을 중단하고 `raw/_state.json`의 `lastRunAt`과 함께 원인을 알림으로 보냅니다(사실을 지어내지 않음). 수동 재수집: GitHub → Actions → "논문 수집" → Run workflow.
 - `items`가 **비어 있으면**(주말 등) 짧은 헤드라인("오늘은 필터를 통과한 신규 논문이 없습니다")으로 발간하고 메일도 보냅니다.
 
 ## 2. 초록 확보
 - `python3 -m atd.cli abstracts --date D` → `.cache/abstracts/D.json`(`{id: 초록}`, Git 제외).
 - 초록은 공개 저장소에 저장·게시하지 않습니다(출판사 저작물). 요약의 근거로만 씁니다.
+- ScienceDirect(Elsevier) 원문은 사람(연구자)이 전남대 계정으로 로그인해야 열 수 있습니다. 예약 작업은 로그인하지 않습니다(계정·비밀번호 사용 금지).
 - 초록이 빈 논문(주로 Elsevier, 약 절반)은 WebSearch로 제목(따옴표)을 검색해 공개 초록을 찾습니다. **검색 결과에 나온 주소만** WebFetch 합니다(최대 10편, 실패해도 진행).
   - 찾으면 `basis: "web"`, 못 찾으면 `basis: "title"`.
 
@@ -27,7 +28,9 @@
 - 학술지 논문은 **전편 상세 요약**합니다(상한 `config/settings.yaml`의 `publish.max_detailed` = 30편). 30편을 넘으면 점수(`score`)와 관련도 순으로 30편만 요약하고 나머지는 notes에 넣지 않습니다(자동으로 '서지만' 수록).
 - 프리프린트(`preprint: true`)도 요약합니다(상한 안에서).
 - `rank`: **학술지 논문에 1부터** 중요도 순으로 매기고, **프리프린트는 그 다음 번호**를 이어 붙입니다. 이렇게 하면 웹의 번호 `#n` = `rank`가 됩니다.
-  - 중요도: 대기환경 연구자에게의 의미 40%, 방법·데이터의 새로움 25%, AI×대기환경 우선 20%, 학술지 영향력 15%. 상위 5편이 "정독 추천"이 됩니다.
+  - **연구 초점 최우선**: 연구자의 분야는 **대기오염물질, 오염물질 저감, 탄소저감(CO2 포집·전환·저장 등), 폐가스(배가스) 저감**입니다. raw의 `focus: true`(🎯) 논문을 **항상 맨 앞 순위**에 둡니다. `focus`가 false여도 내용상 이 분야(예: 촉매·흡착·SCR·탈황·VOC 처리·CO2 포집, 배출 저감 효과 평가)면 focus 논문 바로 다음에 둡니다.
+  - 그다음 중요도: 대기오염물질 연구로서의 의미 35%, 방법·데이터의 새로움 25%, AI×대기환경 20%, 학술지 영향력 20%. 상위 5편이 "정독 추천"이 됩니다.
+  - focus 논문의 `benchmark`에는 저감 효율·운전 조건·내구성·비용 등 **현장 적용 관점의 시사점**을 씁니다. headline·trends에도 focus 논문이 있으면 첫 항목에 "🎯 연구 초점"으로 적습니다.
 
 ## 4. 요약 작성 — `notes/D.json`
 ```json

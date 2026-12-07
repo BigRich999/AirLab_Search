@@ -91,7 +91,8 @@ def main():
                 "a": (a[0] + (" 외" if len(a) > 1 else "")) if a else "",
                 "doi": it.get("doi"), "u": it.get("doiUrl"),
                 "o": (it.get("summary") or {}).get("oneLiner", ""), "tg": it.get("tags", []),
-                "tm": sorted({norm(t) for t in it.get("termsAtmos", []) + it.get("termsAi", [])} - IGNORE),
+                "tm": sorted({norm(t) for t in it.get("termsAtmos", []) + it.get("termsAi", []) + it.get("termsFocus", [])} - IGNORE),
+                "f": 1 if it.get("focus") else 0, "tf": sorted({norm(t) for t in it.get("termsFocus", [])}),
                 "ta": sorted({norm(t) for t in it.get("termsAi", [])} - IGNORE),
                 "p": 1,
             })
@@ -107,7 +108,8 @@ def main():
                 "d": None, "e": b["date"], "c": b["category"], "x": False, "j": b["journal_abbr"],
                 "t": b["title"], "a": "", "doi": b.get("doi"),
                 "u": f"https://doi.org/{b['doi']}" if b.get("doi") else None, "o": "", "tg": [],
-                "tm": sorted({norm(t) for t in b["terms_atmos"] + b["terms_ai"]} - IGNORE),
+                "tm": sorted({norm(t) for t in b["terms_atmos"] + b["terms_ai"] + b.get("terms_focus", [])} - IGNORE),
+                "f": 1 if b.get("focus") else 0, "tf": sorted({norm(t) for t in b.get("terms_focus", [])}),
                 "ta": sorted({norm(t) for t in b["terms_ai"]} - IGNORE), "p": 0,
             })
     catalog.sort(key=lambda c: c["e"], reverse=True)
@@ -149,6 +151,9 @@ def main():
                       collections.Counter(t for c in recent for t in c["ta"]).most_common(12)],
         "journals": [{"j": j, "n": k} for j, k in collections.Counter(c["j"] for c in recent).most_common()],
         "categories": {c: sum(1 for x in recent if x["c"] == c) for c in CATS},
+        "focusN": sum(1 for x in recent if x.get("f")),
+        "focusTerms": [{"term": t, "n": k} for t, k in
+                       collections.Counter(t for c in recent for t in c.get("tf", [])).most_common(12)],
     }
 
     briefs = {}

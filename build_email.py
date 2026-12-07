@@ -36,6 +36,10 @@ def link(date, n=None):
     return f"{SITE}#{date}" + (f"/n{n}" if n else "")
 
 
+FOCUS_CHIP = ('<span style="display:inline-block;font-size:12px;font-weight:800;border-radius:999px;'
+              'padding:2px 10px;background:#fde9e4;color:#c4553f">🎯 연구 초점</span> ')
+
+
 def chip(c):
     ink, bg = CAT.get(c, (INK2, "#f3eefa"))
     return (f'<span style="display:inline-block;font-size:12px;font-weight:700;border-radius:999px;'
@@ -70,9 +74,11 @@ def links_html(it):
         out.append(f'<a href="{e(it["oaLanding"])}" style="{s.format(c=MINT)}">🔓 무료 공개본</a>')
     elif it.get("isOA"):
         out.append(f'<span style="color:{MINT}">🔓 오픈액세스</span>')
+    if it.get("subUrl"):
+        out.append(f'<a href="{e(it["subUrl"])}" style="{s.format(c="#a8740f")}">{e(it.get("subLabel") or "🏛️ 기관 구독")}</a>')
     if it.get("proxyUrl"):
         out.append(f'<a href="{e(it["proxyUrl"])}" style="{s.format(c=INK2)}">🏛️ 기관 구독</a>')
-    if not (it.get("pdfUrl") or it.get("oaLanding") or it.get("isOA") or it.get("proxyUrl")):
+    if not (it.get("pdfUrl") or it.get("oaLanding") or it.get("isOA") or it.get("proxyUrl") or it.get("subUrl")):
         out.append(f'<span style="color:{INK3}">🔒 구독 필요</span>')
     return " &nbsp;·&nbsp; ".join(out)
 
@@ -110,7 +116,7 @@ def build(date):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{PAPER};border:1px solid {RULE};border-radius:18px;border-collapse:separate">
 <tr><td style="height:6px;border-radius:18px 18px 0 0;{HERO};font-size:0;line-height:0">&nbsp;</td></tr>
 <tr><td style="padding:16px 20px 16px">
-  {chip(it["category"])} <span style="font-size:12px;color:{INK3}">#{it["n"]}</span>
+  {FOCUS_CHIP if it.get("focus") else ""}{chip(it["category"])} <span style="font-size:12px;color:{INK3}">#{it["n"]}</span>
   <div style="font-size:17px;font-weight:800;line-height:1.45;color:{INK};margin-top:6px"><a href="{link(date, it["n"])}" style="color:{INK};text-decoration:none">{e(it["title"])}</a></div>
   {biblio(it)}
   <div style="margin-top:12px;padding:10px 14px;background:{ACCENT_SOFT};border-radius:12px;font-size:14.5px;line-height:1.65;color:{INK}"><b style="color:{ACCENT}">한 줄 요약</b> {e(s["oneLiner"])}</div>
@@ -124,7 +130,7 @@ def build(date):
         s = it.get("summary") or {}
         return f'''
 <tr><td style="padding:12px 0;border-top:1px dashed #e0d8ec">
-  {chip("프리프린트" if it["preprint"] else it["category"])} <span style="font-size:12px;color:{INK3}">#{it["n"]}</span>
+  {FOCUS_CHIP if it.get("focus") else ""}{chip("프리프린트" if it["preprint"] else it["category"])} <span style="font-size:12px;color:{INK3}">#{it["n"]}</span>
   <div style="margin-top:4px;font-size:15px;font-weight:800;line-height:1.5;color:{INK}"><a href="{link(date, it["n"])}" style="color:{INK};text-decoration:none">{e(it["title"])}</a></div>
   {biblio(it)}
   <div style="font-size:13.5px;line-height:1.6;color:{INK};margin-top:6px">💬 {e(s.get("oneLiner", ""))}</div>
@@ -171,7 +177,7 @@ def build(date):
 <tr><td style="{HERO};border-radius:20px;padding:22px 24px">
   <div style="font-size:11px;letter-spacing:2px;color:{ACCENT};font-family:ui-monospace,monospace">AIRLAB SEARCH · DAILY</div>
   <div style="font-size:27px;font-weight:900;color:{INK};letter-spacing:-.5px;margin-top:2px">대기환경 <span style="color:{ACCENT}">연구동향</span> 데일리</div>
-  <div style="font-size:13px;color:{INK2};margin-top:4px">{y}년 {m}월 {dd}일 ({wk}) · 학술지 {c["journals"]}편 · 프리프린트 {c["preprints"]}편 · 상세 요약 {c["detailed"]}편</div>
+  <div style="font-size:13px;color:{INK2};margin-top:4px">{y}년 {m}월 {dd}일 ({wk}) · {("🎯 연구 초점 " + str(c.get("focus", 0)) + "편 · ") if c.get("focus") else ""}학술지 {c["journals"]}편 · 프리프린트 {c["preprints"]}편 · 상세 요약 {c["detailed"]}편</div>
 </td></tr>
 <tr><td style="padding:14px 0">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{PAPER};border:1px solid {RULE};border-radius:18px;border-collapse:separate"><tr><td style="padding:18px 22px">
@@ -189,7 +195,7 @@ def build(date):
 {tonly_html}
 <tr><td style="font-size:12px;line-height:1.7;color:{INK3};padding:4px 6px 20px">
   이 메일은 자동 발간되었으며 웹과 같은 데이터로 만들어집니다. 요약은 초록·공개 정보 기반 AI 생성 결과이므로 인용 전 원문을 확인하세요.<br>
-  매일 밤 11시경 발간 · 🔓 무료 공개본 · 🏛️ 기관 구독 · 🔒 구독 필요
+  매일 밤 11시경 발간 · 🔓 무료 공개본 · 🏛️ ScienceDirect: sciencedirect.com에서 전남대 계정으로 로그인한 뒤 링크를 열면 원문 열람 · 🔒 구독 필요
 </td></tr>
 </table></td></tr></table></body></html>'''
 

@@ -29,11 +29,24 @@ institution_proxy:
   env: [INSTITUTION_PROXY_PREFIX]
   provides: [link]
 
+# 2-1) 기관 구독 계정 (사람이 직접 로그인해서 여는 링크 — 자동 로그인 없음)
+#   ScienceDirect: sciencedirect.com 에서 전남대 이메일 계정으로 로그인하면 구독 저널 원문 열람 가능.
+#   최초 1회는 교내 네트워크에서 로그인해 '원격 접속(Remote access)'을 활성화해 두어야 교외에서도 열립니다.
+#   계정 주소·비밀번호는 이 파일(공개 저장소)에 적지 않습니다.
+subscriptions:
+  - name: sciencedirect
+    enabled: true
+    label: "🏛️ ScienceDirect (전남대 계정)"
+    doi_prefixes: ["10.1016/"]
+    journals: [J. Clean. Prod., Atmos. Environ., Environ. Pollut., Atmos. Res., J. Hazard. Mater., ACCR]
+    url: "https://doi.org/{doi}"      # DOI → ScienceDirect 논문 페이지 (로그인 상태면 원문·PDF 열람)
+    howto: "sciencedirect.com 우측 상단 Sign in → 전남대 이메일 계정으로 로그인 후 링크를 여세요"
+
 # 3) 출판사 공식 API (기관 구독 + 개발자 키 발급 필요) — 추후 키 발급 후 활성화
 publishers:
   elsevier:
     enabled: true
-    env: [ELSEVIER_API_KEY]          # dev.elsevier.com 에서 발급
+    env: [ELSEVIER_API_KEY]          # dev.elsevier.com 에서 전남대 이메일로 가입·발급 (기관 구독 연계)
     optional_env: [ELSEVIER_INSTTOKEN]  # 캠퍼스 밖(GitHub 서버)에서 구독 권한 인증 시 필요 (도서관 문의)
     doi_prefixes: ["10.1016/"]
     provides: [abstract, fulltext]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:55+09:00",
+ "updated": "2026-12-07T23:07+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
  "recentN": 290,
@@ -190,6 +190,12 @@
    "ratio": 3.36
   },
   {
+   "term": "scr",
+   "recent": 3,
+   "base": 1,
+   "ratio": 3.36
+  },
+  {
    "term": "emission inventory",
    "recent": 4,
    "base": 2,
@@ -248,12 +254,6 @@
    "recent": 6,
    "base": 7,
    "ratio": 1.47
-  },
-  {
-   "term": "greenhouse gas",
-   "recent": 9,
-   "base": 11,
-   "ratio": 1.4
   }
  ],
  "aiMethods": [
@@ -356,5 +356,56 @@
   "AI×대기환경": 20,
   "대기환경": 221,
   "AI×환경(벤치마킹)": 49
- }
+ },
+ "focusN": 9,
+ "focusTerms": [
+  {
+   "term": "scr",
+   "n": 3
+  },
+  {
+   "term": "catalytic oxidation",
+   "n": 1
+  },
+  {
+   "term": "selective catalytic reduction",
+   "n": 1
+  },
+  {
+   "term": "vocs oxidation",
+   "n": 1
+  },
+  {
+   "term": "particulate matter capture",
+   "n": 1
+  },
+  {
+   "term": "net-zero",
+   "n": 1
+  },
+  {
+   "term": "co2 capture",
+   "n": 1
+  },
+  {
+   "term": "emission reduction",
+   "n": 1
+  },
+  {
+   "term": "denitration",
+   "n": 1
+  },
+  {
+   "term": "carbon reduction",
+   "n": 1
+  },
+  {
+   "term": "formaldehyde capture",
+   "n": 1
+  },
+  {
+   "term": "nh3-scr",
+   "n": 1
+  }
+ ]
 }

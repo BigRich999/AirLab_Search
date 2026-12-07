@@ -2,15 +2,16 @@
   "date": "2026-12-07",
   "headline": "위성·지상 관측의 간극과 배출원 정량화가 화두 — AI 기상·기후 에뮬레이터가 '통계는 맞히지만 물리는 놓친다'는 검증 연구도 잇따라",
   "trends": [
-    "관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [1], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [4] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호",
-    "위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [3], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [2]",
-    "에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [6], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]",
+    "🎯 연구 초점(폐가스·VOC 저감): Cu 도핑 페로브스카이트 촉매가 질소함유 VOC 산화에서 내부 SCR로 NH3·NOx 부산물을 억제하며 활성과 N2 선택성의 상충을 해소 [1]",
+    "관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [2], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [5] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호",
+    "위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [4], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [3]",
+    "에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [7], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]",
     "AI 에뮬레이터 검증 흐름: 결합 학습 시 인과 민감도 붕괴 [17], 지면 기억(land memory) 손실 [18], ENSO 생성 과정의 불완전 재현 [19] — 통계 재현과 물리 과정 재현은 다르다는 점을 정량화"
   ],
-  "aiWatch": "물리 지식을 입력 구조에 넣는 설계가 성능을 좌우했습니다. 비행 궤적·바람장으로 비행운 위치를 먼저 예측해 탐지 정확도를 높이고 [5], 입자 혼합상태를 학습된 잠재변수 10개로 압축해 WRF에서 그대로 수송합니다 [13]. 대기질 쪽에서는 Aurora 등 AI 예보 모델을 자연어로 연결하는 다중 에이전트 플랫폼이 나왔습니다 [12].",
+  "aiWatch": "물리 지식을 입력 구조에 넣는 설계가 성능을 좌우했습니다. 비행 궤적·바람장으로 비행운 위치를 먼저 예측해 탐지 정확도를 높이고 [6], 입자 혼합상태를 학습된 잠재변수 10개로 압축해 WRF에서 그대로 수송합니다 [13]. 대기질 쪽에서는 Aurora 등 AI 예보 모델을 자연어로 연결하는 다중 에이전트 플랫폼이 나왔습니다 [12].",
   "items": {
     "10.5194/acp-26-17513-2026": {
-      "rank": 1,
+      "rank": 2,
       "oneLiner": "위성과 지상 CO 관측의 배출 추정 차이는 관측 체계에 내재한 구조적 문제이며, 두 자료를 함께 써야 한다",
       "question": "위성(MOPITT)과 지상 관측소 CO 자료가 서로 다른 배출 추정치를 내는 원인은 무엇인가",
       "dataMethod": "2015~2024년 중국·북미·유럽을 대상으로 MOPITT 위성 산출물과 3,300여 개 지상 관측소 CO를 동화(assimilation)하고, 도시-농촌-원격지별 관측/모델 비를 비교",
@@ -22,11 +23,17 @@
       "limitations": "대표성 오차가 '중요한 원인일 가능성'으로 제시되며, 원인별 기여도는 초록상 정량화되지 않음",
       "aiMethod": "해당 없음",
       "benchmark": "국내 지상 측정망 자료로 모델을 평가할 때 도시 측정소 편중에 따른 대표성 오차를 분리해 보는 설계(도시-농촌-원격 구간별 관측/모델 비)를 그대로 적용해 볼 만함",
-      "tags": ["carbon monoxide", "data assimilation", "mopitt", "representation error", "inverse modeling"],
+      "tags": [
+        "carbon monoxide",
+        "data assimilation",
+        "mopitt",
+        "representation error",
+        "inverse modeling"
+      ],
       "basis": "abstract"
     },
     "10.5194/acp-26-17421-2026": {
-      "rank": 2,
+      "rank": 3,
       "oneLiner": "스웨덴 양계·양돈·낙농 농가 주변 1년 NH3 관측에서 모든 지점이 이끼·지의류 임계수준(1 µg m⁻³)을 넘었다",
       "question": "북유럽 축종별 농가 주변 암모니아(NH3) 농도의 시공간 변동과 그 결정 요인(기온, 관리 방식, 거리)은 무엇인가",
       "dataMethod": "2023년 6월~2024년 5월, 농가 3곳 × 9개 지점에서 월평균 NH3 농도를 관측하고 기온·분뇨 처리·거리와의 관계를 분석",
@@ -38,11 +45,17 @@
       "limitations": "월평균 관측이라 일 단위 변동·기상 영향은 해상도가 제한적이며, 농가 3곳의 사례 연구",
       "aiMethod": "해당 없음",
       "benchmark": "국내 축산 NH3 배출목록 검증 시, 축사 거리별 다지점 패시브 관측 + 기온 상관 분석 설계를 저비용 현장 검증 방법으로 참고할 수 있음",
-      "tags": ["ammonia", "agriculture", "emission inventory", "passive sampling", "nitrogen deposition"],
+      "tags": [
+        "ammonia",
+        "agriculture",
+        "emission inventory",
+        "passive sampling",
+        "nitrogen deposition"
+      ],
       "basis": "abstract"
     },
     "10.5194/amt-19-8229-2026": {
-      "rank": 3,
+      "rank": 4,
       "oneLiner": "TROPOMI NO2로 CO2 플룸을 먼저 찾아내는 방식으로 인도 석탄발전소 CO2 배출을 위성으로 정량화하는 체계를 시험했다",
       "question": "배출원이 밀집한 인도에서 위성으로 대형 점오염원 CO2 배출을 정량화할 수 있는가",
       "dataMethod": "TROPOMI NO2와 WRF-GHG로 생성한 합성 CO2M XCO2를 이용한 관측 시스템 모의실험(OSSE), 석탄화력발전소 14곳 대상 단면 플럭스(CSF) 방법 적용",
@@ -54,11 +67,17 @@
       "limitations": "CO2M은 아직 발사 전이라 합성 자료 기반 OSSE이며, 실관측 성능은 별도 검증이 필요",
       "aiMethod": "해당 없음",
       "benchmark": "NO2-CO2 동시 관측을 이용한 플룸 탐지는 국내 발전·산업 단지 배출 검증(GEMS NO2 활용)에 적용해 볼 수 있는 틀",
-      "tags": ["co2", "tropomi", "no2", "point source", "osse"],
+      "tags": [
+        "co2",
+        "tropomi",
+        "no2",
+        "point source",
+        "osse"
+      ],
       "basis": "abstract"
     },
     "10.5194/acp-26-17487-2026": {
-      "rank": 4,
+      "rank": 5,
       "oneLiner": "남반구 원격지 CO 증가는 메탄 증가(약 50%)와 생물기원 VOC 증가(약 45%)가 함께 이끈 것으로 모의됐다",
       "question": "2008~2022년 대류권 메탄 약 7% 증가가 남반구 원격지 CO 증가로 이어졌는가",
       "dataMethod": "CSIRO·AGAGE·NOAA 지상 관측, HIPPO·ATom 항공 관측, IASI·MOPITT 위성 자료와 GEOS-Chem 전구 화학수송모델 비교",
@@ -70,11 +89,17 @@
       "limitations": "관측 자료 간 추세가 서로 맞지 않아 결론이 모델에 의존하는 부분이 큼",
       "aiMethod": "해당 없음",
       "benchmark": "추세 연구에서 여러 관측 플랫폼의 불일치를 숨기지 않고 함께 제시하는 방식, 그리고 요인별 기여도 분해 실험 설계를 참고할 만함",
-      "tags": ["carbon monoxide", "methane", "geos-chem", "southern hemisphere", "trend analysis"],
+      "tags": [
+        "carbon monoxide",
+        "methane",
+        "geos-chem",
+        "southern hemisphere",
+        "trend analysis"
+      ],
       "basis": "abstract"
     },
     "10.5194/amt-19-8199-2026": {
-      "rank": 5,
+      "rank": 6,
       "oneLiner": "비행 궤적과 바람장으로 비행운 위치를 먼저 예측하는 '비행 우선' 물리정보 AI로 지상 카메라 비행운 탐지·귀속 정확도를 높였다",
       "question": "지상 카메라 영상에서 비행운을 탐지·추적하고 어떤 항공기가 만들었는지 정확히 귀속할 수 있는가",
       "dataMethod": "항공기 감시 자료와 재분석 바람장으로 각 비행의 비행운이 영상에 나타날 위치를 예측해 프롬프트로 주고, 공개 데이터셋 GVCCS(지상 가시광 카메라 비행운 영상)에서 평가",
@@ -86,11 +111,17 @@
       "limitations": "단일 카메라 데이터셋 평가이며, 시야 밖에서 생성되어 들어온 비행운은 프롬프트가 없어 귀속 대상에서 빠짐",
       "aiMethod": "물리 모델(비행운 수명 모델)이 만든 위치 프롬프트를 딥러닝 탐지·추적 모델에 결합하는 physics-informed 비전 모델",
       "benchmark": "'원인(배출원)에서 출발해 관측 영상에서 확인하는' 역방향 설계는 굴뚝·선박 플룸의 위성/CCTV 탐지와 배출원 귀속에도 그대로 옮겨 볼 수 있는 AI 구조",
-      "tags": ["contrail", "physics-informed", "computer vision", "attribution", "aviation"],
+      "tags": [
+        "contrail",
+        "physics-informed",
+        "computer vision",
+        "attribution",
+        "aviation"
+      ],
       "basis": "web"
     },
     "10.5194/acp-26-17471-2026": {
-      "rank": 6,
+      "rank": 7,
       "oneLiner": "2020년 호주 산불이 성층권에 올린 에어로졸의 전구 복사강제력은 구름 조건에 따라 양(+)과 음(−)으로 갈렸다",
       "question": "2020년 호주 신년 대규모 산불(ANYSO)이 성층권에 주입한 에어로졸의 전구 복사강제력은 얼마인가",
       "dataMethod": "2017년 북미(PNE)와 ANYSO 자가상승(self-lofting) 플룸을 모델링해 광학 특성을 제약하고, 관측으로 플룸을 추적하며 가열률과 직접 복사강제력을 계산",
@@ -101,35 +132,56 @@
       "limitations": "근거는 EGUsphere 공개 원고의 초록 기준이며, 최종 게재본 수치는 원문 확인 필요",
       "aiMethod": "해당 없음",
       "benchmark": "흡수성 산불 에어로졸은 구름 위·아래 위치에 따라 효과 부호가 바뀌므로, 산불 연기 영향 연구에서 구름 조건별 분리 계산을 기본 설계로 둘 필요",
-      "tags": ["wildfire", "stratospheric aerosol", "radiative forcing", "pyrocb", "biomass burning"],
+      "tags": [
+        "wildfire",
+        "stratospheric aerosol",
+        "radiative forcing",
+        "pyrocb",
+        "biomass burning"
+      ],
       "basis": "web"
     },
     "10.1038/s41612-026-01597-0": {
-      "rank": 7,
+      "rank": 8,
       "oneLiner": "정체 조건에서 잔류층에 남은 OVOC가 아침에 광분해되며 다음 날 오존 생성을 화학적으로 증폭한다는 연구(초록 미제공)",
       "question": "제목상, 야간 잔류층(residual layer)에 축적된 산소함유 VOC(OVOC)의 아침 광분해가 다음 날 지표 오존을 얼마나 높이는지 규명하려는 연구로 보임",
       "dataMethod": "제목상 대기 정체 사례를 대상으로 잔류층 OVOC와 오존 생성의 관계를 분석한 것으로 보임 (구체적 관측·모델은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "국내 고농도 오존 사례 분석에서 야간 잔류층의 전구물질 저장 → 아침 혼합·광분해 경로를 별도로 따져 볼 근거가 될 수 있음(원문 확인 후)",
-      "tags": ["ozone", "ovoc", "residual layer", "photolysis", "stagnation"],
+      "tags": [
+        "ozone",
+        "ovoc",
+        "residual layer",
+        "photolysis",
+        "stagnation"
+      ],
       "basis": "title"
     },
     "10.1038/s41612-026-01621-3": {
-      "rank": 8,
+      "rank": 9,
       "oneLiner": "위성 산출물로 보면 중국 도시·비도시의 오염 빈도는 비슷하지만 발생원 양상은 다르다는 연구(초록 미제공)",
       "question": "제목상, 위성 자료로 중국 도시와 비도시 지역의 대기오염 발생 빈도와 발생원 패턴을 비교하려는 연구로 보임",
       "dataMethod": "제목상 위성 산출물 기반 비교 분석으로 보임 (대상 물질·기간·방법은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "도시 중심 측정망이 놓치는 비도시 오염을 위성으로 보완하는 관점 — 국내 GEMS 활용 연구에 참고 가능(원문 확인 후)",
-      "tags": ["satellite", "urban-rural", "china", "source pattern"],
+      "tags": [
+        "satellite",
+        "urban-rural",
+        "china",
+        "source pattern"
+      ],
       "basis": "title"
     },
     "10.1021/acs.est.6c09433": {
-      "rank": 9,
+      "rank": 1,
       "oneLiner": "Cu를 도핑한 페로브스카이트 촉매가 질소함유 VOC 산화에서 활성과 N2 선택성의 상충을 동시에 해결했다",
       "question": "질소함유 VOC(NVOC) 촉매 산화에서 높은 활성과 N2 선택성을 동시에 얻을 수 있는가",
       "dataMethod": "Cu 도핑량으로 산소 결함을 조절한 메조다공성 LaCuxMn1–xO3 페로브스카이트를 합성해 n-부틸아민 산화 성능과 반응 기작을 분석",
@@ -140,8 +192,14 @@
       ],
       "limitations": "단일 모델 화합물(n-부틸아민) 실험으로, 실제 배가스 혼합물·장기 내구성은 초록상 언급 없음",
       "aiMethod": "해당 없음",
-      "benchmark": "VOC 저감 기술 연구 시, 반응 온도 구간별로 작동 기작이 바뀌는 점을 분리해 설명하는 방식이 참고됨",
-      "tags": ["voc", "catalytic oxidation", "perovskite", "selective catalytic reduction", "n2 selectivity"],
+      "benchmark": "폐가스 VOC·NOx 동시 저감 촉매 연구에서, 온도 구간별(250 °C 전후) 작동 기작을 격자산소와 Cu 사이트로 나눠 설명하는 분석 틀과 N2 선택성 평가 방식을 그대로 참고할 만함",
+      "tags": [
+        "voc",
+        "catalytic oxidation",
+        "perovskite",
+        "selective catalytic reduction",
+        "n2 selectivity"
+      ],
       "basis": "abstract"
     },
     "10.1016/j.atmosenv.2026.122538": {
@@ -149,11 +207,19 @@
       "oneLiner": "열대 대도시 호찌민의 PM10 화학 성분, 계절 변동, 유기물 기여를 분석한 연구(초록 미제공)",
       "question": "제목상, 베트남 호찌민시 PM10의 화학 조성과 계절 변화, 유기물(organic matter)의 기여를 규명하려는 연구로 보임",
       "dataMethod": "제목상 PM10 시료의 화학 성분 분석으로 보임 (분석 항목·기간은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "동남아 열대 대도시의 계절(건기·우기)별 성분 자료로, 장거리 수송·국외 기여 비교 연구의 참고 자료가 될 수 있음",
-      "tags": ["pm10", "chemical composition", "organic matter", "vietnam", "seasonal variation"],
+      "tags": [
+        "pm10",
+        "chemical composition",
+        "organic matter",
+        "vietnam",
+        "seasonal variation"
+      ],
       "basis": "title"
     },
     "10.1016/j.jclepro.2026.150167": {
@@ -161,11 +227,18 @@
       "oneLiner": "AI 토큰 사용 활동이 전 세계적으로 만드는 환경 부담을 추정한 연구(초록 미제공)",
       "question": "제목상, AI 모델의 토큰 처리 활동이 유발하는 전 지구적 환경 부담(에너지·탄소 등)을 정량화하려는 연구로 보임",
       "dataMethod": "제목상 토큰 활동 기반 환경 영향 평가로 보임 (평가 범위·방법은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "AI 자체의 환경 영향을 평가 대상으로 함 (연구 방법으로서의 AI 사용 여부는 원문 확인 필요)",
       "benchmark": "AI 기반 대기 연구를 설계할 때 계산 비용·탄소 발자국을 함께 보고하는 흐름을 참고할 만함",
-      "tags": ["ai footprint", "life cycle assessment", "energy", "carbon emissions"],
+      "tags": [
+        "ai footprint",
+        "life cycle assessment",
+        "energy",
+        "carbon emissions"
+      ],
       "basis": "title"
     },
     "arXiv:2612.00613": {
@@ -181,7 +254,13 @@
       "limitations": "평가 질문 수가 14개로 적고, 사후 검증 장치의 오류 예방 효과가 제한적",
       "aiMethod": "다중 에이전트 LLM(오케스트레이션) + AI 기상·대기질 예보 모델(Aurora 등) 통합, 값의 출처(예측·파생·차용·결측)를 필드 단위로 표시",
       "benchmark": "대기질 예보 결과를 정책·시민용으로 전달하는 서비스 설계에서 '결측은 결측으로 보고' 원칙과 출처 표시 방식을 참고할 만함",
-      "tags": ["llm agents", "aurora", "air quality forecasting", "ai weather models", "decision support"],
+      "tags": [
+        "llm agents",
+        "aurora",
+        "air quality forecasting",
+        "ai weather models",
+        "decision support"
+      ],
       "basis": "abstract"
     },
     "arXiv:2611.36744": {
@@ -197,7 +276,13 @@
       "limitations": "입자 특성이 수송 중 고정된 이상화 실험으로, 화학 반응·노화 과정은 포함되지 않음",
       "aiMethod": "오토인코더류 학습 표현(잠재변수)을 수치모델 트레이서로 사용하고 디코더로 물리량 진단",
       "benchmark": "CMAQ·WRF-Chem의 에어로졸 모듈 경량화 연구에서 '학습된 압축 표현을 수송 변수로 쓰는' 하이브리드 설계를 직접 벤치마킹할 수 있음",
-      "tags": ["aerosol mixing state", "wrf", "latent representation", "hybrid modeling", "ccn"],
+      "tags": [
+        "aerosol mixing state",
+        "wrf",
+        "latent representation",
+        "hybrid modeling",
+        "ccn"
+      ],
       "basis": "abstract"
     },
     "arXiv:2612.06265": {
@@ -213,7 +298,12 @@
       "limitations": "3%는 하한 추정이며, 층적운 영역에 한정된 결과",
       "aiMethod": "해당 없음 (물리정보 동역학 시스템)",
       "benchmark": "배출 플룸의 공간 해상도가 기후효과 추정에 미치는 영향 — 격자 평균 배출 처리의 한계를 논할 때 인용할 근거",
-      "tags": ["aerosol-cloud interaction", "stratocumulus", "emission plume", "radiative forcing"],
+      "tags": [
+        "aerosol-cloud interaction",
+        "stratocumulus",
+        "emission plume",
+        "radiative forcing"
+      ],
       "basis": "abstract"
     },
     "arXiv:2611.28455": {
@@ -229,7 +319,12 @@
       "limitations": "단일 모델 앙상블 기반 결과",
       "aiMethod": "다항 로지스틱 회귀 분류기(통계적 머신러닝)",
       "benchmark": "작은 신호의 '출현 시점'을 순열 검정으로 엄격하게 정의하는 방법은 대기질 정책 효과 검출 연구에 응용 가능",
-      "tags": ["stratospheric aerosol injection", "classification", "time of emergence", "cesm2"],
+      "tags": [
+        "stratospheric aerosol injection",
+        "classification",
+        "time of emergence",
+        "cesm2"
+      ],
       "basis": "abstract"
     },
     "arXiv:2612.06736": {
@@ -245,7 +340,13 @@
       "limitations": "미국 본토 단일 영역·단일 앙상블 시스템",
       "aiMethod": "AI 앙상블 예보(SFNO) + 통계 후처리(EMOS) + 생성모델(flow matching) 보정",
       "benchmark": "AI 대기질 예보의 확률 보정에도 EMOS와 생성 보정의 비교 설계, 보류 계절 검증 방식을 그대로 적용 가능",
-      "tags": ["postprocessing", "emos", "flow matching", "subseasonal", "ensemble calibration"],
+      "tags": [
+        "postprocessing",
+        "emos",
+        "flow matching",
+        "subseasonal",
+        "ensemble calibration"
+      ],
       "basis": "abstract"
     },
     "arXiv:2612.03601": {
@@ -261,7 +362,13 @@
       "limitations": "단순화된 Lorenz-96 실험으로, 실제 지구시스템 에뮬레이터에서 영향의 크기는 미지수",
       "aiMethod": "자기회귀 AI 에뮬레이터, 인과추론 관점의 분석",
       "benchmark": "배출-농도 관계를 AI로 학습할 때(배출 시나리오 반응), 관측 자료만으로는 민감도가 틀릴 수 있으니 인위적 섭동 실험 자료를 섞는 설계를 고려",
-      "tags": ["ai emulator", "causal inference", "lorenz-96", "sensitivity", "earth system"],
+      "tags": [
+        "ai emulator",
+        "causal inference",
+        "lorenz-96",
+        "sensitivity",
+        "earth system"
+      ],
       "basis": "abstract"
     },
     "arXiv:2611.40084": {
@@ -277,7 +384,13 @@
       "limitations": "특정 에뮬레이터 계열(ACE2) 중심 비교",
       "aiMethod": "AI 기후 에뮬레이터(ACE2), 하이브리드 NeuralGCM 비교",
       "benchmark": "AI 모델 평가 시 평균·극값뿐 아니라 '지속성·기억' 진단을 넣는 검증 항목 설계를 참고",
-      "tags": ["ace2", "neuralgcm", "land-atmosphere coupling", "extremes", "emulator evaluation"],
+      "tags": [
+        "ace2",
+        "neuralgcm",
+        "land-atmosphere coupling",
+        "extremes",
+        "emulator evaluation"
+      ],
       "basis": "abstract"
     },
     "arXiv:2612.02784": {
@@ -293,7 +406,12 @@
       "limitations": "단일 에뮬레이터·단일 훈련 모델 기반",
       "aiMethod": "결합 AI 기후 에뮬레이터(SamudrACE)",
       "benchmark": "AI 모델 검증에서 '통계 일치'와 '과정 일치'를 분리해 평가하는 진단 틀",
-      "tags": ["enso", "ai emulator", "climate variability", "process evaluation"],
+      "tags": [
+        "enso",
+        "ai emulator",
+        "climate variability",
+        "process evaluation"
+      ],
       "basis": "abstract"
     },
     "arXiv:2612.04572": {
@@ -309,7 +427,13 @@
       "limitations": "초록상 정량 검증 지표는 제시되지 않음",
       "aiMethod": "조건부 생성 모델 기반 위성 다운스케일링(초해상도), 앙상블 불확실성",
       "benchmark": "과거 저해상도 위성 대기 자료(예: 초기 OMI·MODIS)를 최신 센서 수준으로 복원하는 장기 기록 연구에 응용 가능",
-      "tags": ["generative ai", "super-resolution", "sea ice", "satellite record", "downscaling"],
+      "tags": [
+        "generative ai",
+        "super-resolution",
+        "sea ice",
+        "satellite record",
+        "downscaling"
+      ],
       "basis": "abstract"
     },
     "arXiv:2611.30198": {
@@ -325,7 +449,13 @@
       "limitations": "코딩된 문헌 집합 내 평가 관행 기술이며 모델 순위가 아님",
       "aiMethod": "지리공간 파운데이션 모델·딥러닝 연구의 평가 관행 리뷰",
       "benchmark": "제안된 '의사결정 역방향 평가 틀'(행동 시점 정보, 분포 변화 재현, 과제별 기준선, 오탐·미탐·지연 보고)을 AI 대기질 예보 검증 항목으로 그대로 쓸 수 있음",
-      "tags": ["foundation model", "earth observation", "out-of-distribution", "evaluation", "climate resilience"],
+      "tags": [
+        "foundation model",
+        "earth observation",
+        "out-of-distribution",
+        "evaluation",
+        "climate resilience"
+      ],
       "basis": "abstract"
     }
   }

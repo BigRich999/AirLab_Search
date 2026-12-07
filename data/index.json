@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:55+09:00",
+ "updated": "2026-12-07T23:07+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
@@ -19,12 +19,13 @@
      "AI×대기환경": 0,
      "대기환경": 9,
      "AI×환경(벤치마킹)": 2
-    }
+    },
+    "focus": 1
    },
    "top": [
+    "Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation",
     "Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024)",
-    "Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden",
-    "Monitoring Indian CO 2 emissions: An integrated satellite-based dual-species approach using TROPOMI and CO2M retrievals"
+    "Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden"
    ]
   }
  ],

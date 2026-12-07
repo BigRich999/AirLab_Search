@@ -23,7 +23,8 @@ STATEF = RAW / "_state.json"
 
 KEEP = ["id", "category", "score", "score_atmos", "score_ai", "terms_atmos", "terms_ai", "title", "authors",
         "journal", "journal_abbr", "publisher", "jif", "pub_date", "created", "doi", "doi_url", "url",
-        "pdf_url", "oa_landing", "proxy_url", "is_oa", "has_abstract", "abstract_source", "preprint", "source"]
+        "pdf_url", "oa_landing", "proxy_url", "sub_url", "sub_label", "is_oa", "has_abstract", "abstract_source",
+        "preprint", "source", "focus", "score_focus", "terms_focus"]
 # 초록 본문은 공개 저장소에 저장하지 않음 (출판사 저작물 재배포 방지).
 # 발간 시 `python -m atd.cli abstracts --date D` 로 .cache/ (Git 제외)에 다시 받아 요약에 사용.
 
@@ -115,7 +116,8 @@ def run_collect(args):
     have = {_key(p) for p in raw["items"]}
     add = [{k: p.get(k) for k in KEEP} for p in jk + pk if _key(p) not in have]
     raw["items"] += add
-    raw["items"].sort(key=lambda p: (bool(p.get("preprint")), filtering.CATS.index(p["category"]), -p["score"]))
+    raw["items"].sort(key=lambda p: (bool(p.get("preprint")), not p.get("focus"),
+                                     filtering.CATS.index(p["category"]), -p["score"]))
     raw["runs"].append({"at": t.isoformat(timespec="minutes"), "fetched": len(got), "new": len(new),
                         "added": len(add), "via": used})
     raw["source"] = " + ".join(sorted({u.split("(")[0] for r in raw["runs"] for u in r["via"]}))
@@ -130,6 +132,7 @@ def run_collect(args):
         "journals": sum(1 for p in raw["items"] if not p.get("preprint")),
         "preprints": sum(1 for p in raw["items"] if p.get("preprint")),
         "noAbstract": sum(1 for p in raw["items"] if not p.get("has_abstract")),
+        "focus": sum(1 for p in raw["items"] if p.get("focus")),
     }
     raw["access"] = access.status(acc)
     raw["generatedAt"] = t.isoformat(timespec="minutes")
@@ -159,6 +162,7 @@ def run_backfill(args):
                     "date": (p.get("created") or p.get("pub_date") or wend.isoformat())[:10],
                     "category": p["category"], "journal_abbr": p["journal_abbr"], "title": p["title"],
                     "doi": p.get("doi"), "terms_atmos": p["terms_atmos"], "terms_ai": p["terms_ai"],
+                    "focus": p.get("focus", False), "terms_focus": p.get("terms_focus", []),
                 }, ensure_ascii=False) + "\n")
             add_seen(new)
             seen |= {_key(p) for p in new}

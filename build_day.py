@@ -67,6 +67,8 @@ def main(day):
             "pubDate": p.get("pub_date"), "created": (p.get("created") or "")[:10] or None,
             "doi": p.get("doi") or None, "doiUrl": p.get("doi_url") or p.get("url"), "url": p.get("url"),
             "pdfUrl": p.get("pdf_url"), "oaLanding": p.get("oa_landing"), "proxyUrl": p.get("proxy_url"),
+            "subUrl": p.get("sub_url"), "subLabel": p.get("sub_label"),
+            "focus": bool(p.get("focus")), "termsFocus": p.get("terms_focus", []),
             "isOA": bool(p.get("is_oa")), "hasAbstract": bool(p.get("has_abstract")),
             "score": p.get("score"), "termsAtmos": p.get("terms_atmos", []), "termsAi": p.get("terms_ai", []),
             "titleOnly": n is None,
@@ -81,7 +83,7 @@ def main(day):
         items.append(it)
 
     big = 10 ** 6
-    items.sort(key=lambda x: (x["titleOnly"], x["preprint"], x.get("rank") or big,
+    items.sort(key=lambda x: (x["titleOnly"], x["preprint"], x.get("rank") or big, not x["focus"],
                               CATS.index(x["category"]), -(x["score"] or 0)))
     for i, it in enumerate(items, 1):
         it["n"] = i
@@ -108,6 +110,7 @@ def main(day):
             "titleOnly": sum(1 for x in items if x["titleOnly"]),
             "fetchedNew": raw.get("counts", {}).get("fetchedNew"),
             "byCategory": {c: sum(1 for x in items if x["category"] == c and not x["preprint"]) for c in CATS},
+            "focus": sum(1 for x in items if x["focus"]),
         },
         "access": raw.get("access", {}),
         "items": items,

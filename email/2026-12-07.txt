@@ -3,42 +3,43 @@
 
 웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-07
 
-- 관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [1], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [4] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호
-- 위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [3], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [2]
-- 에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [6], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]
+- 🎯 연구 초점(폐가스·VOC 저감): Cu 도핑 페로브스카이트 촉매가 질소함유 VOC 산화에서 내부 SCR로 NH3·NOx 부산물을 억제하며 활성과 N2 선택성의 상충을 해소 [1]
+- 관측 플랫폼 간 불일치 진단: 위성(MOPITT)과 지상 CO 관측의 구조적 괴리 [2], 남반구 CO 추세를 두고 항공·지상·위성 관측이 엇갈림 [5] — 역산·추세 분석에서 여러 관측을 함께 쓰는 설계가 필요하다는 신호
+- 위성·현장 기반 배출원 정량화: TROPOMI NO2로 CO2 플룸을 찾아 발전소 배출을 추정하는 OSSE [4], 축종별 농가 주변 1년 NH3 관측으로 배출목록 개선 근거 마련 [3]
+- 에어로졸 기후효과의 해상도 문제: 2020 호주 산불 성층권 에어로졸의 복사강제력이 구름 조건에 따라 부호가 바뀜 [7], 중규모 배출 플룸을 무시하면 에어로졸-구름 냉각을 절반 수준으로 과소평가 [14]
 - AI 에뮬레이터 검증 흐름: 결합 학습 시 인과 민감도 붕괴 [17], 지면 기억(land memory) 손실 [18], ENSO 생성 과정의 불완전 재현 [19] — 통계 재현과 물리 과정 재현은 다르다는 점을 정량화
 
 ■ 정독 추천
-#1 Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024)
+#1 Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation
+  Mudi Ma, Tao Yang, Haiyang Gao 외 7명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c09433
+  요약: Cu를 도핑한 페로브스카이트 촉매가 질소함유 VOC 산화에서 활성과 N2 선택성의 상충을 동시에 해결했다
+
+#2 Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024)
   Zhaojun Tang, Zhe Jiang, Panpan Yang 외 3명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
   DOI: https://doi.org/10.5194/acp-26-17513-2026
   요약: 위성과 지상 CO 관측의 배출 추정 차이는 관측 체계에 내재한 구조적 문제이며, 두 자료를 함께 써야 한다
 
-#2 Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden
+#3 Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden
   Sofie Hellsten, Sofie Petersson, Maddalena Tigli 외 5명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
   DOI: https://doi.org/10.5194/acp-26-17421-2026
   요약: 스웨덴 양계·양돈·낙농 농가 주변 1년 NH3 관측에서 모든 지점이 이끼·지의류 임계수준(1 µg m⁻³)을 넘었다
 
-#3 Monitoring Indian CO 2 emissions: An integrated satellite-based dual-species approach using TROPOMI and CO2M retrievals
+#4 Monitoring Indian CO 2 emissions: An integrated satellite-based dual-species approach using TROPOMI and CO2M retrievals
   Jithin Sukumaran, Dhanyalekshmi Pillai, Gerrit Kuhlmann 외 2명 / Atmospheric Measurement Techniques (Copernicus (EGU))
   DOI: https://doi.org/10.5194/amt-19-8229-2026
   요약: TROPOMI NO2로 CO2 플룸을 먼저 찾아내는 방식으로 인도 석탄발전소 CO2 배출을 위성으로 정량화하는 체계를 시험했다
 
-#4 What controls the trend in tropospheric carbon monoxide in the remote Southern Hemisphere (2008–2022)?
+#5 What controls the trend in tropospheric carbon monoxide in the remote Southern Hemisphere (2008–2022)?
   Clara M. Nussbaumer, Colette L. Heald, Teresa Campos 외 8명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
   DOI: https://doi.org/10.5194/acp-26-17487-2026
   요약: 남반구 원격지 CO 증가는 메탄 증가(약 50%)와 생물기원 VOC 증가(약 45%)가 함께 이끈 것으로 모의됐다
 
-#5 Did this flight form a contrail? Physics-informed contrail detection, tracking, and attribution in ground-based camera video
-  Ramon Dalmau, Gabriel Jarry, Philippe Very / Atmospheric Measurement Techniques (Copernicus (EGU))
-  DOI: https://doi.org/10.5194/amt-19-8199-2026
-  요약: 비행 궤적과 바람장으로 비행운 위치를 먼저 예측하는 '비행 우선' 물리정보 AI로 지상 카메라 비행운 탐지·귀속 정확도를 높였다
-
 ■ 함께 볼 논문 · 프리프린트
-#6 Global radiative forcing of stratospheric aerosols injected by the 2020 Australian extreme wildfire event — ACP https://doi.org/10.5194/acp-26-17471-2026
-#7 Morning photolysis of residual layer OVOCs drives chemical enhancement of next-day ozone under stagnant conditions — npj CAS https://doi.org/10.1038/s41612-026-01597-0
-#8 Satellite retrievals reveal similar pollution frequencies but distinct source patterns between urban and non-urban China — npj CAS https://doi.org/10.1038/s41612-026-01621-3
-#9 Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation — ES&T https://doi.org/10.1021/acs.est.6c09433
+#6 Did this flight form a contrail? Physics-informed contrail detection, tracking, and attribution in ground-based camera video — AMT https://doi.org/10.5194/amt-19-8199-2026
+#7 Global radiative forcing of stratospheric aerosols injected by the 2020 Australian extreme wildfire event — ACP https://doi.org/10.5194/acp-26-17471-2026
+#8 Morning photolysis of residual layer OVOCs drives chemical enhancement of next-day ozone under stagnant conditions — npj CAS https://doi.org/10.1038/s41612-026-01597-0
+#9 Satellite retrievals reveal similar pollution frequencies but distinct source patterns between urban and non-urban China — npj CAS https://doi.org/10.1038/s41612-026-01621-3
 #10 CHEMICAL CHARACTERIZATION OF PM10 IN A TROPICAL MEGACITY: SEASONAL VARIATIONS AND ORGANIC MATTER CONTRIBUTIONS IN HO CHI MINH CITY, VIETNAM. — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122538
 #11 Global environmental burdens of AI token activity — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150167
 #12 A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences — arXiv https://arxiv.org/abs/2612.00613
