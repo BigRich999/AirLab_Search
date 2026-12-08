@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-07T23:07+09:00",
+ "updated": "2026-12-08T23:04+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-08",
+   "headline": "위성 동화로 본 중국 CO2 배출 역산과 도시·농촌 산화능의 연직 구조가 눈에 띄고, AI 기상모델의 분포 밖 일반화 검증이 이어진 날",
+   "counts": {
+    "journals": 13,
+    "preprints": 8,
+    "detailed": 21,
+    "titleOnly": 0,
+    "fetchedNew": 61,
+    "byCategory": {
+     "AI×대기환경": 1,
+     "대기환경": 10,
+     "AI×환경(벤치마킹)": 2
+    },
+    "focus": 0
+   },
+   "top": [
+    "Anthropogenic CO 2 emissions in China constrained by OCO-2/3 XCO 2 observations",
+    "Unequal skies: revealing neighbourhood-scale PM2.5 hotspots and their source-associated mitigation pathways",
+    "Changes in Foreign PM2.5 Footprint across China (2007–2017)"
+   ]
+  },
   {
    "date": "2026-12-07",
    "headline": "위성·지상 관측의 간극과 배출원 정량화가 화두 — AI 기상·기후 에뮬레이터가 '통계는 맞히지만 물리는 놓친다'는 검증 연구도 잇따라",
@@ -32,8 +54,8 @@
  "weekly": [],
  "monthly": [],
  "totals": {
-  "published": 21,
-  "catalog": 788,
-  "days": 1
+  "published": 42,
+  "catalog": 809,
+  "days": 2
  }
 }

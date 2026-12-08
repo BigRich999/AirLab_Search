@@ -1,0 +1,54 @@
+[AirLab Daily] 12월 8일 (화)
+위성 동화로 본 중국 CO2 배출 역산과 도시·농촌 산화능의 연직 구조가 눈에 띄고, AI 기상모델의 분포 밖 일반화 검증이 이어진 날
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-08
+
+- 탄소·배출 정량화(연구 초점 인접): OCO-2/3 XCO2를 앙상블 칼만 필터로 동화해 중국 겨울철 인위적 CO2 배출이 MEIC보다 16.1% 많다고 역산 [1] — 배출목록 검증·감축 이행 점검에 위성 역산을 쓰는 흐름
+- PM2.5 저감 경로의 공간 해상도 문제: 동네 단위 PM2.5 핫스팟과 배출원별 저감 경로 [2], 국외 유입 PM2.5 발자국의 2007~2017년 변화 [3] — 국지·월경 기여를 나눠 보는 연구(두 편 모두 초록 미확보)
+- 대기 산화능의 연직 구조: 도시 하층(1 km 이하)은 HCHO·HONO, 2.8 km 이상은 O3 광분해가 OH 생성을 주도하고 농촌 지표는 HCHO가 지배 [4]
+- 원격탐사·라이다 측정 기반 다지기: Hunga 화산 황산염 에어로졸의 고도별 광학 특성 [8], 15년 라만 라이다 기후값 [11], 기준 장비 없는 도플러 라이다 초점함수 보정 [12]
+- AI 기상모델의 분포 밖(OOD) 일반화: 아쿠아플래닛 OOD 시험 [16], 회색 백조 극한 사례에 대한 테스트 시점 조향 [17], LLM을 이용한 가중치 편집 [15] 등 프리프린트가 이어짐(초록 미확보)
+
+■ 정독 추천
+#1 Anthropogenic CO 2 emissions in China constrained by OCO-2/3 XCO 2 observations
+  Shenpeng Qiu, Shuzhuang Feng, Fei Jiang 외 7명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17587-2026
+  요약: OCO-2/3 XCO2 동화로 중국 겨울철 인위적 CO2 배출을 역산하니 MEIC보다 16.1% 많았다
+
+#2 Unequal skies: revealing neighbourhood-scale PM2.5 hotspots and their source-associated mitigation pathways
+  Vaishali Jain, Malay Pandey, Vishnu Charan 외 4명 / npj Climate and Atmospheric Science (Springer Nature)
+  DOI: https://doi.org/10.1038/s41612-026-01588-1
+  요약: 동네 단위 PM2.5 핫스팟을 찾고 배출원별 저감 경로를 제시하는 연구(초록 미제공)
+
+#3 Changes in Foreign PM2.5 Footprint across China (2007–2017)
+  Hao Huang, Jingxu Wang, Zhongyi Li 외 3명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10872
+  요약: 2007~2017년 중국 PM2.5에서 국외 기원 몫(발자국)의 변화를 추적한 연구(초록 미제공)
+
+#4 Vertical structure and seasonal evolution of atmospheric oxidizing capacity across urban and rural regions: observational constraints from OH radical production pathways
+  Tiliang Zou, Chengzhi Xing, Zhijian Tang 외 6명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17571-2026
+  요약: 도시 하층은 HCHO·HONO, 상층은 O3 광분해가 OH 생성을 주도해 산화능의 연직 구조가 뚜렷했다
+
+#5 Multi-source Satellite Data Fusion for Dust Storms Using 4DEnVar and Data-Driven Error Correction
+  Huanzhi Wang, Bin Chen / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122568
+  요약: 다중 위성 자료를 4DEnVar 동화와 데이터 기반 오차 보정으로 융합해 황사를 추정하는 연구(초록 미제공)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Abrupt Regime Shifts in Dhaka’s Air Pollution: A Bayesian Change-Point Analysis, 2012-2024 — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129696
+#7 Prenatal Ultrafine Particle Exposure and Adverse Motor Outcomes in Preschool Children: Exploring Potential Mediation by Placental Metabolites and Metabolic Pathways — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144478
+#8 Altitude-dependent optical properties of the 2022 Hunga aerosols observed by Aeolus: new insights into the dispersion and sedimentation of stratospheric sulfates — ACP https://doi.org/10.5194/acp-26-17547-2026
+#9 Amino acids in remote marine aerosols over the Southern Ocean — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122566
+#10 Scale-aware physics-guided dual-constraint learning for joint cloud property retrieval from Himawari-8 and ERA5 — Atmos. Res. https://doi.org/10.1016/j.atmosres.2026.109484
+#11 A 15 year climatology and trend study of tropospheric relative humidity and temperature over Switzerland based on Raman lidar measurements — ACP https://doi.org/10.5194/acp-26-17531-2026
+#12 Deriving the telescope focus function for a pulsed coherent Doppler lidar without a reference instrument — AMT https://doi.org/10.5194/amt-19-8253-2026
+#13 XGBoost-derived tornado parameter for discriminating significant tornado and large-hail environments — Atmos. Res. https://doi.org/10.1016/j.atmosres.2026.109490
+#14 Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations — arXiv https://arxiv.org/abs/2612.10370
+#15 Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs — arXiv https://arxiv.org/abs/2612.11187
+#16 A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test — arXiv https://arxiv.org/abs/2612.08463
+#17 Test-time steering of AI models to out-of-distribution gray-swan extremes — arXiv https://arxiv.org/abs/2612.09432
+#18 A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa — arXiv https://arxiv.org/abs/2612.08729
+#19 A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year — arXiv https://arxiv.org/abs/2612.11637
+#20 DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model — arXiv https://arxiv.org/abs/2612.11057
+#21 Design of a dedicated solar-occultation satellite for monitoring stratospheric solid aerosol injection — arXiv https://arxiv.org/abs/2612.08761

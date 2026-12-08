@@ -1,0 +1,1280 @@
+{
+ "date": "2026-12-08",
+ "window": "2026-12-07 22:49 ~ 2026-12-08 22:58 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-08T23:04+09:00",
+ "headline": "위성 동화로 본 중국 CO2 배출 역산과 도시·농촌 산화능의 연직 구조가 눈에 띄고, AI 기상모델의 분포 밖 일반화 검증이 이어진 날",
+ "trends": [
+  "탄소·배출 정량화(연구 초점 인접): OCO-2/3 XCO2를 앙상블 칼만 필터로 동화해 중국 겨울철 인위적 CO2 배출이 MEIC보다 16.1% 많다고 역산 [1] — 배출목록 검증·감축 이행 점검에 위성 역산을 쓰는 흐름",
+  "PM2.5 저감 경로의 공간 해상도 문제: 동네 단위 PM2.5 핫스팟과 배출원별 저감 경로 [2], 국외 유입 PM2.5 발자국의 2007~2017년 변화 [3] — 국지·월경 기여를 나눠 보는 연구(두 편 모두 초록 미확보)",
+  "대기 산화능의 연직 구조: 도시 하층(1 km 이하)은 HCHO·HONO, 2.8 km 이상은 O3 광분해가 OH 생성을 주도하고 농촌 지표는 HCHO가 지배 [4]",
+  "원격탐사·라이다 측정 기반 다지기: Hunga 화산 황산염 에어로졸의 고도별 광학 특성 [8], 15년 라만 라이다 기후값 [11], 기준 장비 없는 도플러 라이다 초점함수 보정 [12]",
+  "AI 기상모델의 분포 밖(OOD) 일반화: 아쿠아플래닛 OOD 시험 [16], 회색 백조 극한 사례에 대한 테스트 시점 조향 [17], LLM을 이용한 가중치 편집 [15] 등 프리프린트가 이어짐(초록 미확보)"
+ ],
+ "aiWatch": "오늘 AI 논문은 대부분 초록을 확보하지 못해 제목 수준에서만 확인됩니다. 다중 위성 자료 융합에 4DEnVar 동화와 데이터 기반 오차 보정을 결합한 황사 연구 [5], 물리 제약을 넣은 구름 산출 학습 [10]처럼 '물리 모델 + ML 보정' 결합 설계가 계속 나오고 있습니다.",
+ "counts": {
+  "journals": 13,
+  "preprints": 8,
+  "detailed": 21,
+  "titleOnly": 0,
+  "fetchedNew": 61,
+  "byCategory": {
+   "AI×대기환경": 1,
+   "대기환경": 10,
+   "AI×환경(벤치마킹)": 2
+  },
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.5194/acp-26-17587-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Anthropogenic CO 2 emissions in China constrained by OCO-2/3 XCO 2 observations",
+   "authors": [
+    "Shenpeng Qiu",
+    "Shuzhuang Feng",
+    "Fei Jiang",
+    "Chong Wei",
+    "Yusheng Shi",
+    "Mengwei Jia",
+    "Honglin Zhuang",
+    "Hengmao Wang",
+    "Yongguang Zhang",
+    "Weimin Ju"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-08",
+   "created": "2026-12-08",
+   "doi": "10.5194/acp-26-17587-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17587-2026",
+   "url": "https://doi.org/10.5194/acp-26-17587-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 6.2,
+   "termsAtmos": [
+    "china",
+    "cmaq",
+    "emission inventories"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "OCO-2/3 XCO2 동화로 중국 겨울철 인위적 CO2 배출을 역산하니 MEIC보다 16.1% 많았다",
+    "question": "위성 XCO2 관측을 동화해 중국 본토의 인위적 CO2 배출을 지역 단위로 얼마나 정확히 제약할 수 있는가",
+    "dataMethod": "WRF-CMAQ 기반 지역 탄소 동화 시스템(RegGCAS)에 앙상블 칼만 필터(EnKF)로 OCO-2/3 XCO2를 동화해 2022~2023년 겨울 배출을 역산하고, TCCON·ObsPack·도시 관측소 자료로 독립 검증",
+    "findings": [
+     "전국 배출 추정치는 2808.3 ± 157.0 Tg로 MEIC 대비 16.1% 높았고, 징진지(BTH)는 13.1% 증가, 장강삼각주(YRD)는 10.4% 감소로 수정",
+     "동화로 사전 배출 오차가 68.0% 줄었으며, 독립 검증 자료(TCCON·ObsPack·도시 관측) 대비 RMSE가 각각 15.3%, 7.7%, 25.2% 감소",
+     "도시-교외 차이와 춘절 기간의 배출 감소도 포착"
+    ],
+    "limitations": "겨울철 한 시즌에 한정되며, 근거는 토론(discussion) 단계 초록으로 최종본 수치와 다를 수 있음",
+    "aiMethod": "해당 없음",
+    "benchmark": "탄소저감 관점: 감축 정책의 실제 효과를 배출목록이 아닌 관측으로 점검하는 틀. 국내 적용 시 OCO-2/3·GOSAT 자료와 도시 관측소 검증을 묶은 '역산 + 독립 검증' 설계를 참고할 만함",
+    "basis": "web"
+   },
+   "tags": [
+    "co2 emissions",
+    "oco-2/3",
+    "inverse modeling",
+    "enkf",
+    "meic"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1038/s41612-026-01588-1",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Unequal skies: revealing neighbourhood-scale PM2.5 hotspots and their source-associated mitigation pathways",
+   "authors": [
+    "Vaishali Jain",
+    "Malay Pandey",
+    "Vishnu Charan",
+    "Nimit Godhani",
+    "P. C. Anandh",
+    "Piyush Rai",
+    "Sachchida Nand Tripathi"
+   ],
+   "journal": "npj Climate and Atmospheric Science",
+   "journalAbbr": "npj CAS",
+   "publisher": "Springer Nature",
+   "jif": 9.6,
+   "pubDate": "2026-12-07",
+   "created": "2026-12-07",
+   "doi": "10.1038/s41612-026-01588-1",
+   "doiUrl": "https://doi.org/10.1038/s41612-026-01588-1",
+   "url": "https://doi.org/10.1038/s41612-026-01588-1",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": false,
+   "score": 6.5,
+   "termsAtmos": [
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "동네 단위 PM2.5 핫스팟을 찾고 배출원별 저감 경로를 제시하는 연구(초록 미제공)",
+    "question": "제목상, 동네(neighbourhood) 규모에서 PM2.5 고농도 지점의 불평등한 분포를 밝히고 배출원과 연계된 저감 경로를 찾으려는 연구로 보임",
+    "dataMethod": "제목상 고해상도 PM2.5 공간 분석과 배출원 기여 분석을 결합한 것으로 보임 (구체적 자료·모델은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "오염물질 저감 관점: 도시 평균이 아닌 동네 단위 핫스팟별로 저감 대상 배출원을 정하는 접근은 국내 지자체 미세먼지 대책 설계에 참고 가능(원문 확인 후)",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "hotspots",
+    "environmental justice",
+    "source attribution",
+    "mitigation"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c10872",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Changes in Foreign PM2.5 Footprint across China (2007–2017)",
+   "authors": [
+    "Hao Huang",
+    "Jingxu Wang",
+    "Zhongyi Li",
+    "Zhengzhong Liu",
+    "Haoyu Zhang",
+    "Wenxin Rong"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-08",
+   "created": "2026-12-08",
+   "doi": "10.1021/acs.est.6c10872",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c10872",
+   "url": "https://doi.org/10.1021/acs.est.6c10872",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 9.9,
+   "termsAtmos": [
+    "air pollution",
+    "china",
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "2007~2017년 중국 PM2.5에서 국외 기원 몫(발자국)의 변화를 추적한 연구(초록 미제공)",
+    "question": "제목상, 중국 PM2.5 노출 중 국외 요인(국외 배출 또는 국외 소비)에 기인한 몫이 2007~2017년 사이 어떻게 변했는지 정량화하려는 연구로 보임",
+    "dataMethod": "제목상 기간별 PM2.5 발자국(footprint) 산정으로 보임 (수송 모델·무역 연계 여부는 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 '국외'의 정의(월경 수송인지 무역 체화 배출인지)와 방법을 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "국내 PM2.5의 국외 기여 논의와 직결되는 주제로, 기여도 산정 방식과 기간별 변화 해석을 원문에서 확인해 볼 가치가 있음",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "transboundary",
+    "footprint",
+    "china",
+    "emission trends"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "10.5194/acp-26-17571-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Vertical structure and seasonal evolution of atmospheric oxidizing capacity across urban and rural regions: observational constraints from OH radical production pathways",
+   "authors": [
+    "Tiliang Zou",
+    "Chengzhi Xing",
+    "Zhijian Tang",
+    "Yikai Li",
+    "Zhenyi Chen",
+    "Xiao Liang",
+    "Tianjun Du",
+    "Wei Tan",
+    "Cheng Liu"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-08",
+   "created": "2026-12-08",
+   "doi": "10.5194/acp-26-17571-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17571-2026",
+   "url": "https://doi.org/10.5194/acp-26-17571-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 5.2,
+   "termsAtmos": [
+    "aerosol",
+    "atmospheric oxidation",
+    "photochemistry"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "도시 하층은 HCHO·HONO, 상층은 O3 광분해가 OH 생성을 주도해 산화능의 연직 구조가 뚜렷했다",
+    "question": "도시와 농촌에서 대기 산화능(AOC)과 OH 라디칼 생성 경로가 고도·계절에 따라 어떻게 달라지는가",
+    "dataMethod": "2023년 3~8월 양쯔-화이허 유역의 도시(AHU)·농촌(CF) 지점에서 지상 초분광 연직 원격탐사로 HONO·HCHO·O3 광분해의 OH 생성 기여를 고도별로 정량화",
+    "findings": [
+     "산화능은 에어로졸 부하와 높은 상관(R = 0.88~0.93)",
+     "도시에서는 1 km 아래에서 HCHO·HONO가 산화를 주도하고, 2.8 km 위에서는 O3 광분해가 OH 생성의 74% 이상을 차지",
+     "여름 약 2.4 km 고도에 HONO 층이 나타나 최대 30.6% 기여, 농촌 지표 부근은 두 계절 모두 HCHO 경로가 지배"
+    ],
+    "limitations": "두 지점·6개월 관측에 한정되며, 근거는 토론(discussion) 단계 초록으로 최종본과 다를 수 있음",
+    "aiMethod": "해당 없음",
+    "benchmark": "오존·2차 생성 저감 대책에서 지표 측정만으로는 놓치는 상층 HONO 층·전구물질 경로를 고려해야 함을 보여줌. 국내 MAX-DOAS 자료로 같은 고도별 P(OH) 분해를 해 볼 만함",
+    "basis": "web"
+   },
+   "tags": [
+    "oh radical",
+    "hono",
+    "hcho",
+    "oxidizing capacity",
+    "max-doas"
+   ],
+   "n": 4,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.atmosenv.2026.122568",
+   "category": "AI×대기환경",
+   "preprint": false,
+   "title": "Multi-source Satellite Data Fusion for Dust Storms Using 4DEnVar and Data-Driven Error Correction",
+   "authors": [
+    "Huanzhi Wang",
+    "Bin Chen"
+   ],
+   "journal": "Atmospheric Environment",
+   "journalAbbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-08",
+   "doi": "10.1016/j.atmosenv.2026.122568",
+   "doiUrl": "https://doi.org/10.1016/j.atmosenv.2026.122568",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122568",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosenv.2026.122568",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 12.0,
+   "termsAtmos": [
+    "dust storms"
+   ],
+   "termsAi": [
+    "data fusion",
+    "data-driven"
+   ],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "다중 위성 자료를 4DEnVar 동화와 데이터 기반 오차 보정으로 융합해 황사를 추정하는 연구(초록 미제공)",
+    "question": "제목상, 여러 위성 관측을 4차원 앙상블-변분 동화(4DEnVar)로 융합하고 데이터 기반 오차 보정을 더해 황사 모사를 개선하려는 연구로 보임",
+    "dataMethod": "제목상 다중 위성 자료 + 4DEnVar 동화 + 데이터 기반(ML 추정) 오차 보정 결합으로 보임 (구체적 위성·모델은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "제목상 데이터 기반 오차 보정(data-driven error correction)으로 동화 결과의 계통 오차를 줄이는 역할로 보임",
+    "benchmark": "동화 시스템 뒤에 ML 오차 보정을 붙이는 구조는 국내 황사·PM10 예보 개선에 그대로 응용 가능한 설계(원문에서 검증 방식 확인 필요)",
+    "basis": "title"
+   },
+   "tags": [
+    "dust storm",
+    "data assimilation",
+    "4denvar",
+    "satellite fusion",
+    "error correction"
+   ],
+   "n": 5,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129696",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Abrupt Regime Shifts in Dhaka’s Air Pollution: A Bayesian Change-Point Analysis, 2012-2024",
+   "authors": [
+    "Nur Mohammad",
+    "Sifat Sharmin",
+    "Md. Muhitul Alam",
+    "Md. Israt Rayhan"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-08",
+   "doi": "10.1016/j.envpol.2026.129696",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129696",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129696",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129696",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "air pollution"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "2012~2024년 다카 대기오염의 급격한 국면 전환을 베이지안 변화점 분석으로 찾은 연구(초록 미제공)",
+    "question": "제목상, 다카(방글라데시)의 대기오염 시계열에서 급격한 국면 변화(regime shift)가 언제 일어났는지 찾으려는 연구로 보임",
+    "dataMethod": "제목상 2012~2024년 관측 자료에 베이지안 변화점(change-point) 분석 적용으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 대상 오염물질·변화 시점을 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "정책 시행 전후 효과를 시계열 변화점으로 진단하는 방법은 국내 계절관리제 등 저감 정책 효과 평가에 응용 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "change-point",
+    "bayesian",
+    "dhaka",
+    "air quality trends",
+    "regime shift"
+   ],
+   "n": 6
+  },
+  {
+   "id": "10.1016/j.jhazmat.2026.144478",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Prenatal Ultrafine Particle Exposure and Adverse Motor Outcomes in Preschool Children: Exploring Potential Mediation by Placental Metabolites and Metabolic Pathways",
+   "authors": [
+    "Fangfang Huang",
+    "Samuel Cai",
+    "Haizhen You",
+    "Huijuan Peng",
+    "Yuantao Su",
+    "Huizhen Li",
+    "Fengjuan Li",
+    "Jing Cai",
+    "Jing Hua"
+   ],
+   "journal": "Journal of Hazardous Materials",
+   "journalAbbr": "J. Hazard. Mater.",
+   "publisher": "Elsevier",
+   "jif": 10.6,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-08",
+   "doi": "10.1016/j.jhazmat.2026.144478",
+   "doiUrl": "https://doi.org/10.1016/j.jhazmat.2026.144478",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144478",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.jhazmat.2026.144478",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 4.2,
+   "termsAtmos": [
+    "ultrafine particle"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "임신 중 초미세입자 노출과 미취학 아동 운동 발달 저하, 태반 대사체 매개를 탐색한 연구(초록 미제공)",
+    "question": "제목상, 태아기 초미세입자(UFP) 노출이 미취학 아동의 운동 발달 이상과 관련되는지, 태반 대사체·대사 경로가 이를 매개하는지 보려는 연구로 보임",
+    "dataMethod": "제목상 출생 코호트 기반 노출 평가와 태반 대사체 분석, 매개 분석으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 노출 평가 방법과 효과 크기를 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "PM2.5 질량 기준이 아닌 입자 수(UFP) 기준 관리 필요성의 건강 근거로 참고 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "ultrafine particles",
+    "prenatal exposure",
+    "metabolomics",
+    "child development",
+    "mediation"
+   ],
+   "n": 7
+  },
+  {
+   "id": "10.5194/acp-26-17547-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Altitude-dependent optical properties of the 2022 Hunga aerosols observed by Aeolus: new insights into the dispersion and sedimentation of stratospheric sulfates",
+   "authors": [
+    "Dimitri Trapon",
+    "Holger Baars",
+    "Sebastian Bley",
+    "Albert Ansmann",
+    "Michael Rennie",
+    "Sergey Khaykin",
+    "Michael Sicard"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-07",
+   "created": "2026-12-07",
+   "doi": "10.5194/acp-26-17547-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17547-2026",
+   "url": "https://doi.org/10.5194/acp-26-17547-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.4,
+   "termsAtmos": [
+    "aerosol",
+    "aerosols",
+    "lidar"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 8,
+   "summary": {
+    "oneLiner": "Aeolus 라이다로 본 2022 Hunga 황산염 에어로졸은 고도별로 두 갈래로 나뉘어 침강했다",
+    "question": "2022년 Hunga 화산 분화로 생긴 성층권 황산염 에어로졸의 고도별 광학 특성과 확산·침강 과정은 어떠했는가",
+    "dataMethod": "Aeolus 위성의 355 nm 자외선 도플러·고분광분해 라이다(HSRL) 관측과 지상 라이다로 남위 35°~북위 10° 범위의 플룸을 추적",
+    "findings": [
+     "황산염 광학두께 0.025 초과 패치가 26 km 위에 있었고, 소산계수는 최대 350 Mm⁻¹, 라이다비는 100 sr 초과",
+     "2022년 2월 중순까지 남쪽 가지(약 25~27 km)와 북쪽 가지(약 23~25 km)로 분리",
+     "약 18~22 km의 SO2가 많은 저광학두께 플룸은 빠르게 흩어짐"
+    ],
+    "limitations": "근거는 토론(discussion) 단계 초록으로 최종본과 수치가 다를 수 있음",
+    "aiMethod": "해당 없음",
+    "benchmark": "라이다비·소산계수로 에어로졸 '노화'를 구분하는 지표 설계는 국내 라이다 네트워크의 장거리 수송 에어로졸 분류에 참고 가능",
+    "basis": "web"
+   },
+   "tags": [
+    "stratospheric aerosol",
+    "hunga tonga",
+    "aeolus",
+    "lidar",
+    "sulfate"
+   ],
+   "n": 8
+  },
+  {
+   "id": "10.1016/j.atmosenv.2026.122566",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Amino acids in remote marine aerosols over the Southern Ocean",
+   "authors": [
+    "Kiyoshi Matsumoto",
+    "Hiroshi Kobayashi",
+    "Keiichiro Hara",
+    "Fumihisa Kobayashi",
+    "Masahiko Hayashi"
+   ],
+   "journal": "Atmospheric Environment",
+   "journalAbbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-07",
+   "doi": "10.1016/j.atmosenv.2026.122566",
+   "doiUrl": "https://doi.org/10.1016/j.atmosenv.2026.122566",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122566",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosenv.2026.122566",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.4,
+   "termsAtmos": [
+    "aerosols"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 9,
+   "summary": {
+    "oneLiner": "남극해 원격 해양 에어로졸 속 아미노산의 분포를 다룬 연구(초록 미제공)",
+    "question": "제목상, 남극해 상공 원격 해양 에어로졸의 아미노산 농도·조성과 기원을 밝히려는 연구로 보임",
+    "dataMethod": "제목상 선상 에어로졸 시료 채취와 화학 분석으로 보임 (항해 경로·분석법은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "인위 영향이 거의 없는 배경 대기의 유기질소 기준값으로 활용 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "amino acids",
+    "marine aerosol",
+    "southern ocean",
+    "organic nitrogen"
+   ],
+   "n": 9
+  },
+  {
+   "id": "10.1016/j.atmosres.2026.109484",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "Scale-aware physics-guided dual-constraint learning for joint cloud property retrieval from Himawari-8 and ERA5",
+   "authors": [
+    "Xiao Wei",
+    "Bing Tu",
+    "Jun Li",
+    "Yan He",
+    "Chao Liu",
+    "Antonio Plaza"
+   ],
+   "journal": "Atmospheric Research",
+   "journalAbbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-07",
+   "doi": "10.1016/j.atmosres.2026.109484",
+   "doiUrl": "https://doi.org/10.1016/j.atmosres.2026.109484",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109484",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosres.2026.109484",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.2,
+   "termsAtmos": [],
+   "termsAi": [
+    "physics-guided"
+   ],
+   "titleOnly": false,
+   "rank": 10,
+   "summary": {
+    "oneLiner": "Himawari-8과 ERA5로 구름 특성을 함께 산출하는 물리 지도 이중 제약 학습 연구(초록 미제공)",
+    "question": "제목상, 정지궤도 위성(Himawari-8)과 재분석(ERA5)을 결합해 여러 구름 특성을 동시에 산출하는 스케일 인지형 물리 지도 학습을 제안한 것으로 보임",
+    "dataMethod": "제목상 Himawari-8 관측 + ERA5 입력, 물리 제약 두 가지를 손실함수에 넣은 딥러닝으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 성능 수치·검증 자료를 확인하지 못함",
+    "aiMethod": "제목상 물리 지도(physics-guided) 이중 제약 학습, 스케일 인지형 구조",
+    "benchmark": "GK-2A 위성 + 재분석으로 에어로졸·구름 변수를 산출할 때 물리 제약을 손실에 넣는 설계를 따라 해 볼 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "cloud retrieval",
+    "himawari-8",
+    "era5",
+    "physics-guided ml",
+    "deep learning"
+   ],
+   "n": 10
+  },
+  {
+   "id": "10.5194/acp-26-17531-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "A 15 year climatology and trend study of tropospheric relative humidity and temperature over Switzerland based on Raman lidar measurements",
+   "authors": [
+    "Vasura Jayaweera",
+    "Robert J. Sica",
+    "Giovanni Martucci",
+    "Alexander Haefele"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-07",
+   "created": "2026-12-07",
+   "doi": "10.5194/acp-26-17531-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17531-2026",
+   "url": "https://doi.org/10.5194/acp-26-17531-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 5.2,
+   "termsAtmos": [
+    "greenhouse gas",
+    "lidar"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 11,
+   "summary": {
+    "oneLiner": "15년 라만 라이다 관측상 스위스 자유대류권은 10년당 1~3 K 따뜻해졌지만 상대습도는 거의 일정했다",
+    "question": "스위스 상공 자유대류권의 온도·상대습도는 지난 15년간 어떻게 변했는가",
+    "dataMethod": "파이에른(Payerne)의 RALMO 라만 라이다 야간 관측(2010~2024년)으로 맑은 날 3~10 km 고도의 온도·상대습도 기후값과 추세 분석",
+    "findings": [
+     "온도 연주기 진폭은 지표 부근 약 10 K에서 대류권계면 부근 2 K로 감소",
+     "대류권 온난화는 10년당 약 1~3 K로 겨울·여름에 가장 강하고 유의함",
+     "상대습도 추세는 작고 통계적으로 유의하지 않아 거의 일정하게 유지"
+    ],
+    "limitations": "야간·맑은 날 관측에 한정되며, 근거는 토론(discussion) 단계 초록",
+    "aiMethod": "해당 없음",
+    "benchmark": "장기 라이다 연직 자료로 기후 추세를 내는 사례로, 국내 라이다 장기 자료의 품질관리·추세 분석 설계에 참고 가능",
+    "basis": "web"
+   },
+   "tags": [
+    "raman lidar",
+    "relative humidity",
+    "free troposphere",
+    "climatology",
+    "warming trend"
+   ],
+   "n": 11
+  },
+  {
+   "id": "10.5194/amt-19-8253-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Deriving the telescope focus function for a pulsed coherent Doppler lidar without a reference instrument",
+   "authors": [
+    "Pyry Pentikäinen",
+    "Ewan J. O'Connor",
+    "Ronny Leinweber"
+   ],
+   "journal": "Atmospheric Measurement Techniques",
+   "journalAbbr": "AMT",
+   "publisher": "Copernicus (EGU)",
+   "jif": 3.7,
+   "pubDate": "2026-12-08",
+   "created": "2026-12-08",
+   "doi": "10.5194/amt-19-8253-2026",
+   "doiUrl": "https://doi.org/10.5194/amt-19-8253-2026",
+   "url": "https://doi.org/10.5194/amt-19-8253-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 4.0,
+   "termsAtmos": [
+    "lidar"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 12,
+   "summary": {
+    "oneLiner": "기준 장비 없이 수평 응시 관측만으로 도플러 라이다의 망원경 초점함수를 구하는 방법",
+    "question": "펄스 코히어런트 도플러 라이다의 신호대잡음비를 감쇠 후방산란으로 바꾸는 데 필요한 초점함수를 외부 기준 없이 구할 수 있는가",
+    "dataMethod": "수평 응시(horizontal staring) 관측에서 후방산란이 수평으로 거의 균일하다는 가정을 합성곱 필터로 검사하며 초점함수를 도출하고, 같은 곳에 설치된 도플러 라이다 8대에 적용해 탄성 후방산란 라이다 기준의 연직 방법과 비교",
+    "findings": [
+     "두 방법의 결과가 잘 일치",
+     "측정 기간이 이틀로 짧아도 일치도가 유지됨"
+    ],
+    "limitations": "수평 균질성 가정이 성립하는 조건이 필요함",
+    "aiMethod": "해당 없음",
+    "benchmark": "도플러 라이다를 에어로졸 후방산란 관측에 함께 쓰려면 이 보정이 전제 — 국내 운영 중인 도플러 라이다의 정량 활용 절차로 참고",
+    "basis": "web"
+   },
+   "tags": [
+    "doppler lidar",
+    "calibration",
+    "attenuated backscatter",
+    "focus function"
+   ],
+   "n": 12
+  },
+  {
+   "id": "10.1016/j.atmosres.2026.109490",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "XGBoost-derived tornado parameter for discriminating significant tornado and large-hail environments",
+   "authors": [
+    "Aqsa Muhammadi",
+    "Piero Lionello",
+    "Nouman Iqbal",
+    "Sławomir Sulik"
+   ],
+   "journal": "Atmospheric Research",
+   "journalAbbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-07",
+   "doi": "10.1016/j.atmosres.2026.109490",
+   "doiUrl": "https://doi.org/10.1016/j.atmosres.2026.109490",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109490",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosres.2026.109490",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 4.6,
+   "termsAtmos": [],
+   "termsAi": [
+    "xgboost"
+   ],
+   "titleOnly": false,
+   "rank": 13,
+   "summary": {
+    "oneLiner": "XGBoost로 강한 토네이도와 대형 우박 환경을 구분하는 새 지수를 만든 연구(초록 미제공)",
+    "question": "제목상, 강한(significant) 토네이도 환경과 대형 우박 환경을 구분하는 환경 지수를 XGBoost로 도출하려는 연구로 보임",
+    "dataMethod": "제목상 대류 환경 변수를 입력으로 XGBoost 분류 모델을 학습하고 이를 하나의 지수로 정리한 것으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 성능·자료 기간을 확인하지 못함",
+    "aiMethod": "XGBoost(제목상), 예측 결과를 운영용 지수로 변환",
+    "benchmark": "ML 모델 출력을 예보관이 쓰는 단일 지수로 바꾸는 방식은 고농도 오염 사례 판별 지수 개발에 응용할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "xgboost",
+    "tornado",
+    "hail",
+    "severe weather",
+    "index"
+   ],
+   "n": 13
+  },
+  {
+   "id": "arXiv:2612.10370",
+   "category": "대기환경",
+   "preprint": true,
+   "title": "Generating Particle-Resolved Aerosol Populations from Linear Latent Embeddings and Partial Observations",
+   "authors": [
+    "Matthew West",
+    "Nicole Riemer"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-07",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.10370",
+   "url": "https://arxiv.org/abs/2612.10370",
+   "pdfUrl": "https://arxiv.org/pdf/2612.10370",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.4,
+   "termsAtmos": [
+    "aerosol",
+    "aerosols",
+    "black carbon"
+   ],
+   "termsAi": [
+    "generative"
+   ],
+   "titleOnly": false,
+   "rank": 14,
+   "summary": {
+    "oneLiner": "선형 잠재 임베딩과 부분 관측으로 입자 단위 에어로졸 집단을 생성하는 연구(초록 미확보)",
+    "question": "제목상, 선형 잠재 임베딩과 일부 관측만으로 입자 분해(particle-resolved) 에어로졸 집단을 재구성·생성하려는 연구로 보임",
+    "dataMethod": "제목상 입자 분해 모델 자료의 선형 잠재 표현 + 부분 관측 조건부 생성으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "제목상 선형 잠재 임베딩 기반 생성 모델",
+    "benchmark": "제한된 측정(크기분포 등)으로 혼합상태 전체를 복원하는 문제 설정은 국내 관측 자료 활용에 참고 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "aerosol mixing state",
+    "particle-resolved",
+    "latent embedding",
+    "generative model"
+   ],
+   "n": 14
+  },
+  {
+   "id": "arXiv:2612.11187",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+   "authors": [
+    "Xiang Zheng",
+    "Ning Xu"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-07",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.11187",
+   "url": "https://arxiv.org/abs/2612.11187",
+   "pdfUrl": "https://arxiv.org/pdf/2612.11187",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 17.2,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai",
+    "llm",
+    "llms",
+    "physics-guided"
+   ],
+   "titleOnly": false,
+   "rank": 15,
+   "summary": {
+    "oneLiner": "LLM으로 AI 기상모델의 가중치를 물리 지도 방식으로 편집해 역학 불일치를 고치는 연구(초록 미확보)",
+    "question": "제목상, AI 기상모델의 역학적 불일치를 LLM을 이용한 기계적(mechanistic) 가중치 편집으로 해결하려는 연구로 보임",
+    "dataMethod": "제목상 사전학습된 AI 기상모델에 물리 지도 가중치 편집 적용",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "제목상 LLM 기반 기계적 해석·가중치 편집",
+    "benchmark": "재학습 없이 모델 내부를 수정해 물리 일관성을 높이는 아이디어로, 원문 확인 후 대기질 AI 모델 진단에 응용 여부 검토",
+    "basis": "title"
+   },
+   "tags": [
+    "ai weather model",
+    "llm",
+    "mechanistic interpretability",
+    "model editing"
+   ],
+   "n": 15
+  },
+  {
+   "id": "arXiv:2612.08463",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis: Evidence From an Out-of-Distribution Aquaplanet Test",
+   "authors": [
+    "William Yik",
+    "Dale Durran",
+    "Akshay Subramaniam",
+    "Clément Bouvier"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-05",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.08463",
+   "url": "https://arxiv.org/abs/2612.08463",
+   "pdfUrl": "https://arxiv.org/pdf/2612.08463",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.9,
+   "termsAtmos": [],
+   "termsAi": [
+    "deep learning",
+    "machine learning"
+   ],
+   "titleOnly": false,
+   "rank": 16,
+   "summary": {
+    "oneLiner": "재분석으로 학습한 딥러닝 기상모델이 아쿠아플래닛 OOD 시험에서 전이 가능한 역학을 보였다는 연구(초록 미확보)",
+    "question": "제목상, 재분석 자료로 학습한 딥러닝 기상예측 모델이 학습 분포 밖(아쿠아플래닛) 조건에서도 역학을 재현하는지 시험한 연구로 보임",
+    "dataMethod": "제목상 재분석 학습 모델을 아쿠아플래닛 설정에 적용한 분포 밖(OOD) 시험",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "제목상 딥러닝 기상예측(DLWP) 모델의 OOD 일반화 검증",
+    "benchmark": "AI 모델이 '물리를 배웠는지'를 이상화 실험으로 검증하는 설계는 대기질 AI 모델 검증에도 응용 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "dlwp",
+    "out-of-distribution",
+    "aquaplanet",
+    "generalization"
+   ],
+   "n": 16
+  },
+  {
+   "id": "arXiv:2612.09432",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Test-time steering of AI models to out-of-distribution gray-swan extremes",
+   "authors": [
+    "Moein Darman",
+    "Dorian S. Abbot",
+    "Ashesh Chattopadhyay"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-06",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.09432",
+   "url": "https://arxiv.org/abs/2612.09432",
+   "pdfUrl": "https://arxiv.org/pdf/2612.09432",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 5.9,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai",
+    "emulator"
+   ],
+   "titleOnly": false,
+   "rank": 17,
+   "summary": {
+    "oneLiner": "학습 분포 밖 '회색 백조' 극한 사례로 AI 모델을 테스트 시점에 조향하는 연구(초록 미확보)",
+    "question": "제목상, 학습 자료에 드문 극한(gray-swan) 사례를 AI 모델이 예측하도록 추론 단계에서 조향하는 방법을 제안한 것으로 보임",
+    "dataMethod": "제목상 테스트 시점(test-time) 조향 기법",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "제목상 테스트 시점 조향(test-time steering)",
+    "benchmark": "드문 고농도 오염 사례 예측에서 AI 모델의 과소예측 문제를 다루는 참고 사례가 될 수 있음",
+    "basis": "title"
+   },
+   "tags": [
+    "extremes",
+    "gray swan",
+    "test-time steering",
+    "ai weather model"
+   ],
+   "n": 17
+  },
+  {
+   "id": "arXiv:2612.08729",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa",
+   "authors": [
+    "Rogers Mukiibi",
+    "Jan Mikelson"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-05",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.08729",
+   "url": "https://arxiv.org/abs/2612.08729",
+   "pdfUrl": "https://arxiv.org/pdf/2612.08729",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 10.4,
+   "termsAtmos": [],
+   "termsAi": [
+    "machine learning",
+    "random forest"
+   ],
+   "titleOnly": false,
+   "rank": 18,
+   "summary": {
+    "oneLiner": "랜덤포레스트로 사하라 이남 아프리카 수평면 일사량(GHI) 편향을 보정·검증한 연구(초록 미확보)",
+    "question": "제목상, 위성·모델 기반 수평면 전일사량(GHI)의 편향을 랜덤포레스트로 보정하고 지역별 성능을 검증한 연구로 보임",
+    "dataMethod": "제목상 사하라 이남 아프리카 지상 관측 대비 랜덤포레스트 편향 보정",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "랜덤포레스트(제목상) 편향 보정",
+    "benchmark": "관측망이 성긴 지역에서 지점 간 교차검증으로 보정 모델의 공간 전이성을 평가하는 설계를 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "random forest",
+    "bias correction",
+    "solar radiation",
+    "africa"
+   ],
+   "n": 18
+  },
+  {
+   "id": "arXiv:2612.11637",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "A Differentiable Physics-Based Seasonal Forecast Earth System Model Built from Scratch In Less Than a Year",
+   "authors": [
+    "Travis A. O'Brien",
+    "Ben Kravitz",
+    "Paul W. Staten",
+    "David A. Lilien",
+    "Chanh Kieu"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-07",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.11637",
+   "url": "https://arxiv.org/abs/2612.11637",
+   "pdfUrl": "https://arxiv.org/pdf/2612.11637",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 4.6,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai",
+    "deep learning",
+    "neural network"
+   ],
+   "titleOnly": false,
+   "rank": 19,
+   "summary": {
+    "oneLiner": "1년 안에 처음부터 만든 미분 가능한 물리 기반 계절예측 지구시스템 모델(초록 미확보)",
+    "question": "제목상, 미분 가능한(differentiable) 물리 기반 계절예측 지구시스템 모델을 단기간에 새로 구축한 경험을 보고한 것으로 보임",
+    "dataMethod": "제목상 미분 가능 프로그래밍 기반 물리 모델 개발",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "제목상 미분 가능 물리 모델(기울기 기반 보정·학습과 결합 가능)",
+    "benchmark": "미분 가능 모델은 매개변수 보정·자료동화에 바로 쓰일 수 있어, 대기화학 모듈의 미분 가능 구현 가능성을 검토할 근거",
+    "basis": "title"
+   },
+   "tags": [
+    "differentiable model",
+    "seasonal forecast",
+    "earth system model"
+   ],
+   "n": 19
+  },
+  {
+   "id": "arXiv:2612.11057",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "DaYu-3DCloudRet: Retrieval of 3D Cloud Properties From Dual-Geostationary Satellite Observations Using a Conditional Diffusion Model",
+   "authors": [
+    "Haixia Xiao",
+    "Feng Zhang"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-07",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.11057",
+   "url": "https://arxiv.org/abs/2612.11057",
+   "pdfUrl": "https://arxiv.org/pdf/2612.11057",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 4.4,
+   "termsAtmos": [],
+   "termsAi": [
+    "diffusion model"
+   ],
+   "titleOnly": false,
+   "rank": 20,
+   "summary": {
+    "oneLiner": "두 정지궤도 위성으로 3차원 구름 특성을 조건부 확산모델로 산출하는 DaYu-3DCloudRet(초록 미확보)",
+    "question": "제목상, 두 정지궤도 위성 관측으로 3차원 구름 구조를 산출하는 조건부 확산모델을 제안한 것으로 보임",
+    "dataMethod": "제목상 이중 정지궤도 위성 입력 + 조건부 확산모델",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "조건부 확산모델(제목상)",
+    "benchmark": "2차원 위성 관측에서 연직 구조를 생성하는 접근은 에어로졸 연직 분포 추정에도 응용 가능",
+    "basis": "title"
+   },
+   "tags": [
+    "diffusion model",
+    "3d cloud",
+    "geostationary satellite",
+    "retrieval"
+   ],
+   "n": 20
+  },
+  {
+   "id": "arXiv:2612.08761",
+   "category": "대기환경",
+   "preprint": true,
+   "title": "Design of a dedicated solar-occultation satellite for monitoring stratospheric solid aerosol injection",
+   "authors": [
+    "Doron Kushnir",
+    "Amyad Spector",
+    "Mark Schoeberl",
+    "Yoav Lederer"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-05",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.08761",
+   "url": "https://arxiv.org/abs/2612.08761",
+   "pdfUrl": "https://arxiv.org/pdf/2612.08761",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 5.2,
+   "termsAtmos": [
+    "aerosol"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 21,
+   "summary": {
+    "oneLiner": "성층권 고체 에어로졸 주입 감시용 태양 엄폐 전용 위성 설계(초록 미확보)",
+    "question": "제목상, 성층권 고체 에어로졸 주입(지구공학)을 감시하기 위한 태양 엄폐(solar occultation) 전용 위성을 설계한 연구로 보임",
+    "dataMethod": "제목상 위성 관측 시스템 설계",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록을 확보하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "성층권 에어로졸 감시 요구사항 정리 사례로 참고",
+    "basis": "title"
+   },
+   "tags": [
+    "stratospheric aerosol injection",
+    "solar occultation",
+    "satellite design",
+    "geoengineering"
+   ],
+   "n": 21
+  }
+ ]
+}
