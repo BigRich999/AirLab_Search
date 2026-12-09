@@ -1,0 +1,47 @@
+[AirLab Daily] 12월 9일 (수)
+영국 CCS의 선박·파이프라인 CO2 수송 비교와 광촉매 막의 NO2 저감이 눈에 띄고, 전 휘발성 배출로 다시 잡은 전 지구 SOA 수지가 나온 날
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-09
+
+- 🎯 연구 초점: 영국 산업 클러스터 CCS에서 CO2를 선박과 파이프라인 중 무엇으로 나를지 기술경제성·단계적 구축·전환 물량(crossover volume)을 따진 연구 [1], 바이오 기반 고분자 막에 광촉매를 입혀 NO2를 저감하는 연구 [2] — 두 편 모두 초록 미확보로 제목 수준 확인
+- 유기 에어로졸 수지와 생성 화학: 전 휘발성 범위 유기 배출을 넣은 GEOS-Chem으로 전 지구 SOA 생산 약 106 Tg(2018년), 그중 46%가 노천 바이오매스 연소 기원 [3] / 챔버 실험에서 HO2·NO가 커질수록 RO2+RO2 결합 생성물이 줄어 SOA 생성 잠재력이 낮아짐 [5]
+- 대기질 모델의 기상·연직 검증: 기상 자료동화가 WRF-Chem의 NO2와 O3에 규모·순환 조건별로 다르게 작용 [4], KPEx·ASIA-AQ 캠페인으로 남부 대만 CMAQ 오존 연직 분포 평가 [7](모두 초록 미확보)
+- 에어로졸 광학 특성: 오염된 황사에서 산란 3배·흡수 2~2.5배 증가, 굴절률 허수부 30~35% 상승 [8], 이탈리아 AERONET 다년 관측 [11], SCIAMACHY 산출과 ECHAM 모의의 화산 에어로졸 비교 [12]
+- 건강 영향 측정 방식의 확장: 질환 모델 쥐를 이용한 도시 대기오염 건강 영향 온라인 감지 [6], 여성 생식 내분비 영향 메타분석 [13]
+
+■ 정독 추천
+#1 Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters
+  Seyedvahid Vakili, Lindsay-Marie Armstrong, Damon A.H. Teagle 외 2명 / Journal of Cleaner Production (Elsevier)
+  DOI: https://doi.org/10.1016/j.jclepro.2026.150168
+  요약: 영국 산업 CCS에서 CO2 선박 수송과 파이프라인의 기술경제성·전환 물량을 비교(초록 미제공)
+
+#2 Photocatalytic antimicrobial bio-based polymer membranes for sustainable NO2 abatement
+  J. Teixeira, Fangyuan Zheng, E. Falletta 외 7명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144482
+  요약: 광촉매·항균 기능을 갖춘 바이오 기반 고분자 막으로 NO2를 저감(초록 미제공)
+
+#3 Global budgets of atmospheric primary and secondary organic aerosols constrained by full-volatility-range organic emissions
+  Ruqian Miao, Ruochong Xu, Shan Huang 외 17명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17631-2026
+  요약: 전 휘발성 유기 배출로 다시 잡은 전 지구 SOA 생산은 약 106 Tg, 46%가 노천 연소 기원
+
+#4 Scale- and circulation-dependent impacts of meteorological data assimilation on WRF-Chem air quality simulations: Contrasting NO2 and O3 responses from CONUS to coastal Houston
+  Arman Abdipour, Yunsoo Choi, Nima Khorshidian 외 2명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122570
+  요약: 기상 자료동화가 WRF-Chem의 NO2·O3 모의에 규모·순환별로 다르게 미치는 영향(초록 미제공)
+
+#5 Impact of the chemical regime on highly oxygenated molecule and secondary organic aerosol formation: effects of varying the importance of NO, HO 2 ●, RO 2 ● reactions on α -pinene photooxidation products
+  Yarê Baker, Veronica Geretti, Sungah Kang 외 14명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17669-2026
+  요약: HO2·NO가 커질수록 α-피넨 HOM 결합 생성물이 줄어 SOA 생성 잠재력이 낮아진다
+
+■ 함께 볼 논문 · 프리프린트
+#6 Online Sensing Differential Urban Air Pollution Health Effects Using Various Diseased Rats — ES&T https://doi.org/10.1021/acs.est.6c15926
+#7 Evaluating CMAQ vertical ozone profile over Southern Taiwan during 2024 KPEx and NASA’s ASIA-AQ campaign — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122555
+#8 Characterization of the bulk aerosol complex refractive index during a polluted dust event over the Western Himalayas — ACP https://doi.org/10.5194/acp-26-17605-2026
+#9 Meteorological Drivers of Atmospheric Pollutants over South Asia and the Tibetan Plateau during Wet and Dry Seasons: Insights from GTWR and Random Forest Models — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122567
+#10 High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models — npj CAS https://doi.org/10.1038/s41612-026-01610-6
+#11 Aerosol characterization from multi-year AERONET sun-photometer measurements over Italy — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122569
+#12 Evaluating SCIAMACHY-retrieved and ECHAM-simulated stratospheric aerosol characteristics by their comparison after volcanic eruptions — AMT https://doi.org/10.5194/amt-19-8265-2026
+#13 Air Pollution and Female Reproductive Endocrine Health: A Systematic Review and Meta-Analysis of Hormonal Levels and Related Disorders — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144435
+#14 Continuous wintertime water vapor profiling by Raman lidar at Neumayer Station III, Antarctica: characteristics of meridional moisture transport and assessment of ERA5 reanalysis — ACP https://doi.org/10.5194/acp-26-17655-2026

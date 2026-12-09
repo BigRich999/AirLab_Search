@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T23:04+09:00",
+ "updated": "2026-12-09T23:02+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 293,
- "baseN": 498,
+ "recentN": 287,
+ "baseN": 518,
  "weekly": [
   {
    "week": "2026-W35",
@@ -98,26 +98,26 @@
   {
    "week": "2026-W50",
    "AI×대기환경": 1,
-   "대기환경": 18,
-   "AI×환경(벤치마킹)": 4
+   "대기환경": 30,
+   "AI×환경(벤치마킹)": 6
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 87
+   "n": 85
   },
   {
    "term": "pm2.5",
-   "n": 57
+   "n": 55
   },
   {
    "term": "ozone",
-   "n": 33
+   "n": 35
   },
   {
    "term": "machine learning",
-   "n": 33
+   "n": 32
   },
   {
    "term": "air quality",
@@ -125,26 +125,18 @@
   },
   {
    "term": "no2",
-   "n": 26
+   "n": 28
   },
   {
    "term": "volatile organic compound",
-   "n": 22
+   "n": 20
   },
   {
    "term": "air pollution",
-   "n": 17
-  },
-  {
-   "term": "methane",
-   "n": 14
+   "n": 18
   },
   {
    "term": "interpretable",
-   "n": 14
-  },
-  {
-   "term": "source apportionment",
    "n": 14
   },
   {
@@ -152,16 +144,24 @@
    "n": 13
   },
   {
+   "term": "methane",
+   "n": 13
+  },
+  {
+   "term": "lidar",
+   "n": 12
+  },
+  {
    "term": "deep learning",
    "n": 12
   },
   {
-   "term": "lidar",
-   "n": 11
+   "term": "source apportionment",
+   "n": 12
   },
   {
    "term": "greenhouse gas",
-   "n": 10
+   "n": 9
   }
  ],
  "emerging": [
@@ -169,97 +169,97 @@
    "term": "sulfur dioxide",
    "recent": 4,
    "base": 0,
-   "ratio": 8.49
+   "ratio": 9.01
   },
   {
-   "term": "data assimilation",
-   "recent": 6,
-   "base": 2,
-   "ratio": 3.96
-  },
-  {
-   "term": "satellite retrieval",
-   "recent": 6,
-   "base": 2,
-   "ratio": 3.96
-  },
-  {
-   "term": "generative",
+   "term": "emission inventory",
    "recent": 5,
    "base": 2,
-   "ratio": 3.39
+   "ratio": 3.6
   },
   {
    "term": "scr",
    "recent": 3,
    "base": 1,
-   "ratio": 3.39
+   "ratio": 3.6
   },
   {
-   "term": "emission inventory",
-   "recent": 4,
-   "base": 2,
-   "ratio": 2.83
+   "term": "geos-chem",
+   "recent": 6,
+   "base": 3,
+   "ratio": 3.15
+  },
+  {
+   "term": "data assimilation",
+   "recent": 6,
+   "base": 3,
+   "ratio": 3.15
+  },
+  {
+   "term": "satellite retrieval",
+   "recent": 6,
+   "base": 3,
+   "ratio": 3.15
   },
   {
    "term": "chemical transport model",
    "recent": 4,
    "base": 2,
-   "ratio": 2.83
+   "ratio": 3.0
   },
   {
-   "term": "geos-chem",
+   "term": "health impact",
    "recent": 5,
    "base": 3,
-   "ratio": 2.55
+   "ratio": 2.7
   },
   {
    "term": "aerosol optical depth",
    "recent": 9,
    "base": 6,
-   "ratio": 2.42
+   "ratio": 2.57
   },
   {
    "term": "dust storm",
    "recent": 3,
    "base": 2,
-   "ratio": 2.26
+   "ratio": 2.4
   },
   {
    "term": "exposure assessment",
    "recent": 3,
    "base": 2,
-   "ratio": 2.26
+   "ratio": 2.4
   },
   {
-   "term": "health impact",
+   "term": "generative",
    "recent": 4,
    "base": 3,
-   "ratio": 2.12
+   "ratio": 2.25
+  },
+  {
+   "term": "wrf-chem",
+   "recent": 7,
+   "base": 7,
+   "ratio": 1.8
   },
   {
    "term": "so2",
    "recent": 5,
    "base": 5,
-   "ratio": 1.7
+   "ratio": 1.8
   },
   {
-   "term": "greenhouse gas",
-   "recent": 10,
-   "base": 11,
-   "ratio": 1.56
-  },
-  {
-   "term": "wrf-chem",
+   "term": "vocs",
    "recent": 6,
    "base": 7,
-   "ratio": 1.49
+   "ratio": 1.58
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 33
+   "n": 32
   },
   {
    "term": "interpretable",
@@ -274,7 +274,7 @@
    "n": 12
   },
   {
-   "term": "data-driven",
+   "term": "tree ensemble (rf/gbm)",
    "n": 6
   },
   {
@@ -282,8 +282,8 @@
    "n": 6
   },
   {
-   "term": "tree ensemble (rf/gbm)",
-   "n": 5
+   "term": "data-driven",
+   "n": 6
   },
   {
    "term": "neural network",
@@ -291,7 +291,7 @@
   },
   {
    "term": "generative",
-   "n": 5
+   "n": 4
   },
   {
    "term": "convolutional",
@@ -309,39 +309,39 @@
  "journals": [
   {
    "j": "ACP",
-   "n": 61
+   "n": 58
   },
   {
    "j": "Atmos. Environ.",
-   "n": 46
+   "n": 50
   },
   {
    "j": "ES&T",
-   "n": 43
+   "n": 42
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 36
+   "n": 37
   },
   {
    "j": "AMT",
-   "n": 35
+   "n": 34
   },
   {
    "j": "Environ. Pollut.",
-   "n": 33
-  },
-  {
-   "j": "Atmos. Res.",
-   "n": 16
+   "n": 26
   },
   {
    "j": "J. Clean. Prod.",
-   "n": 16
+   "n": 17
+  },
+  {
+   "j": "Atmos. Res.",
+   "n": 15
   },
   {
    "j": "npj CAS",
-   "n": 6
+   "n": 7
   },
   {
    "j": "EER",
@@ -350,14 +350,18 @@
  ],
  "categories": {
   "AI×대기환경": 20,
-  "대기환경": 224,
+  "대기환경": 218,
   "AI×환경(벤치마킹)": 49
  },
- "focusN": 9,
+ "focusN": 10,
  "focusTerms": [
   {
    "term": "scr",
    "n": 3
+  },
+  {
+   "term": "carbon capture",
+   "n": 1
   },
   {
    "term": "catalytic oxidation",
@@ -397,10 +401,6 @@
   },
   {
    "term": "formaldehyde capture",
-   "n": 1
-  },
-  {
-   "term": "nh3-scr",
    "n": 1
   }
  ]

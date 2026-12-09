@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-08T23:04+09:00",
+ "updated": "2026-12-09T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-09",
+   "headline": "영국 CCS의 선박·파이프라인 CO2 수송 비교와 광촉매 막의 NO2 저감이 눈에 띄고, 전 휘발성 배출로 다시 잡은 전 지구 SOA 수지가 나온 날",
+   "counts": {
+    "journals": 14,
+    "preprints": 0,
+    "detailed": 14,
+    "titleOnly": 0,
+    "fetchedNew": 55,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 12,
+     "AI×환경(벤치마킹)": 2
+    },
+    "focus": 1
+   },
+   "top": [
+    "Ship versus pipeline for CO2 transport in carbon capture and storage: Techno-Economic analysis, phased deployment and crossover volume for UK industrial clusters",
+    "Photocatalytic antimicrobial bio-based polymer membranes for sustainable NO2 abatement",
+    "Global budgets of atmospheric primary and secondary organic aerosols constrained by full-volatility-range organic emissions"
+   ]
+  },
   {
    "date": "2026-12-08",
    "headline": "위성 동화로 본 중국 CO2 배출 역산과 도시·농촌 산화능의 연직 구조가 눈에 띄고, AI 기상모델의 분포 밖 일반화 검증이 이어진 날",
@@ -54,8 +76,8 @@
  "weekly": [],
  "monthly": [],
  "totals": {
-  "published": 42,
-  "catalog": 809,
-  "days": 2
+  "published": 56,
+  "catalog": 823,
+  "days": 3
  }
 }
