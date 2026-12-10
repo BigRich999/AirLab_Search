@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-09T23:02+09:00",
+ "updated": "2026-12-10T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-10",
+   "headline": "폐배터리 잔사로 만든 스피넬 흡착제의 배가스 수은 제거와 내황성 Pd/TiO2 CO 산화 촉매가 앞선, 배출 저감 소재 중심의 날",
+   "counts": {
+    "journals": 10,
+    "preprints": 1,
+    "detailed": 11,
+    "titleOnly": 0,
+    "fetchedNew": 53,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 8,
+     "AI×환경(벤치마킹)": 2
+    },
+    "focus": 2
+   },
+   "top": [
+    "Phase Reconstruction of Li-Extraction Residue from Spent LiMn2O4 Batteries toward Cu1.5Mn1.5O4 Spinel Enables Elemental Mercury Removal from Flue Gas",
+    "Partial Encapsulation of Pd Supported on Rutile TiO2 Enables Sulfur-Tolerant CO Oxidation",
+    "Unveiling Distinct Mechanism of Noble Metal in Residual Cl-Coordinated Hf–Cl Sites Activation for Chlorinated Byproducts Formation during o-Xylene Oxidation"
+   ]
+  },
   {
    "date": "2026-12-09",
    "headline": "영국 CCS의 선박·파이프라인 CO2 수송 비교와 광촉매 막의 NO2 저감이 눈에 띄고, 전 휘발성 배출로 다시 잡은 전 지구 SOA 수지가 나온 날",
@@ -76,8 +98,8 @@
  "weekly": [],
  "monthly": [],
  "totals": {
-  "published": 56,
-  "catalog": 823,
-  "days": 3
+  "published": 67,
+  "catalog": 834,
+  "days": 4
  }
 }

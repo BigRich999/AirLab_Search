@@ -1,0 +1,44 @@
+[AirLab Daily] 12월 10일 (목)
+폐배터리 잔사로 만든 스피넬 흡착제의 배가스 수은 제거와 내황성 Pd/TiO2 CO 산화 촉매가 앞선, 배출 저감 소재 중심의 날
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-10
+
+- 🎯 연구 초점: 폐 LiMn2O4 배터리의 리튬 추출 잔사를 Cu1.5Mn1.5O4 스피넬로 재구성해 배가스 원소 수은(Hg0)을 제거하는 연구 [1], 루틸 TiO2 위 Pd를 부분 캡슐화해 황 피독에 견디는 CO 산화 촉매 [2] — 두 편 모두 초록 미확보로 제목 수준 확인
+- VOC·배출가스 처리의 부작용 점검: o-자일렌 촉매 산화에서 잔류 Cl이 배위된 Hf–Cl 자리와 귀금속이 염소화 부산물 생성에 관여하는 기작 [3], 비도로용 대형 디젤엔진 반휘발성 유기화합물(SVOC)의 연료별 기도 세포 독성 [4](모두 초록 미확보)
+- PM2.5 생성·조성 이해: 도시 대기오염에서 신입자 성장의 큰 기여 [5], 전 지구 PM2.5 노출 추세 반전 밑의 화학 조성 변화 [6], 바이오매스 연소 입자가 들뜬 상태에서 광산화제를 만든다는 연구 [8](모두 초록 미확보)
+- 관측-위성 연계: 프랑스 24개 지점 지상 암모니아(NH3)와 IASI 위성 칼럼 비교에서 격주~계절 규모 상관 R ≥ 0.7, 일 단위 이하에서는 약함 [7]
+- AI 벤치마킹: 신경망 기상 에뮬레이터에 희귀사건 표본추출(Forward Flux Sampling)을 붙여 열대저기압 발생률을 계산(직접 표본 대비 비 1.03 ± 0.15, 계산 효율 기하평균 14배) [9], 데이터-기작 결합 2단계 ML로 하수처리 질소 제거 예측·최적화 [10]
+
+■ 정독 추천
+#1 Phase Reconstruction of Li-Extraction Residue from Spent LiMn2O4 Batteries toward Cu1.5Mn1.5O4 Spinel Enables Elemental Mercury Removal from Flue Gas
+  Mengli Zhou, Yang Xu, Renjie Zou 외 4명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144487
+  요약: 폐 LiMn2O4 배터리의 리튬 추출 잔사를 Cu1.5Mn1.5O4 스피넬로 바꿔 배가스 수은 제거(초록 미제공)
+
+#2 Partial Encapsulation of Pd Supported on Rutile TiO2 Enables Sulfur-Tolerant CO Oxidation
+  Junying Ding, Li Xiang, Xueqing Luo 외 3명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c11739
+  요약: 루틸 TiO2 담지 Pd의 부분 캡슐화로 황 피독에 견디는 CO 산화 촉매 구현(초록 미제공)
+
+#3 Unveiling Distinct Mechanism of Noble Metal in Residual Cl-Coordinated Hf–Cl Sites Activation for Chlorinated Byproducts Formation during o-Xylene Oxidation
+  Jianghua Huang, Heming Wang, Ying Wang 외 8명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c16872
+  요약: o-자일렌 촉매 산화에서 Hf–Cl 자리와 귀금속이 염소화 부산물을 만드는 기작 규명(초록 미제공)
+
+#4 Fuel-Dependent Airway-Cell Toxicity of Semi-Volatile Organic Compounds from a Heavy-Duty Non-Road Diesel Engine
+  Chu Chu, Henri Hakkarainen, Anssi Järvinen 외 6명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129724
+  요약: 비도로용 대형 디젤엔진 SVOC의 기도 세포 독성이 연료에 따라 달라지는지 평가(초록 미제공)
+
+#5 A Large Contribution of New Particle Growth to Urban Air Pollution
+  Shimeng Xu, Runlong Cai, Jin Wu 외 14명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c07287
+  요약: 신입자 성장이 도시 대기오염에 크게 기여함을 제시(초록 미제공)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Varied and Evolving Chemical Composition Underlying the Reversal in Global PM2.5 Exposure — ES&T https://doi.org/10.1021/acs.est.6c07416
+#7 Assessing the representativeness of surface atmospheric ammonia observations for satellite data interpretation — ACP https://doi.org/10.5194/acp-26-17689-2026
+#8 Photo-Oxidants from Excited Biomass Burning Emitted Particles — ES&T https://doi.org/10.1021/acs.est.6c07788
+#9 Conditional tropical cyclogenesis rates via rare-event sampling in a neural weather emulator — npj CAS https://doi.org/10.1038/s41612-026-01596-1
+#10 Data–mechanism coupled dual-stage machine learning framework for predicting and optimizing nitrogen removal in anaerobic/oxic/anoxic wastewater treatment — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150183
+#11 Rapid hierarchical Bayesian estimates of high-Arctic methane hotspots by inverting sparse drone-based atmospheric measurements — arXiv https://arxiv.org/abs/2612.14578
