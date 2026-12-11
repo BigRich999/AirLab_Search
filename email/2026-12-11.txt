@@ -1,0 +1,40 @@
+[AirLab Daily] 12월 11일 (금)
+북극 블랙카본 입경분포의 계절 안정성, 아마존 CO2·CH4 모델 검증, 파리 도시 경계층 상승 등 관측-모델 검증 중심의 날
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-11
+
+- 대기오염물질 관측: 북부 핀란드 Pallas에서 1년간 블랙카본(BC) 입경분포를 측정해 분포 모양이 계절에 따라 거의 변하지 않고 북극 다른 관측소와도 비슷함을 보임 [1]; 장거리 황사 수송 중 열대 하이커우의 오존 상승 사례 [2](초록 미확보)
+- 온실가스 수송 모델 검증: WRF-GHG로 아마존 우기 CO2·CH4를 모사해 ATTO 타워·항공 관측과 비교, 지역 맞춤 생물권 플럭스가 CO2 재현을 개선하고 CH4는 CAMS 역산 플럭스가 가장 잘 맞음 [3]
+- 도시가 혼합층을 키운다: 파리를 가로지르는 100 km 실링미터 7대 관측에서 최대 혼합층고도(MLH)가 도심에서 여름 +14%, 겨울 +28% 높고 풍하측으로 60 km 넘게 영향 [4] — 도시 오염물질 희석 해석에 직결
+- AI 활용 기준과 AI 예보: 환경 연구에서 AI 역량과 증거 기준을 맞추자는 논의 [5], 관측 기반 도시 기상·대기오염 동시 예보(중국) [6], AI 자료동화 HealDA v2 [7](모두 초록 미확보)
+
+■ 정독 추천
+#1 Seasonal variation of the size distributions of black carbon in the Arctic
+  John Backman, Sho Ohata, Yutaka Kondo 외 4명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17777-2026
+  요약: 북극 블랙카본 입경분포는 농도가 크게 변해도 모양은 계절 내내 거의 일정
+
+#2 Case study on ozone enhancement during a rare long-range dust transport event in tropical Haikou
+  Ruiyu Li, Tianzeng Chen, Jun Liu 외 8명 / npj Climate and Atmospheric Science (Springer Nature)
+  DOI: https://doi.org/10.1038/s41612-026-01608-0
+  요약: 드문 장거리 황사 수송 중 열대 하이커우에서 나타난 오존 상승 사례 분석(초록 미제공)
+
+#3 Assessment of WRF-GHG model simulations during the CAFE-Brazil Campaign in Amazonia
+  Noelia R. Benavente, Santiago Botía, Luciana V. Rizzo 외 17명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17725-2026
+  요약: WRF-GHG의 아마존 우기 CO2·CH4 모사를 ATTO 타워·항공 관측으로 검증
+
+#4 Urban modifications of boundary layer heights along a ceilometer transect through Paris
+  Dana Looschelders, Andreas Christen, Sue Grimmond 외 2명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17749-2026
+  요약: 파리 횡단 실링미터 관측: 도심·풍하측에서 혼합층이 더 빨리, 더 높게 성장
+
+#5 Matching AI Capabilities and Evidence Standards to Environmental Research Needs
+  Jinyue Jiang, Zhiyong Jason Ren, Yongsheng Chen 외 2명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c14327
+  요약: 환경 연구 수요에 AI 역량과 증거 기준을 맞추자는 관점 논문(초록 미제공)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Observation-driven joint forecasts of urban weather and air pollution across China — arXiv https://arxiv.org/abs/2612.16758
+#7 HealDA v2: Scaling AI data assimilation until it outperforms its own training target — arXiv https://arxiv.org/abs/2612.15734
+#8 Identifying Sources of Predictability for Coastal Sea Surface Height using a High-Resolution Climate Model and Probabilistic Machine Learning — arXiv https://arxiv.org/abs/2612.15754

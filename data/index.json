@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-10T23:02+09:00",
+ "updated": "2026-12-11T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-11",
+   "headline": "북극 블랙카본 입경분포의 계절 안정성, 아마존 CO2·CH4 모델 검증, 파리 도시 경계층 상승 등 관측-모델 검증 중심의 날",
+   "counts": {
+    "journals": 5,
+    "preprints": 3,
+    "detailed": 8,
+    "titleOnly": 0,
+    "fetchedNew": 40,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 4,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "Seasonal variation of the size distributions of black carbon in the Arctic",
+    "Case study on ozone enhancement during a rare long-range dust transport event in tropical Haikou",
+    "Assessment of WRF-GHG model simulations during the CAFE-Brazil Campaign in Amazonia"
+   ]
+  },
   {
    "date": "2026-12-10",
    "headline": "폐배터리 잔사로 만든 스피넬 흡착제의 배가스 수은 제거와 내황성 Pd/TiO2 CO 산화 촉매가 앞선, 배출 저감 소재 중심의 날",
@@ -98,8 +120,8 @@
  "weekly": [],
  "monthly": [],
  "totals": {
-  "published": 67,
-  "catalog": 834,
-  "days": 4
+  "published": 75,
+  "catalog": 842,
+  "days": 5
  }
 }
