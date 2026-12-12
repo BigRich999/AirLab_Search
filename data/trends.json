@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T22:59+09:00",
+ "updated": "2026-12-12T23:00+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 276,
- "baseN": 544,
+ "recentN": 279,
+ "baseN": 549,
  "weekly": [
   {
    "week": "2026-W35",
@@ -97,15 +97,15 @@
   },
   {
    "week": "2026-W50",
-   "AI×대기환경": 1,
-   "대기환경": 42,
-   "AI×환경(벤치마킹)": 9
+   "AI×대기환경": 3,
+   "대기환경": 47,
+   "AI×환경(벤치마킹)": 10
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 78
+   "n": 81
   },
   {
    "term": "pm2.5",
@@ -113,14 +113,18 @@
   },
   {
    "term": "ozone",
-   "n": 36
+   "n": 37
   },
   {
    "term": "machine learning",
-   "n": 29
+   "n": 32
   },
   {
    "term": "air quality",
+   "n": 24
+  },
+  {
+   "term": "volatile organic compound",
    "n": 23
   },
   {
@@ -128,15 +132,15 @@
    "n": 23
   },
   {
-   "term": "volatile organic compound",
-   "n": 21
-  },
-  {
    "term": "air pollution",
    "n": 16
   },
   {
    "term": "artificial intelligence",
+   "n": 15
+  },
+  {
+   "term": "source apportionment",
    "n": 14
   },
   {
@@ -144,15 +148,11 @@
    "n": 13
   },
   {
-   "term": "deep learning",
-   "n": 12
-  },
-  {
-   "term": "source apportionment",
-   "n": 12
-  },
-  {
    "term": "lidar",
+   "n": 11
+  },
+  {
+   "term": "deep learning",
    "n": 11
   },
   {
@@ -160,7 +160,7 @@
    "n": 10
   },
   {
-   "term": "greenhouse gas",
+   "term": "haze",
    "n": 9
   }
  ],
@@ -169,25 +169,31 @@
    "term": "emission inventory",
    "recent": 5,
    "base": 2,
-   "ratio": 3.94
+   "ratio": 3.93
   },
   {
    "term": "sulfur dioxide",
    "recent": 3,
    "base": 1,
-   "ratio": 3.94
+   "ratio": 3.93
   },
   {
    "term": "chemical transport model",
    "recent": 4,
    "base": 2,
-   "ratio": 3.28
+   "ratio": 3.27
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 4,
    "ratio": 2.75
+  },
+  {
+   "term": "interpretability",
+   "recent": 3,
+   "base": 2,
+   "ratio": 2.62
   },
   {
    "term": "exposure assessment",
@@ -214,16 +220,22 @@
    "ratio": 2.36
   },
   {
+   "term": "haze",
+   "recent": 9,
+   "base": 9,
+   "ratio": 1.96
+  },
+  {
    "term": "wrf-chem",
    "recent": 7,
    "base": 7,
-   "ratio": 1.97
+   "ratio": 1.96
   },
   {
    "term": "health impact",
    "recent": 4,
    "base": 4,
-   "ratio": 1.97
+   "ratio": 1.96
   },
   {
    "term": "aerosol optical depth",
@@ -241,29 +253,17 @@
    "term": "so2",
    "recent": 5,
    "base": 6,
-   "ratio": 1.69
-  },
-  {
-   "term": "haze",
-   "recent": 7,
-   "base": 9,
-   "ratio": 1.57
-  },
-  {
-   "term": "data-driven",
-   "recent": 6,
-   "base": 8,
-   "ratio": 1.53
+   "ratio": 1.68
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 29
+   "n": 32
   },
   {
    "term": "artificial intelligence",
-   "n": 14
+   "n": 15
   },
   {
    "term": "interpretable",
@@ -271,14 +271,18 @@
   },
   {
    "term": "deep learning",
-   "n": 12
+   "n": 11
+  },
+  {
+   "term": "tree ensemble (rf/gbm)",
+   "n": 6
   },
   {
    "term": "data-driven",
    "n": 6
   },
   {
-   "term": "tree ensemble (rf/gbm)",
+   "term": "explainable",
    "n": 5
   },
   {
@@ -294,30 +298,26 @@
    "n": 4
   },
   {
-   "term": "convolutional",
+   "term": "shap",
    "n": 3
   },
   {
-   "term": "explainable",
+   "term": "interpretability",
    "n": 3
-  },
-  {
-   "term": "emulator",
-   "n": 2
   }
  ],
  "journals": [
   {
    "j": "ACP",
-   "n": 57
-  },
-  {
-   "j": "Atmos. Environ.",
-   "n": 48
+   "n": 59
   },
   {
    "j": "ES&T",
-   "n": 44
+   "n": 48
+  },
+  {
+   "j": "Atmos. Environ.",
+   "n": 47
   },
   {
    "j": "J. Hazard. Mater.",
@@ -333,11 +333,11 @@
   },
   {
    "j": "J. Clean. Prod.",
-   "n": 18
+   "n": 19
   },
   {
    "j": "Atmos. Res.",
-   "n": 14
+   "n": 11
   },
   {
    "j": "npj CAS",
@@ -349,12 +349,16 @@
   }
  ],
  "categories": {
-  "AI×대기환경": 19,
-  "대기환경": 209,
+  "AI×대기환경": 21,
+  "대기환경": 210,
   "AI×환경(벤치마킹)": 48
  },
  "focusN": 11,
  "focusTerms": [
+  {
+   "term": "carbon reduction",
+   "n": 2
+  },
   {
    "term": "flue gas",
    "n": 2
@@ -397,10 +401,6 @@
   },
   {
    "term": "net-zero",
-   "n": 1
-  },
-  {
-   "term": "co2 capture",
    "n": 1
   }
  ]

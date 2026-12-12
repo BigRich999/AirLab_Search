@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-11T22:59+09:00",
+ "updated": "2026-12-12T23:00+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-12",
+   "headline": "오존 저감 우선순위를 농도보다 '반응성'으로 재평가하는 연구와 설명가능 AI로 대기 과정을 해석하는 연구가 눈에 띈 날",
+   "counts": {
+    "journals": 8,
+    "preprints": 0,
+    "detailed": 8,
+    "titleOnly": 0,
+    "fetchedNew": 48,
+    "byCategory": {
+     "AI×대기환경": 2,
+     "대기환경": 5,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "Ozone formation and control strategies based on source apportionment and reactivity compensation: a case study in a Pearl River Delta industrial city",
+    "Reactivity over abundance: unveiling the true kinetic drivers of urban ozone using process-informed machine learning in a NO x -saturated urban environment",
+    "Exploring Traffic-Enhanced New Particle Formation Events through Machine Learning and Explainable Artificial Intelligence"
+   ]
+  },
   {
    "date": "2026-12-11",
    "headline": "북극 블랙카본 입경분포의 계절 안정성, 아마존 CO2·CH4 모델 검증, 파리 도시 경계층 상승 등 관측-모델 검증 중심의 날",
@@ -120,8 +142,8 @@
  "weekly": [],
  "monthly": [],
  "totals": {
-  "published": 75,
-  "catalog": 842,
-  "days": 5
+  "published": 83,
+  "catalog": 850,
+  "days": 6
  }
 }

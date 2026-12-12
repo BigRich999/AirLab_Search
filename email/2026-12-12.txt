@@ -1,0 +1,40 @@
+[AirLab Daily] 12월 12일 (토)
+오존 저감 우선순위를 농도보다 '반응성'으로 재평가하는 연구와 설명가능 AI로 대기 과정을 해석하는 연구가 눈에 띈 날
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-12
+
+- 오존 저감 전략 재검토: 서울 NOx 포화 도로변에서 VOC 순소모량(ΔVOC) 기반 기계학습으로, 실제 오존 생성은 농도보다 반응 회전율이 좌우하며 질량 기반 OFP 순위만으로는 저감 우선순위를 잘못 정할 수 있음을 보임 [2]; 주강삼각주 공업도시에서 배출원 기여도 분석과 반응성 보정을 결합한 오존 저감 전략 사례 [1](초록 미확보)
+- 기계학습·설명가능 AI(XAI)로 대기 과정 해석: 교통이 신규 입자 생성(NPF)을 강화하는 사건 분석 [3](초록 미확보), 공정 정보를 넣은 ML로 오존 동역학 요인 규명 [2]
+- 2차 무기 에어로졸과 신규 배출원: 중국 전역 겨울철 황산염 생성의 변동·요인 및 미래 전망 [4], 터널 발파에서 예상치 못한 유기오염물질 배출과 작업자 건강 위해 [5](모두 초록 미확보)
+- 측정 해석의 함정: 동대서양(ENA) 해양 관측에서 CCN 기반 흡습도(κ) 산출이 혼합 상태 때문에 과포화도에 따라 낮게 치우침 — 원인 대부분이 산출 방식의 인공물 [6]; 고북극 과불화카복실산(PFCA) 대기 기원·계절성 [7](초록 미확보)
+
+■ 정독 추천
+#1 Ozone formation and control strategies based on source apportionment and reactivity compensation: a case study in a Pearl River Delta industrial city
+  Jun Zhou, Minhui Deng, Zhen Zhou 외 10명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122574
+  요약: 주강삼각주 공업도시에서 배출원 기여도·반응성 보정을 결합한 오존 저감 전략 사례(초록 미제공)
+
+#2 Reactivity over abundance: unveiling the true kinetic drivers of urban ozone using process-informed machine learning in a NO x -saturated urban environment
+  Qihua Hu, Hwajin Kim, Joost de Gouw 외 3명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17793-2026
+  요약: 서울 NOx 포화 도로변 오존은 VOC 농도보다 반응 회전율이 좌우 — 질량 기반 OFP 순위의 한계
+
+#3 Exploring Traffic-Enhanced New Particle Formation Events through Machine Learning and Explainable Artificial Intelligence
+  Federica Bortolussi, Hilda Sandström, James Brean 외 15명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c13489
+  요약: 기계학습·설명가능 AI로 교통이 강화하는 신규 입자 생성 사건을 분석(초록 미제공)
+
+#4 Variation in and Drivers of Wintertime Sulfate Formation across China: Historical Attribution and Future Projections
+  Yunyi Liang, Jingyi Li, Haochen Zuo 외 13명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c07094
+  요약: 중국 전역 겨울철 황산염 생성의 변동·요인을 과거 귀속과 미래 전망으로 분석(초록 미제공)
+
+#5 Tunnel Blasting Generates Unexpected Organic Pollutant Emissions and Occupational Health Risks
+  Xiaoguang Wang, Lihui Liu, Yuqing He 외 7명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c09374
+  요약: 터널 발파가 예상치 못한 유기오염물질을 배출하고 작업자 건강 위해를 낳음(초록 미제공)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Aerosol mixing state drives a supersaturation-dependent bias in cloud condensation nuclei hygroscopicity retrievals — ACP https://doi.org/10.5194/acp-26-17805-2026
+#7 Constraining Atmospheric Sources and Seasonal Behavior of Perfluoroalkyl Carboxylic Acids in the High Arctic — ES&T https://doi.org/10.1021/acs.est.6c11954
+#8 Explainable machine learning for predicting and optimizing photocatalytic Rhodamine B degradation over anatase TiO2 nanorods under variable sunlight irradiation — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150151
