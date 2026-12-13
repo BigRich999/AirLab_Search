@@ -1,0 +1,27 @@
+{
+  "period": "week",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "publishedOn": "2026-12-13",
+  "summary": "이번 주(12/7~13)에는 7일간 86편이 수록됐고, 그중 🎯 연구 초점 논문은 4편이었습니다. 질소함유 VOC 산화 촉매, CCS의 CO2 수송, 배가스 수은 흡착제, 내황성 CO 산화 촉매로, 주 초반 배출 저감 소재 연구가 모였습니다. 대기 쪽에서는 위성 역산으로 CO2·CO 배출을 검증하는 연구와 GEOS-Chem·WRF-Chem 기반 화학수송모델 연구가 많았고, 서울 오존 연구처럼 오존 저감 우선순위를 농도가 아닌 반응성으로 다시 보자는 흐름이 나왔습니다. AI 쪽은 기상 에뮬레이터의 물리 재현성과 분포 밖 일반화를 검증하는 프리프린트가 이어졌지만, 초록을 확보하지 못한 논문이 많아 제목 수준 확인에 그친 경우가 적지 않습니다.",
+  "hotTopics": [
+    "🎯 배출 저감 소재·공정: 메조다공성 LaCuxMn1–xO3 촉매의 내부 SCR로 n-부틸아민 산화 시 NH3·NOx 부산물 억제(12/7 #1), 폐 LiMn2O4 배터리 잔사로 만든 Cu1.5Mn1.5O4 스피넬의 배가스 Hg0 제거(12/10 #1), 루틸 TiO2 담지 Pd의 내황성 CO 산화(12/10 #2), CCS의 선박 대 파이프라인 CO2 수송 비교(12/9 #1)",
+    "배출목록 검증과 위성 역산: OCO-2/3 XCO2 동화로 중국 겨울철 인위적 CO2 배출이 MEIC보다 16.1% 많다고 추정(12/8 #1), TROPOMI NO2로 CO2 플룸을 찾는 발전소 배출 추정(12/7 #4) — 최근 4주 키워드에서 'emission inventory'가 기준선 대비 3.9배, 'satellite retrieval'·'data assimilation'이 2.4배",
+    "화학수송모델 활용 증가: 전 휘발성 유기 배출을 넣은 GEOS-Chem 전 지구 SOA 수지(약 106 Tg, 46% 노천 연소)(12/9 #3), 기상 자료동화가 WRF-Chem NO2·O3에 미치는 영향(12/9 #4) — 'chemical transport model' 3.3배, 'geos-chem' 2.8배",
+    "오존 저감 전략 재검토: 서울 NOx 포화 도로변에서 VOC 순소모량(ΔVOC) 기반 ML로 반응 회전율이 오존을 좌우함을 보인 연구(12/12 #2), 주강삼각주 공업도시의 반응성 보정 기반 저감 전략(12/12 #1)",
+    "에어로졸-복사·경계층: 파리 실링미터 관측에서 도심 혼합층고도 겨울 +28%(12/11 #4), 오염 황사의 흡수 2~2.5배 증가(12/9 #8), 인도 지역 에어로졸 광학특성과 단파복사(12/13 #2)"
+  ],
+  "aiMethods": "기계학습(machine learning)과 해석가능성(interpretable·explainable·SHAP) 키워드가 꾸준하고, 이번 주에는 '물리 정보를 어디에 넣느냐'가 공통 주제였습니다. 비행 궤적·바람장으로 비행운 위치를 먼저 예측한 물리정보 탐지(12/7 #6), 입자 혼합상태를 잠재변수 10개로 압축해 WRF에서 수송(12/7 #13), 신경망 기상 에뮬레이터에 희귀사건 표본추출을 붙여 열대저기압 발생률을 약 14배 효율로 계산(12/10 #9)이 벤치마킹할 만합니다. 반대로 AI 에뮬레이터가 통계는 맞혀도 인과 민감도·지면 기억·ENSO 과정은 놓친다는 검증(12/7 #17~19)은, 대기질 AI 모델을 평가할 때 오차 지표 외에 배출 변화에 대한 민감도 시험을 함께 넣어야 한다는 점을 보여 줍니다.",
+  "readingList": [
+    {"date": "2026-12-07", "n": 1, "title": "Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCu x Mn1– x O3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n -Butylamine Oxidation", "why": "🎯 질소함유 VOC를 산화하면서 NH3·NOx 부산물을 촉매 내부 SCR로 줄여 활성과 N2 선택성을 함께 잡은 설계로, 폐가스 VOC 처리 촉매 연구에 직접 참고할 수 있음"},
+    {"date": "2026-12-10", "n": 1, "title": "Phase Reconstruction of Li-Extraction Residue from Spent LiMn2O4 Batteries toward Cu1.5Mn1.5O4 Spinel Enables Elemental Mercury Removal from Flue Gas", "why": "🎯 폐배터리 잔사를 배가스 수은 흡착제로 재활용하는 접근. 초록 미확보라 원문에서 제거 효율·SO2 공존 영향·재생성을 확인할 것"},
+    {"date": "2026-12-12", "n": 2, "title": "Reactivity over abundance: unveiling the true kinetic drivers of urban ozone using process-informed machine learning in a NO x -saturated urban environment", "why": "서울 자료로 질량 기반 OFP 순위가 VOC 저감 우선순위를 잘못 정할 수 있음을 보임. 국내 오존 저감 대책과 ML 입력 설계 모두에 시사점"},
+    {"date": "2026-12-08", "n": 1, "title": "Anthropogenic CO 2 emissions in China constrained by OCO-2/3 XCO 2 observations", "why": "위성 XCO2 동화로 배출목록을 검증하는 방법. 탄소저감 이행 점검과 배출목록 개선에 응용 가능"},
+    {"date": "2026-12-09", "n": 3, "title": "Global budgets of atmospheric primary and secondary organic aerosols constrained by full-volatility-range organic emissions", "why": "전 휘발성 범위 유기 배출을 넣어 SOA 수지를 다시 계산. 중·반휘발성 유기물(IVOC·SVOC) 배출 관리의 중요성을 정량적으로 보여 줌"}
+  ],
+  "nextActions": [
+    "VOC 저감 대상 선정 시 농도·OFP 순위 대신 반응성(ΔVOC) 기준을 함께 계산해 보고, 촉매 처리 대상 물질 우선순위가 달라지는지 비교하기",
+    "질소함유·염소함유 VOC 촉매 산화 실험에서 주 생성물 외에 NH3·NOx·염소화 부산물을 함께 측정하는 평가 항목을 표준화하기(12/7 #1, 12/10 #3 참고)",
+    "대기질 AI 예보 모델을 검증할 때 RMSE 외에 배출 감축 시나리오에 대한 민감도 시험을 추가해 물리적 일관성 점검하기"
+  ]
+}

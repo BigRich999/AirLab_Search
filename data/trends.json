@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T23:00+09:00",
+ "updated": "2026-12-13T22:59+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 279,
- "baseN": 549,
+ "recentN": 280,
+ "baseN": 551,
  "weekly": [
   {
    "week": "2026-W35",
@@ -98,14 +98,14 @@
   {
    "week": "2026-W50",
    "AI×대기환경": 3,
-   "대기환경": 47,
+   "대기환경": 50,
    "AI×환경(벤치마킹)": 10
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 81
+   "n": 82
   },
   {
    "term": "pm2.5",
@@ -113,7 +113,7 @@
   },
   {
    "term": "ozone",
-   "n": 37
+   "n": 36
   },
   {
    "term": "machine learning",
@@ -129,19 +129,19 @@
   },
   {
    "term": "no2",
-   "n": 23
+   "n": 22
   },
   {
    "term": "air pollution",
    "n": 16
   },
   {
-   "term": "artificial intelligence",
+   "term": "source apportionment",
    "n": 15
   },
   {
-   "term": "source apportionment",
-   "n": 14
+   "term": "artificial intelligence",
+   "n": 15
   },
   {
    "term": "interpretable",
@@ -321,15 +321,15 @@
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 34
+   "n": 33
+  },
+  {
+   "j": "Environ. Pollut.",
+   "n": 26
   },
   {
    "j": "AMT",
    "n": 26
-  },
-  {
-   "j": "Environ. Pollut.",
-   "n": 25
   },
   {
    "j": "J. Clean. Prod.",
@@ -337,7 +337,7 @@
   },
   {
    "j": "Atmos. Res.",
-   "n": 11
+   "n": 12
   },
   {
    "j": "npj CAS",
@@ -350,7 +350,7 @@
  ],
  "categories": {
   "AI×대기환경": 21,
-  "대기환경": 210,
+  "대기환경": 211,
   "AI×환경(벤치마킹)": 48
  },
  "focusN": 11,

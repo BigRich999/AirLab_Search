@@ -1,0 +1,26 @@
+[AirLab Daily] 12월 13일 (일)
+주말이라 신규 논문은 3편뿐, 영국 주택 실내 화학오염, 인도 에어로졸 광학특성, 연안 퇴적물 PAC 배출원 연구(모두 초록 미확보)
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-13
+
+- 실내 공기질과 건강 위해: 영국 주택 70가구의 실내 화학오염과 건강 위해성을 평가한 예비 연구 [1](초록 미확보)
+- 에어로졸-복사 상호작용: 실제에 가까운 에어로졸 광학특성을 넣었을 때 인도 지역 지표 하향 단파복사 모의가 어떻게 달라지는지 다룬 연구 [2](초록 미확보)
+- 다환방향족화합물(PAC) 배출원 추적: 브리티시컬럼비아 조간대 퇴적물에서 PAC와 석유 바이오마커로 도시-원격 지역 배경값을 만들어 유류 유출 대응 기준선으로 삼으려는 연구 [3](초록 미확보)
+
+■ 정독 추천
+#1 A pilot study on indoor chemical pollution and associated health risks in 70 British dwellings
+  Thiphanie P. Riveron, Connor J. Young, Bría J. McAllister 외 2명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122565
+  요약: 영국 주택 70가구 실내 화학오염과 그에 따른 건강 위해성을 살핀 예비 연구(초록 미제공)
+
+#2 Impacts of realistic aerosol optical properties on simulated downwelling shortwave radiation across the Indian region
+  Sumit Kumar, Ashwin Vijay Jadhav, Gaurav Govardhan 외 2명 / Atmospheric Research (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosres.2026.109499
+  요약: 실제에 가까운 에어로졸 광학특성이 인도 지역 지표 하향 단파복사 모의에 주는 영향(초록 미제공)
+
+#3 Source Apportionment of Polycyclic Aromatic Compounds and Petroleum Biomarkers in British Columbia Intertidal Sediments: An Urban-to-Remote Baseline for Spill Response
+  Nicolas Pelletier, Zeyu Yang, Sonia Laforest 외 3명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129742
+  요약: 브리티시컬럼비아 조간대 퇴적물 PAC·석유 바이오마커 배출원 분석으로 유류 유출 대응 기준선 마련(초록 미제공)
+
+■ 함께 볼 논문 · 프리프린트

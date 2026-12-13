@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-12T23:00+09:00",
+ "updated": "2026-12-13T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-13",
+   "headline": "주말이라 신규 논문은 3편뿐, 영국 주택 실내 화학오염, 인도 에어로졸 광학특성, 연안 퇴적물 PAC 배출원 연구(모두 초록 미확보)",
+   "counts": {
+    "journals": 3,
+    "preprints": 0,
+    "detailed": 3,
+    "titleOnly": 0,
+    "fetchedNew": 24,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 3,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "A pilot study on indoor chemical pollution and associated health risks in 70 British dwellings",
+    "Impacts of realistic aerosol optical properties on simulated downwelling shortwave radiation across the Indian region",
+    "Source Apportionment of Polycyclic Aromatic Compounds and Petroleum Biomarkers in British Columbia Intertidal Sediments: An Urban-to-Remote Baseline for Spill Response"
+   ]
+  },
   {
    "date": "2026-12-12",
    "headline": "오존 저감 우선순위를 농도보다 '반응성'으로 재평가하는 연구와 설명가능 AI로 대기 과정을 해석하는 연구가 눈에 띈 날",
@@ -139,11 +161,19 @@
    ]
   }
  ],
- "weekly": [],
+ "weekly": [
+  {
+   "id": "2026-W50",
+   "period": "week",
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "summary": "이번 주(12/7~13)에는 7일간 86편이 수록됐고, 그중 🎯 연구 초점 논문은 4편이었습니다. 질소함유 VOC 산화 촉매, CCS의 CO2 수송, 배가스 수은 흡착제, 내황성 CO 산화 촉매로, 주 초반 배출 저감 소재 연구가 모였습니다. 대기 쪽에서는 위성 역산으로 CO2·CO 배출을 검증하는 연구와 GEOS-Chem·WRF-Chem 기반 화학수송모델 연구가 많았고, 서울 오존 연구처럼 오존 저감 우선순위를 농도가 아닌 반응성으로 다시 보자는 흐름이 나왔습니다. AI 쪽은 기상 에뮬레이터의 물리 재현성과 분포 밖 일반화를 검증하는 프리프린트가 이어졌지만, 초록을 확보하지 못한 논문이 많아 제목 수준 확인에 그친 경우가 적지 않습니다."
+  }
+ ],
  "monthly": [],
  "totals": {
-  "published": 83,
-  "catalog": 850,
-  "days": 6
+  "published": 86,
+  "catalog": 853,
+  "days": 7
  }
 }
