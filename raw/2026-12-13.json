@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-13",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-13T14:11+09:00",
+   "fetched": 728,
+   "new": 24,
+   "added": 3,
+   "via": [
+    "Crossref(628)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.envpol.2026.129742",
+   "category": "대기환경",
+   "score": 5.5,
+   "score_atmos": 4.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "source apportionment"
+   ],
+   "terms_ai": [],
+   "title": "Source Apportionment of Polycyclic Aromatic Compounds and Petroleum Biomarkers in British Columbia Intertidal Sediments: An Urban-to-Remote Baseline for Spill Response",
+   "authors": [
+    "Nicolas Pelletier",
+    "Zeyu Yang",
+    "Sonia Laforest",
+    "Pola Wojnarowicz",
+    "Bruce P. Hollebone",
+    "Vanessa Beaulac"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-12",
+   "doi": "10.1016/j.envpol.2026.129742",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129742",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129742",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129742",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.atmosres.2026.109499",
+   "category": "대기환경",
+   "score": 5.2,
+   "score_atmos": 3.6,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "aerosol"
+   ],
+   "terms_ai": [],
+   "title": "Impacts of realistic aerosol optical properties on simulated downwelling shortwave radiation across the Indian region",
+   "authors": [
+    "Sumit Kumar",
+    "Ashwin Vijay Jadhav",
+    "Gaurav Govardhan",
+    "Kartik Koundal",
+    "Sachin D. Ghude"
+   ],
+   "journal": "Atmospheric Research",
+   "journal_abbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-12",
+   "doi": "10.1016/j.atmosres.2026.109499",
+   "doi_url": "https://doi.org/10.1016/j.atmosres.2026.109499",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109499",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosres.2026.109499",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.atmosenv.2026.122565",
+   "category": "대기환경",
+   "score": 4.2,
+   "score_atmos": 2.4,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "health risks"
+   ],
+   "terms_ai": [],
+   "title": "A pilot study on indoor chemical pollution and associated health risks in 70 British dwellings",
+   "authors": [
+    "Thiphanie P. Riveron",
+    "Connor J. Young",
+    "Bría J. McAllister",
+    "Anna L. Hansell",
+    "Rebecca L. Cordell"
+   ],
+   "journal": "Atmospheric Environment",
+   "journal_abbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-12",
+   "doi": "10.1016/j.atmosenv.2026.122565",
+   "doi_url": "https://doi.org/10.1016/j.atmosenv.2026.122565",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122565",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosenv.2026.122565",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-12 15:30 ~ 2026-12-13 14:11 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 24,
+  "journals": 3,
+  "preprints": 0,
+  "noAbstract": 3,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-13T14:11+09:00"
+}
