@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-14",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-14T13:21+09:00",
+   "fetched": 741,
+   "new": 19,
+   "added": 2,
+   "via": [
+    "Crossref(641)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1021/acs.est.6c13062",
+   "category": "AI×대기환경",
+   "score": 17.5,
+   "score_atmos": 5.1,
+   "score_ai": 8.2,
+   "terms_atmos": [
+    "china",
+    "ozone"
+   ],
+   "terms_ai": [
+    "artificial intelligence",
+    "attention mechanism",
+    "hybrid model"
+   ],
+   "title": "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting",
+   "authors": [
+    "Mingming Zhu",
+    "Wudi Cao",
+    "Si Zhang",
+    "Junnan Ding",
+    "Yilin Zhao",
+    "Lin Wu",
+    "Zifa Wang"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journal_abbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pub_date": "2026-12-13",
+   "created": "2026-12-13",
+   "doi": "10.1021/acs.est.6c13062",
+   "doi_url": "https://doi.org/10.1021/acs.est.6c13062",
+   "url": "https://doi.org/10.1021/acs.est.6c13062",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": false,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1038/s41612-026-01626-y",
+   "category": "AI×환경(벤치마킹)",
+   "score": 5.6,
+   "score_atmos": 0.0,
+   "score_ai": 3.6,
+   "terms_atmos": [],
+   "terms_ai": [
+    "u-net"
+   ],
+   "title": "U-Net-based objective detection of atmospheric blocking",
+   "authors": [
+    "Hayeon Noh",
+    "Hee-Jeong Park",
+    "Jeong-Hwan Kim",
+    "Baek-Min Kim",
+    "Daehyun Kang",
+    "Mi-Kyung Sung"
+   ],
+   "journal": "npj Climate and Atmospheric Science",
+   "journal_abbr": "npj CAS",
+   "publisher": "Springer Nature",
+   "jif": 9.6,
+   "pub_date": "2026-12-13",
+   "created": "2026-12-13",
+   "doi": "10.1038/s41612-026-01626-y",
+   "doi_url": "https://doi.org/10.1038/s41612-026-01626-y",
+   "url": "https://doi.org/10.1038/s41612-026-01626-y",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-13 14:11 ~ 2026-12-14 13:21 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 19,
+  "journals": 2,
+  "preprints": 0,
+  "noAbstract": 1,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-14T13:21+09:00"
+}
