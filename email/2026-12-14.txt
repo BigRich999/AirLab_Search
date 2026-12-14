@@ -1,0 +1,42 @@
+[AirLab Daily] 12월 14일 (월)
+🎯 니켈 잔재 수소환원·동시 탈황 공정과 함께, 아민 오존화 산물의 황산염 생성, SOA 계절 기여, AI 오존 예보 격차 해소 연구
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-14
+
+- 🎯 연구 초점: 니켈 산침출 잔재에서 철·크롬을 회수하면서 수소 기반 현탁 배소로 탈황을 동시에 노린 청정 공정 [1](초록 미확보)
+- 신입자 생성·2차 무기 에어로졸: 아민 오존화 산물이 물 클러스터 존재 시 SO2 가수분해 장벽을 낮춰 황산염 생성과 입자 성장을 촉진한다는 양자화학 계산 [2]
+- 오존 예보의 AI 활용: 하이브리드 AI로 도시 간 운영 오존 예보 성능 격차를 줄인 연구 [3](초록 미확보)와, 오존 림(limb) 위성 역산 편향을 지표 반사도 변화로 보정한 연구 [5]
+- 2차 유기 에어로졸(SOA) 생성 경로: 남캘리포니아 연안 1년 AMS 관측으로 광화학·구름 수상 산화·혼합 연소의 계절별 기여를 분리 [4]
+- AI×환경 벤치마킹: 화재 기상 지상풍 ML 예측 [7], 유럽 6개국 PFAS 지하수 오염원 ML 선별 [8], U-Net 대기 블로킹 탐지 [9]
+
+■ 정독 추천
+#1 A cleaner route for iron and chromium recovery from nickel acid-leaching residue: hydrogen-based suspension roasting pre-reduction with synergistic desulfurization and electric furnace melting separation
+  Xuanxiong Kang, Jianwen Yu, Dongrui Chi 외 4명 / Journal of Cleaner Production (Elsevier)
+  DOI: https://doi.org/10.1016/j.jclepro.2026.150209
+  요약: 니켈 산침출 잔재에서 수소 현탁 배소 전환원+동시 탈황 후 전기로 용융으로 Fe·Cr 회수(초록 미제공)
+
+#2 Amine ozonation products promote sulfate formation and accelerate new particle growth
+  Weina Zhang, Jiale Lao, Yao Zhou 외 5명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17849-2026
+  요약: 아민 오존화 산물이 SO2 가수분해를 도와 황산염 생성·신입자 성장을 앞당긴다는 계산 연구
+
+#3 Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting
+  Mingming Zhu, Wudi Cao, Si Zhang 외 4명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c13062
+  요약: 하이브리드 AI로 도시마다 들쭉날쭉한 운영 오존 예보 성능 격차를 줄임(초록 미제공)
+
+#4 Seasonal differences in correlations and contributions of photochemical, upwind cloud and aerosol aqueous-phase oxidation and mixed combustion in secondary organic aerosol formation in coastal Southern California
+  Veronica Z. Berta, Lynn M. Russell, Abigail S. Williams 외 7명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17821-2026
+  요약: 남캘리포니아 연안 1년 AMS 관측으로 SOA 생성 경로(광화학·구름 수상·연소)의 계절 기여 분리
+
+#5 Accounting for surface reflectance variations along the satellite line of sight for UV-Vis ozone limb retrievals
+  Carlo Arosio, Alexei Rozanov, Vladimir Rozanov 외 4명 / Atmospheric Measurement Techniques (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/amt-19-8351-2026
+  요약: 시선 방향 지표 반사도 변화를 반영해 위성 림 오존 역산 편향(최대 7~10 DU)을 보정
+
+■ 함께 볼 논문 · 프리프린트
+#6 High-Valent Heavy Metal Coordination Triggers Efficient Photoelectrocatalytic Treatment of High-Concentration Ammonia Nitrogen Wastewater — ES&T https://doi.org/10.1021/acs.est.6c09681
+#7 Machine learning surface wind predictions improve fire weather forecasts in Southern California — npj CAS https://doi.org/10.1038/s41612-026-01660-w
+#8 Screening of PFAS Groundwater Contamination Sources across Six European Countries Using Toxicity Weighting and Machine Learning — ES&T https://doi.org/10.1021/acs.est.6c09126
+#9 U-Net-based objective detection of atmospheric blocking — npj CAS https://doi.org/10.1038/s41612-026-01626-y

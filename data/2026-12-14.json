@@ -1,0 +1,608 @@
+{
+ "date": "2026-12-14",
+ "window": "2026-12-13 14:11 ~ 2026-12-14 22:58 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-14T23:03+09:00",
+ "headline": "🎯 니켈 잔재 수소환원·동시 탈황 공정과 함께, 아민 오존화 산물의 황산염 생성, SOA 계절 기여, AI 오존 예보 격차 해소 연구",
+ "trends": [
+  "🎯 연구 초점: 니켈 산침출 잔재에서 철·크롬을 회수하면서 수소 기반 현탁 배소로 탈황을 동시에 노린 청정 공정 [1](초록 미확보)",
+  "신입자 생성·2차 무기 에어로졸: 아민 오존화 산물이 물 클러스터 존재 시 SO2 가수분해 장벽을 낮춰 황산염 생성과 입자 성장을 촉진한다는 양자화학 계산 [2]",
+  "오존 예보의 AI 활용: 하이브리드 AI로 도시 간 운영 오존 예보 성능 격차를 줄인 연구 [3](초록 미확보)와, 오존 림(limb) 위성 역산 편향을 지표 반사도 변화로 보정한 연구 [5]",
+  "2차 유기 에어로졸(SOA) 생성 경로: 남캘리포니아 연안 1년 AMS 관측으로 광화학·구름 수상 산화·혼합 연소의 계절별 기여를 분리 [4]",
+  "AI×환경 벤치마킹: 화재 기상 지상풍 ML 예측 [7], 유럽 6개국 PFAS 지하수 오염원 ML 선별 [8], U-Net 대기 블로킹 탐지 [9]"
+ ],
+ "aiWatch": "하이브리드 AI 오존 예보[3]와 U-Net 의미 분할(semantic segmentation)로 블로킹을 탐지한 연구[9]가 눈에 띔. 기존 지수(HYB)로 사전학습 후 지역 지수로 미세조정한 [9]의 라벨 설계는 고농도 오염 사례 자동 판별에도 옮겨 볼 만함.",
+ "counts": {
+  "journals": 9,
+  "preprints": 0,
+  "detailed": 9,
+  "titleOnly": 0,
+  "fetchedNew": 40,
+  "byCategory": {
+   "AI×대기환경": 1,
+   "대기환경": 5,
+   "AI×환경(벤치마킹)": 3
+  },
+  "focus": 1
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1016/j.jclepro.2026.150209",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "A cleaner route for iron and chromium recovery from nickel acid-leaching residue: hydrogen-based suspension roasting pre-reduction with synergistic desulfurization and electric furnace melting separation",
+   "authors": [
+    "Xuanxiong Kang",
+    "Jianwen Yu",
+    "Dongrui Chi",
+    "Hongyu Zhang",
+    "Shengyong Lin",
+    "Jiepeng Liu",
+    "Yuexin Han"
+   ],
+   "journal": "Journal of Cleaner Production",
+   "journalAbbr": "J. Clean. Prod.",
+   "publisher": "Elsevier",
+   "jif": 10.7,
+   "pubDate": "2027-01-01",
+   "created": "2026-12-14",
+   "doi": "10.1016/j.jclepro.2026.150209",
+   "doiUrl": "https://doi.org/10.1016/j.jclepro.2026.150209",
+   "url": "https://doi.org/10.1016/j.jclepro.2026.150209",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.jclepro.2026.150209",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": true,
+   "termsFocus": [
+    "desulfurization"
+   ],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 11.1,
+   "termsAtmos": [],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "니켈 산침출 잔재에서 수소 현탁 배소 전환원+동시 탈황 후 전기로 용융으로 Fe·Cr 회수(초록 미제공)",
+    "question": "제목상, 니켈 산침출 잔재(nickel acid-leaching residue)에서 철·크롬을 회수하면서 황을 함께 제거하는 더 청정한 공정 경로를 제시하려는 연구로 보임",
+    "dataMethod": "제목상 수소 기반 현탁 배소(suspension roasting) 전환원과 동시 탈황(desulfurization), 이어 전기로 용융 분리(electric furnace melting separation)를 결합한 실험 공정으로 보임 (온도·수소 농도·탈황률은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "해당 없음",
+    "benchmark": "제련 잔재 처리에서 황이 SO2 배가스로 빠져나가는지, 고체로 고정되는지가 대기 배출 측면의 핵심임. 원문에서 탈황률, 황의 최종 형태(배가스 SO2 vs 고상), 수소 사용으로 줄어든 CO2 배출량, 배소 온도·체류시간과 연속 운전 가능성을 확인해 금속 2차자원 공정의 SO2·탄소 동시 저감 평가에 참고할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "desulfurization",
+    "hydrogen reduction",
+    "suspension roasting",
+    "nickel residue",
+    "metal recovery"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.5194/acp-26-17849-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Amine ozonation products promote sulfate formation and accelerate new particle growth",
+   "authors": [
+    "Weina Zhang",
+    "Jiale Lao",
+    "Yao Zhou",
+    "Ruijing Li",
+    "Shangyu Zhu",
+    "Guiying Li",
+    "Yuemeng Ji",
+    "Taicheng An"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.5194/acp-26-17849-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17849-2026",
+   "url": "https://doi.org/10.5194/acp-26-17849-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 4.4,
+   "termsAtmos": [
+    "aerosol",
+    "new particle formation"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "아민 오존화 산물이 SO2 가수분해를 도와 황산염 생성·신입자 성장을 앞당긴다는 계산 연구",
+    "question": "대기 중 아민이 오존과 반응해 생긴 산물이 황산염 생성과 신입자 생성(NPF) 초기 클러스터 성장에 어떤 역할을 하는지 규명",
+    "dataMethod": "OH-아민·CHO-아민 계열 오존화 산물을 대상으로 양자화학 계산과 클러스터 동역학 시뮬레이션(cluster dynamics)을 수행, 물 클러스터 존재 시 SO2 가수분해 반응 장벽과 온도·습도별 클러스터 형성 속도를 비교",
+    "findings": [
+     "오존화 산물은 물 클러스터가 있을 때 SO2 가수분해 반응 장벽을 낮춰 황산염 생성을 촉진하며, NH2OH·CH2NOH는 여러 핵을 중심으로 유연하게 성장하는 경로를 보임",
+     "일부 오존화 산물의 클러스터 형성 속도는 모(母) 아민과 비슷한 수준이고, 습도가 모든 계를 크게 활성화함",
+     "280 K→320 K로 오르면 OH-아민 계의 형성 속도는 3~14자릿수, CHO-아민 계는 약 1자릿수 감소"
+    ],
+    "limitations": "계산·모사 결과로 챔버·현장 관측 검증은 초록상 언급 없음",
+    "aiMethod": "해당 없음",
+    "benchmark": "아민은 CO2 포집 공정(아민 흡수법)과 축산에서 배출되므로, 탄소포집 설비의 아민 누출이 2차 입자 생성을 키울 수 있다는 시사점이 있음. 아민 슬립(slip)·분해산물 배출 관리와 SO2 공존 조건을 함께 고려해야 함",
+    "basis": "web"
+   },
+   "tags": [
+    "amine",
+    "ozonation",
+    "sulfate formation",
+    "new particle formation",
+    "quantum chemistry"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c13062",
+   "category": "AI×대기환경",
+   "preprint": false,
+   "title": "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting",
+   "authors": [
+    "Mingming Zhu",
+    "Wudi Cao",
+    "Si Zhang",
+    "Junnan Ding",
+    "Yilin Zhao",
+    "Lin Wu",
+    "Zifa Wang"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-13",
+   "created": "2026-12-13",
+   "doi": "10.1021/acs.est.6c13062",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c13062",
+   "url": "https://doi.org/10.1021/acs.est.6c13062",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 17.5,
+   "termsAtmos": [
+    "china",
+    "ozone"
+   ],
+   "termsAi": [
+    "artificial intelligence",
+    "attention mechanism",
+    "hybrid model"
+   ],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "하이브리드 AI로 도시마다 들쭉날쭉한 운영 오존 예보 성능 격차를 줄임(초록 미제공)",
+    "question": "제목상, 운영(현업) 오존 예보에서 도시 간 예보 성능 차이를 하이브리드 인공지능으로 줄일 수 있는지 평가하려는 연구로 보임",
+    "dataMethod": "제목상 물리 기반 예보 모델과 AI를 결합한 하이브리드 체계를 여러 도시의 운영 예보에 적용한 것으로 보임 (모델 구성·대상 도시·검증 지표는 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "제목상 하이브리드 AI(물리 모델+기계학습 보정 결합으로 추정) — 세부 구조는 원문 확인 필요",
+    "benchmark": "관측망이 성기거나 배출 특성이 다른 중소도시에서 예보 성능이 떨어지는 문제는 국내에도 해당됨. 원문에서 도시별 성능 격차를 어떻게 정의·측정했는지, 데이터가 적은 도시에 전이학습을 썼는지, 고농도일 적중률 개선 폭을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "ozone forecasting",
+    "hybrid ai",
+    "operational forecast",
+    "urban disparity"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "10.5194/acp-26-17821-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Seasonal differences in correlations and contributions of photochemical, upwind cloud and aerosol aqueous-phase oxidation and mixed combustion in secondary organic aerosol formation in coastal Southern California",
+   "authors": [
+    "Veronica Z. Berta",
+    "Lynn M. Russell",
+    "Abigail S. Williams",
+    "Jeramy L. Dedrick",
+    "Sanghee Han",
+    "Dan Lubin",
+    "Ryan N. Farley",
+    "Allison C. Aiken",
+    "Jeremy Wentzell",
+    "John Liggio"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.5194/acp-26-17821-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17821-2026",
+   "url": "https://doi.org/10.5194/acp-26-17821-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 18.4,
+   "termsAtmos": [
+    "aerosol",
+    "black carbon",
+    "ozone",
+    "photochemical",
+    "positive matrix factorization",
+    "secondary organic aerosol"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "남캘리포니아 연안 1년 AMS 관측으로 SOA 생성 경로(광화학·구름 수상·연소)의 계절 기여 분리",
+    "question": "연안 지역 2차 유기 에어로졸(SOA) 생성에 광화학 산화, 상류 구름 및 에어로졸 수상(aqueous-phase) 산화, 혼합 연소가 계절별로 얼마나 기여하는지 정량화",
+    "dataMethod": "라호야 Mt. Soledad의 EPCAPE 캠페인 1년 에어로졸 질량분석기(AMS) 자료를 양행렬 분해(PMF)로 4개 산화 유기 에어로졸(OOA) 인자(SR-, MO-, LO-, C-OOA)로 나누고, 오존·상류 구름 연직 비율(UCVF)·rBC·상대습도와의 상관 및 다중선형회귀(MLR)로 기여를 추정",
+    "findings": [
+     "MO-OOA는 봄에는 구름 내 수상 반응이 48%를 설명했고, 여름·가을·겨울에는 광화학 산화(오존)가 44~77%를 설명",
+     "SR-OOA는 UCVF로 70%가 설명되고, LO-OOA는 광화학 산화가 64%를 설명",
+     "C-OOA는 겨울 rBC(49%), 봄 상대습도(37%), 여름·가을 광화학(37~43%)이 주요 설명 변수였고, O/C 비는 상대습도 39%, 오존 38%, UCVF 19%로 설명됨"
+    ],
+    "limitations": "단일 연안 지점 관측이며 회귀 기반 기여 추정이라 인과 경로 확정에는 한계",
+    "aiMethod": "해당 없음",
+    "benchmark": "해안·습한 지역에서는 광화학만이 아니라 구름·에어로졸 수상 산화가 계절에 따라 SOA의 큰 몫을 차지함. 국내 연안 공단 지역 PM2.5 저감 대책 평가 시 VOC 저감 효과가 계절별로 달라질 수 있음을 고려하고, PMF 인자와 기상 변수 MLR 결합 방식을 참고할 것",
+    "basis": "web"
+   },
+   "tags": [
+    "soa",
+    "aqueous-phase oxidation",
+    "ams",
+    "pmf",
+    "coastal aerosol"
+   ],
+   "n": 4,
+   "featured": true
+  },
+  {
+   "id": "10.5194/amt-19-8351-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Accounting for surface reflectance variations along the satellite line of sight for UV-Vis ozone limb retrievals",
+   "authors": [
+    "Carlo Arosio",
+    "Alexei Rozanov",
+    "Vladimir Rozanov",
+    "Andrea Orfanoz-Cheuquelaf",
+    "John P. Burrows",
+    "Edward Malina",
+    "Hartmut Boesch"
+   ],
+   "journal": "Atmospheric Measurement Techniques",
+   "journalAbbr": "AMT",
+   "publisher": "Copernicus (EGU)",
+   "jif": 3.7,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.5194/amt-19-8351-2026",
+   "doiUrl": "https://doi.org/10.5194/amt-19-8351-2026",
+   "url": "https://doi.org/10.5194/amt-19-8351-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.4,
+   "termsAtmos": [
+    "ozone",
+    "tropomi"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "시선 방향 지표 반사도 변화를 반영해 위성 림 오존 역산 편향(최대 7~10 DU)을 보정",
+    "question": "위성 시선(line of sight)을 따라 지표 유효 반사도가 크게 바뀔 때(사막→바다, 구름→맑음) 생기는 UV-Vis 림 산란 오존 역산 편향을 줄이는 방법 개발",
+    "dataMethod": "확장된 SCIATRAN 복사전달모델(v4.8)에 VIIRS 관측으로 시선 방향 반사도 변화를 입력하는 개선 알고리즘을 OMPS-LP에 적용하고, OMPS-LP/OMPS-NM 및 OMPS-LP/TROPOMI 대류권 오존 산출물을 갱신해 상관 자료와 비교 검증",
+    "findings": [
+     "OMPS-LP에서 반사도 변화로 인한 지역 편향은 7~10 DU에 이름",
+     "림-나디르 매칭(limb-nadir matching)으로 대류권 오존을 구할 때 이 편향은 대표적 대류권 오존 칼럼값의 약 10~30%에 해당",
+     "개선 알고리즘으로 갱신한 대류권 오존 산출물을 제시하고 검증 자료와 비교함"
+    ],
+    "limitations": "초록에는 보정 후 잔여 편향의 구체 수치가 제시되지 않음",
+    "aiMethod": "해당 없음",
+    "benchmark": "위성 대류권 오존 자료를 지상 오존 분석·예보 입력으로 쓸 때, 해안·구름 경계 지역에서 체계적 편향이 생길 수 있음. 한반도처럼 해륙 경계가 많은 지역의 위성 오존 활용 시 산출물 버전과 반사도 보정 여부를 확인할 것",
+    "basis": "web"
+   },
+   "tags": [
+    "ozone",
+    "limb retrieval",
+    "omps-lp",
+    "tropomi",
+    "surface reflectance"
+   ],
+   "n": 5,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c09681",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "High-Valent Heavy Metal Coordination Triggers Efficient Photoelectrocatalytic Treatment of High-Concentration Ammonia Nitrogen Wastewater",
+   "authors": [
+    "Lei Wu",
+    "Qianqian Li",
+    "Yuanjun He",
+    "Yangqi Wei",
+    "Jikun Li",
+    "Chuncheng Chen",
+    "Yuchao Zhang",
+    "Jincai Zhao"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.1021/acs.est.6c09681",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c09681",
+   "url": "https://doi.org/10.1021/acs.est.6c09681",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [
+    "nh3 removal"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 7.0,
+   "termsAtmos": [
+    "ammonia"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "고원자가 중금속 배위로 고농도 암모니아성 질소 폐수를 광전기촉매로 효율 처리(초록 미제공)",
+    "question": "제목상, 고원자가(high-valent) 중금속 배위 구조가 고농도 암모니아성 질소 폐수의 광전기촉매(photoelectrocatalytic) 처리 효율을 높이는 원리를 밝히려는 연구로 보임",
+    "dataMethod": "제목상 광전극 촉매 설계와 고농도 NH4+-N 폐수 처리 실험으로 보임 (촉매 조성·전위·처리 효율은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함. 수처리 연구로 대기 배출과는 간접적 관련",
+    "aiMethod": "해당 없음",
+    "benchmark": "암모니아 산화 생성물이 N2인지 NOx·N2O인지가 대기 측면의 핵심임. 원문에서 N2 선택도, N2O·NO 부생 여부, 에너지 소비를 확인해 NH3 탈기·배가스 세정수 처리 공정과의 연계 가능성을 검토할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "ammonia nitrogen",
+    "photoelectrocatalysis",
+    "wastewater",
+    "nh3 removal"
+   ],
+   "n": 6
+  },
+  {
+   "id": "10.1038/s41612-026-01660-w",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "Machine learning surface wind predictions improve fire weather forecasts in Southern California",
+   "authors": [
+    "Callum F. Thompson",
+    "Charles Jones",
+    "David M. Siuta",
+    "Hannah Kim",
+    "Matthew K. Laffin",
+    "Tyler Pelle"
+   ],
+   "journal": "npj Climate and Atmospheric Science",
+   "journalAbbr": "npj CAS",
+   "publisher": "Springer Nature",
+   "jif": 9.6,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.1038/s41612-026-01660-w",
+   "doiUrl": "https://doi.org/10.1038/s41612-026-01660-w",
+   "url": "https://doi.org/10.1038/s41612-026-01660-w",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 9.0,
+   "termsAtmos": [],
+   "termsAi": [
+    "gradient boosting",
+    "machine learning"
+   ],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "기계학습 지상풍 예측으로 남캘리포니아 화재 기상 예보를 개선(초록 미제공)",
+    "question": "제목상, 기계학습으로 예측한 지상풍을 활용해 남캘리포니아 화재 기상(fire weather) 예보 성능을 높일 수 있는지 평가하려는 연구로 보임",
+    "dataMethod": "제목상 수치예보 출력에 기계학습 기반 지상풍 예측(다운스케일링·보정으로 추정)을 결합한 것으로 보임 (입력 자료·모델 구조는 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "제목상 지상풍 예측용 기계학습 모델 — 세부는 원문 확인 필요",
+    "benchmark": "산불 연기는 국지 PM2.5 고농도의 주요 원인이므로, 지상풍 ML 예측은 연기 확산 예보 입력 개선에 쓸 수 있음. 원문에서 학습 자료(고해상도 모델 또는 관측), 강풍 사례 검증 방식을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "fire weather",
+    "surface wind",
+    "machine learning",
+    "downscaling",
+    "california"
+   ],
+   "n": 7
+  },
+  {
+   "id": "10.1021/acs.est.6c09126",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "Screening of PFAS Groundwater Contamination Sources across Six European Countries Using Toxicity Weighting and Machine Learning",
+   "authors": [
+    "Giovanni Scaggiante",
+    "Daniela Zingaretti",
+    "Iason Verginelli"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.1021/acs.est.6c09126",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c09126",
+   "url": "https://doi.org/10.1021/acs.est.6c09126",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 9.2,
+   "termsAtmos": [
+    "air pollution"
+   ],
+   "termsAi": [
+    "interpretable",
+    "machine learning",
+    "random forest"
+   ],
+   "titleOnly": false,
+   "rank": 8,
+   "summary": {
+    "oneLiner": "독성 가중과 기계학습으로 유럽 6개국 PFAS 지하수 오염원을 선별(초록 미제공)",
+    "question": "제목상, 유럽 6개국 지하수의 과불화화합물(PFAS) 오염원을 독성 가중치와 기계학습으로 선별·우선순위화하려는 연구로 보임",
+    "dataMethod": "제목상 다국가 지하수 PFAS 측정 자료에 독성 가중(toxicity weighting)을 적용하고 기계학습으로 오염원을 추정한 것으로 보임 (자료 규모·모델은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "제목상 오염원 선별용 기계학습 — 세부는 원문 확인 필요",
+    "benchmark": "농도 대신 독성 가중 지표로 우선순위를 매기는 설계는 대기 유해대기오염물질(HAPs) 배출원 우선순위 평가에도 옮길 수 있음. 원문에서 독성 가중 방식과 공간 설명변수 구성을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "pfas",
+    "groundwater",
+    "source screening",
+    "toxicity weighting",
+    "machine learning"
+   ],
+   "n": 8
+  },
+  {
+   "id": "10.1038/s41612-026-01626-y",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "U-Net-based objective detection of atmospheric blocking",
+   "authors": [
+    "Hayeon Noh",
+    "Hee-Jeong Park",
+    "Jeong-Hwan Kim",
+    "Baek-Min Kim",
+    "Daehyun Kang",
+    "Mi-Kyung Sung"
+   ],
+   "journal": "npj Climate and Atmospheric Science",
+   "journalAbbr": "npj CAS",
+   "publisher": "Springer Nature",
+   "jif": 9.6,
+   "pubDate": "2026-12-13",
+   "created": "2026-12-13",
+   "doi": "10.1038/s41612-026-01626-y",
+   "doiUrl": "https://doi.org/10.1038/s41612-026-01626-y",
+   "url": "https://doi.org/10.1038/s41612-026-01626-y",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": false,
+   "score": 5.6,
+   "termsAtmos": [],
+   "termsAi": [
+    "u-net"
+   ],
+   "titleOnly": false,
+   "rank": 9,
+   "summary": {
+    "oneLiner": "U-Net 의미 분할로 대기 블로킹을 객관 탐지, 기존 지수의 과소 탐지를 줄임",
+    "question": "기존 블로킹 지수의 한계를 보완해 일별 대기 블로킹(atmospheric blocking) 영역을 딥러닝으로 객관적으로 탐지할 수 있는지 검토",
+    "dataMethod": "블로킹 탐지를 의미 분할 문제로 보고 U-Net을 전 계절 Hybrid Index(HYB) 라벨로 사전학습한 뒤, 북반구 겨울 자료로 지역형 지수(RHYB)에 맞춰 미세조정하고 CESM2 대앙상블에 적용 (웹 근거는 같은 제목의 EGU26 학회 초록)",
+    "findings": [
+     "겨울 자료로 미세조정한 모델이 여름철에도 일반화되며 HYB보다 많은 블로킹 사례를 찾음",
+     "CESM2 대앙상블에 적용 시 기존 지수에서 나타나는 블로킹 빈도 과소 탐지를 줄임"
+    ],
+    "limitations": "근거 초록에 정량적 성능 수치가 없고, 학회 초록 기준이라 최종 논문과 다를 수 있음",
+    "aiMethod": "U-Net 의미 분할 — 기존 지수 라벨로 사전학습 후 지역 지수로 미세조정(전이학습)",
+    "benchmark": "블로킹은 정체성 고농도 오염 사례와 연결됨. 기존 지수를 약한 라벨로 써서 사전학습 후 소수 정밀 라벨로 미세조정하는 설계는 고농도 PM2.5·오존 기상 패턴 자동 분류에 그대로 따라 해 볼 만함",
+    "basis": "web"
+   },
+   "tags": [
+    "atmospheric blocking",
+    "u-net",
+    "semantic segmentation",
+    "transfer learning",
+    "cesm2"
+   ],
+   "n": 9
+  }
+ ]
+}

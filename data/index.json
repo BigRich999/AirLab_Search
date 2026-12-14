@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-13T22:59+09:00",
+ "updated": "2026-12-14T23:03+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-14",
+   "headline": "🎯 니켈 잔재 수소환원·동시 탈황 공정과 함께, 아민 오존화 산물의 황산염 생성, SOA 계절 기여, AI 오존 예보 격차 해소 연구",
+   "counts": {
+    "journals": 9,
+    "preprints": 0,
+    "detailed": 9,
+    "titleOnly": 0,
+    "fetchedNew": 40,
+    "byCategory": {
+     "AI×대기환경": 1,
+     "대기환경": 5,
+     "AI×환경(벤치마킹)": 3
+    },
+    "focus": 1
+   },
+   "top": [
+    "A cleaner route for iron and chromium recovery from nickel acid-leaching residue: hydrogen-based suspension roasting pre-reduction with synergistic desulfurization and electric furnace melting separation",
+    "Amine ozonation products promote sulfate formation and accelerate new particle growth",
+    "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting"
+   ]
+  },
   {
    "date": "2026-12-13",
    "headline": "주말이라 신규 논문은 3편뿐, 영국 주택 실내 화학오염, 인도 에어로졸 광학특성, 연안 퇴적물 PAC 배출원 연구(모두 초록 미확보)",
@@ -172,8 +194,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 86,
-  "catalog": 853,
-  "days": 7
+  "published": 95,
+  "catalog": 862,
+  "days": 8
  }
 }
