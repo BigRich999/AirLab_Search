@@ -1,0 +1,798 @@
+{
+ "date": "2026-12-15",
+ "window": "2026-12-14 22:58 ~ 2026-12-15 22:58 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-15T23:02+09:00",
+ "headline": "🎯 건물 공조 결합 직접공기포집(DAC)과 양돈 탄소중립 경로, 겨울 도심 테르펜의 VOC 반응성, 유기 에어로졸 실시간 분자 분석",
+ "trends": [
+  "🎯 연구 초점: 건물 공조에 직접공기포집(DAC)을 결합하는 기술 경로 리뷰 [1]와, 식단 전환으로 생긴 농지를 조림·BECCS에 쓰는 중국 양돈 탄소중립 시나리오 [2]",
+  "유기물 측정의 해상도 향상: 미량 테르펜이 겨울 도심 O3·NO3 반응성의 절반 이상을 차지한다는 관측 [3]과, 이중 극성 EESI-Orbitrap으로 약 3,000개 분자식을 식별한 측정법 [4]",
+  "대기오염 노출과 공간 자료: 출생아 197만 명 코호트의 PM2.5·NO2 혼합 노출 분석 [6], 파리 TROPOMI NO2 결측 보완 [5](초록 미확보)",
+  "입자 형상과 도시 확산: 산악 배경지점의 입경별 편광소멸 특성 [7], 보이드 데크 도로 협곡의 오염 확산 모의 [8](초록 미확보)",
+  "AI×환경 벤치마킹(모두 초록 미확보 프리프린트): 앙상블 AI 기상모델의 성층권 승온 평가 [9], 확산모델 자료동화 [10], 강수 나우캐스팅 [11], 화성 먼지 예보 [12]"
+ ],
+ "aiWatch": "오늘 AI 논문은 모두 초록을 확보하지 못한 프리프린트라 제목 기준으로만 봄. 앙상블·확률 예보([9][11][12])와 조건부 확산모델 자료동화[10]가 주제로, 대기질 예보의 불확실성 표현과 농도장 편향 보정에 참고할 만함.",
+ "counts": {
+  "journals": 7,
+  "preprints": 5,
+  "detailed": 12,
+  "titleOnly": 0,
+  "fetchedNew": 71,
+  "byCategory": {
+   "AI×대기환경": 0,
+   "대기환경": 7,
+   "AI×환경(벤치마킹)": 0
+  },
+  "focus": 2
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1021/acs.est.5c16962",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Integrating DAC with HVAC Systems: A Pathway toward Net-Zero Carbon Buildings",
+   "authors": [
+    "Junyao Wang",
+    "Yuhang Zhong",
+    "Shuangjun Li",
+    "Yuanting Qiao",
+    "Hao Li",
+    "Xiangkun Elvis Cao",
+    "Shuai Deng"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.1021/acs.est.5c16962",
+   "doiUrl": "https://doi.org/10.1021/acs.est.5c16962",
+   "url": "https://doi.org/10.1021/acs.est.5c16962",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": true,
+   "termsFocus": [
+    "direct air capture",
+    "net-zero"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 12.2,
+   "termsAtmos": [
+    "greenhouse gas"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "건물 공조(HVAC)에 직접공기포집(DAC)을 결합해 탄소중립 건물로 가는 기술 경로를 정리한 리뷰",
+    "question": "전 세계 온실가스 배출의 약 5분의 1을 차지하는 건물·건설 부문에서, 분산형 직접공기포집(DAC)을 냉난방·환기·공조(HVAC) 시스템에 결합해 배출을 상쇄할 수 있는지 검토",
+    "dataMethod": "문헌 리뷰. 포집 소재, 시스템 구성, 운전 전략, 실내 탄소 활용·저장 경로를 차례로 정리하고 기술경제성과 환경성을 함께 논의",
+    "findings": [
+     "DAC는 분산 설치가 가능한 탄소 제거 기술로, 기존 HVAC와 결합하면 건물의 탄소 배출을 0 또는 음(-)으로 만들 잠재력이 있다고 평가",
+     "소재·구성·운전·활용/저장을 하나의 기술 경로로 묶고, 경제성·환경성 측면의 과제와 전망을 제시"
+    ],
+    "limitations": "리뷰 논문으로 새 실험 결과는 없으며, 포집량·에너지 소비·비용 수치는 초록에 제시되지 않음 (근거: PubMed 공개 초록)",
+    "aiMethod": "해당 없음",
+    "benchmark": "실내 공기는 외기보다 CO2 농도가 높을 수 있어 환기 부하 절감과 포집을 함께 노릴 수 있음. 원문에서 흡착제의 재생 온도·수분 내구성, 톤당 포집 비용과 재생 에너지, 공조 폐열 활용 여부를 확인하고, 실내 VOC·미세먼지가 흡착제 수명에 주는 영향까지 함께 다루는지 볼 것",
+    "basis": "web"
+   },
+   "tags": [
+    "direct air capture",
+    "hvac",
+    "carbon capture",
+    "net-zero building",
+    "review"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c10669",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Moderate Dietary Shifts as a Key Lever for Achieving Net-Zero Pork Production in China",
+   "authors": [
+    "Ling Zhang",
+    "Lei Feng",
+    "Yi Yang",
+    "Minghao Zhuang"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.1021/acs.est.6c10669",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c10669",
+   "url": "https://doi.org/10.1021/acs.est.6c10669",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": true,
+   "termsFocus": [
+    "carbon capture",
+    "carbon neutrality",
+    "net-zero"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 14.2,
+   "termsAtmos": [
+    "china",
+    "greenhouse gas"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "중국 양돈의 탄소중립은 기술 개선만으로 부족하고, 식단 전환으로 생긴 여유 농지의 탄소 흡수가 관건",
+    "question": "생산 기술 개선, 식단 전환, 토지 기반 탄소 제거를 함께 고려할 때 중국 돼지고기 생산 체계가 탄소중립에 이를 수 있는 경로 평가",
+    "dataMethod": "기술적 감축, 식단 변화에 따른 수요 감소, 사료 경작지 전용(조림 또는 바이오에너지 탄소포집·저장(BECCS))을 연결한 통합 평가 틀로 시나리오 분석",
+    "findings": [
+     "기술 개선은 배출 강도를 최대 17.3% 낮추지만 예상되는 수요 증가를 상쇄하기에는 부족",
+     "토지 이용 전략에 따라 식단 전환 참여율 8.7~59.8%에서 순배출 0 달성이 가능",
+     "전면 전환 시 순배출은 -513.5 Tg CO2e까지 내려가며, 줄어든 사료 농지를 탄소 흡수에 쓰는 것이 가장 큰 기여 경로"
+    ],
+    "limitations": "시나리오 기반 추정으로 식단 전환의 실제 수용성, BECCS 실현 가능성에 좌우됨. 초록에 불확실성 범위는 제시되지 않음 (근거: PubMed 공개 초록)",
+    "aiMethod": "해당 없음",
+    "benchmark": "공정 저감(배출 강도)과 수요·토지 변화를 한 틀에 놓고 '저감기술만으로 채워지지 않는 몫'을 정량화한 구성이 참고할 만함. 축산은 암모니아 배출원이기도 하므로 국내 적용 시 온실가스와 NH3·2차 PM2.5 공동 저감 효과를 함께 계산해 볼 것. BECCS의 포집률·비용 가정은 원문 확인 필요",
+    "basis": "web"
+   },
+   "tags": [
+    "net-zero",
+    "livestock emissions",
+    "beccs",
+    "dietary shift",
+    "land use"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.5194/acp-26-17861-2026",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Wintertime VOC concentration measurements in a Northern traffic supersite demonstrate the role of anthropogenic terpene emissions in VOC chemistry",
+   "authors": [
+    "Heidi Hellén",
+    "Toni Tykkä",
+    "Elli Suhonen",
+    "Kimmo Teinilä",
+    "Teemu Lepistö",
+    "Jarkko V. Niemi",
+    "Topi Rönkkö",
+    "Hilkka Timonen",
+    "Arnaud P. Praplan"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journalAbbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pubDate": "2026-12-14",
+   "created": "2026-12-14",
+   "doi": "10.5194/acp-26-17861-2026",
+   "doiUrl": "https://doi.org/10.5194/acp-26-17861-2026",
+   "url": "https://doi.org/10.5194/acp-26-17861-2026",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 13.4,
+   "termsAtmos": [
+    "aerosol",
+    "air quality",
+    "atmospheric chemistry",
+    "ozone",
+    "secondary organic aerosol",
+    "voc",
+    "volatile organic compounds"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "헬싱키 겨울 도로변에서 인위적 테르펜이 VOC 질량의 1% 미만이지만 O3·NO3 반응성의 절반 이상을 차지",
+    "question": "식생 배출이 거의 없는 겨울철 도시에서 인위적 기원의 테르펜이 휘발성유기화합물(VOC) 화학에 얼마나 기여하는지 규명",
+    "dataMethod": "2022년 겨울 헬싱키 교통 슈퍼사이트에서 열탈착 GC-MS로 테르펜과 C6~C15 VOC를 현장 측정하고, 주거·도시배경 지점의 오프라인 시료(C2~C5 경질 탄화수소 포함)와 비교해 OH·O3·NO3 반응성을 산정",
+    "findings": [
+     "교통 지점의 평균 테르펜 농도는 164 ng/m³로 측정 VOC 질량의 1% 미만",
+     "그러나 측정 VOC 반응성 중 테르펜 비중은 OH 7%, O3 59%, NO3 65%이며, 3 ng/m³ 미만인 세스퀴테르펜이 O3 반응성의 23%를 차지",
+     "벤젠·푸르푸랄·나프탈렌·p-크레졸 등 대부분의 VOC는 목재 연소 영향으로 주거·배경 지점에서 더 높음"
+    ],
+    "limitations": "수치는 최종 논문이 아닌 공개 사전논문(EGUsphere) 초록 기준으로 최종본과 다를 수 있음. 중간휘발성(IVOC) 영역에서는 검출되지 않은 화합물이 남아 있을 가능성이 언급됨",
+    "aiMethod": "해당 없음",
+    "benchmark": "질량 농도 순위만으로 VOC 관리 대상을 정하면 반응성이 큰 미량 성분을 놓칠 수 있음. 국내 도심 겨울철 측정에서도 모노·세스퀴테르펜을 포함하고 OH·O3·NO3 반응성 가중으로 우선순위를 매기며, 세정제·방향제 등 생활계 배출원 가능성을 별도로 점검해 볼 것",
+    "basis": "web"
+   },
+   "tags": [
+    "voc",
+    "terpenes",
+    "oh reactivity",
+    "traffic emissions",
+    "wood combustion",
+    "urban air"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c09088",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Expanding the Molecular Coverage for Characterizing Atmospheric Organic Aerosols via Real-Time Polarity-Switching Extractive Electrospray Ionization Coupled to Orbitrap Mass Spectrometry",
+   "authors": [
+    "Haowei Sun",
+    "Yuliang Liu",
+    "Wei Nie",
+    "Ziqian Wei",
+    "Chao Yan",
+    "Guoyuan Liao",
+    "Jianxun Wang",
+    "Dafeng Ge",
+    "Tao Xu",
+    "Chang Zhou",
+    "Qiaozhi Zha",
+    "Xue Li",
+    "Ximeng Qi",
+    "Tengyu Liu",
+    "Xuguang Chi",
+    "Aijun Ding"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-15",
+   "created": "2026-12-15",
+   "doi": "10.1021/acs.est.6c09088",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c09088",
+   "url": "https://doi.org/10.1021/acs.est.6c09088",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 6.8,
+   "termsAtmos": [
+    "aerosols",
+    "health impacts"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "양·음이온 모드를 실시간 전환하는 EESI-Orbitrap으로 유기 에어로졸 분자식 약 3,000개를 식별",
+    "question": "기존 온라인 화학 이온화 질량분석의 이온화 선택성과 모호한 구조 식별 문제를 넘어, 유기 에어로졸(OA)을 더 넓은 분자 범위로 실시간 측정하는 방법 개발",
+    "dataMethod": "극성 전환 추출 전기분무 이온화(EESI)와 초고분해능 Orbitrap 질량분석기를 결합. 다양한 작용기의 표준물질 15종으로 시약 이온 성능을 평가하고, 탠덤 질량분석(MS/MS)과 현장 측정으로 검증",
+    "findings": [
+     "음이온 모드는 질산염을 실용적 시약 이온으로 선정(대기 중 질산·질산염이 다른 시약 음이온의 전하를 가져가기 때문), 양이온 모드는 이온화 효율이 높은 리튬을 선정",
+     "두 극성 자료를 합쳐 현장에서 약 3,000개 분자식을 분해했으며, 기존 단일 시약 방식의 분자 범위를 크게 웃돎",
+     "검출 한계와 배경 간섭이 낮아졌고, MS/MS로 이성질체 구분과 OA 추적자 제한 가능성을 확인"
+    ],
+    "limitations": "표준물질 15종 중심의 평가로, 초록에는 성분별 정량 불확도와 장기 운전 안정성이 제시되지 않음 (근거: PubMed 공개 초록)",
+    "aiMethod": "해당 없음",
+    "benchmark": "단일 극성 측정은 OA 성분 일부만 보여 주므로 오염원 추적자 해석에 편향이 생길 수 있음. 대기 질산염이 시약 이온 화학을 바꾼다는 점은 질산염이 많은 국내 겨울철 측정에서 특히 점검할 부분이며, 양극성 자료를 합친 PMF 오염원 분리로 확장해 볼 만함",
+    "basis": "web"
+   },
+   "tags": [
+    "organic aerosol",
+    "eesi",
+    "orbitrap",
+    "mass spectrometry",
+    "molecular characterization"
+   ],
+   "n": 4,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.atmosenv.2026.122575",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Gap filling and surface-informed adjustment of daily TROPOMI tropospheric NO2 columns over Paris",
+   "authors": [
+    "Wanli Ma",
+    "Hugh Coe",
+    "David Topping",
+    "Grant Allen"
+   ],
+   "journal": "Atmospheric Environment",
+   "journalAbbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-14",
+   "doi": "10.1016/j.atmosenv.2026.122575",
+   "doiUrl": "https://doi.org/10.1016/j.atmosenv.2026.122575",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122575",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosenv.2026.122575",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 8.4,
+   "termsAtmos": [
+    "no2",
+    "tropomi"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "파리 상공 TROPOMI 일별 NO2 칼럼의 결측을 채우고 지표 정보로 조정(초록 미제공)",
+    "question": "제목상, 파리 지역의 일별 TROPOMI 대류권 NO2 칼럼에서 빈 구간을 채우고 지표 정보를 반영해 값을 조정하려는 연구로 보임",
+    "dataMethod": "제목상 TROPOMI 일별 대류권 NO2 칼럼 자료에 결측 보완(gap filling)과 지표 정보 기반 조정을 적용한 것으로 보임 (보완 기법·지표 자료 종류·검증 방법은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
+    "aiMethod": "제목만으로는 AI 기법 사용 여부를 알 수 없음 — 원문 확인 필요",
+    "benchmark": "구름 결측은 일별 위성 NO2 활용의 공통 걸림돌임. 원문에서 결측을 인위적으로 만든 검증 설계, 맑은 날 편향 처리, 조정에 쓴 지표 관측과 검증 관측의 독립성을 확인하고 GEMS·TROPOMI 기반 수도권 NO2 지도에 옮길 수 있는지 검토할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "tropomi",
+    "no2",
+    "gap filling",
+    "satellite remote sensing",
+    "paris"
+   ],
+   "n": 5,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129755",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Association between short-term prenatal exposure to air pollutants and the risk of neonatal asphyxia",
+   "authors": [
+    "Xinyu Jiang",
+    "Qingqing Tao",
+    "Quanjun Liu",
+    "Yuxin Zhang",
+    "Yujie Zhou",
+    "Mengwei Song",
+    "Qiulin Huang",
+    "Qing Wang",
+    "Qin Li"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-14",
+   "doi": "10.1016/j.envpol.2026.129755",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129755",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129755",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129755",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "air pollutants"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "산둥성 출생아 197만 명 분석, 분만 전 14일간 PM2.5·NO2·CO 노출이 신생아 가사 위험 증가와 연관",
+    "question": "분만 직전 단기 대기오염 노출이 신생아 가사(neonatal asphyxia) 위험과 관련되는지, 혼합 노출에서는 어떤 물질의 기여가 큰지 평가",
+    "dataMethod": "2016~2022년 산둥성 출생아 1,972,244명 인구 기반 코호트. 주소 지점에 일별 오염 농도 자료를 연결하고, Firth 벌점 로지스틱 회귀로 분만 전 1~14일 창을, 가중분위수합(WQS)과 분위수 g-계산(qgcomp)으로 혼합 효과를 분석",
+    "findings": [
+     "신생아 가사 5,827건. 14일 창에서 사분위 범위 증가당 교차비(OR)는 PM2.5 1.16(95% CI 1.09~1.24), NO2 1.17(1.08~1.26), CO 1.12(1.07~1.17)",
+     "노출 기간이 길수록 연관이 강해짐",
+     "혼합 노출 OR은 WQS와 qgcomp 모두 1.09였고, NO2와 PM2.5의 기여가 가장 큼"
+    ],
+    "limitations": "관찰 연구로 인과 확정에는 한계가 있고, 거주지 기준 노출이라 실제 개인 노출과 차이가 날 수 있음 (근거: PubMed 공개 초록)",
+    "aiMethod": "해당 없음 (WQS·qgcomp는 통계적 혼합 노출 기법)",
+    "benchmark": "드문 결과(전체의 약 0.3%)에는 Firth 보정을, 상관이 높은 오염물질에는 WQS·qgcomp를 병행한 설계가 좋은 본보기임. 국내 출생 자료와 고해상도 PM2.5·NO2 추정장을 결합할 때 노출 창 설정과 이중 혼합 분석을 그대로 따라 해 볼 수 있음",
+    "basis": "web"
+   },
+   "tags": [
+    "pm2.5",
+    "no2",
+    "prenatal exposure",
+    "mixture effects",
+    "birth cohort"
+   ],
+   "n": 6
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129768",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Size-resolved depolarization characteristics of aerosols at a mountainous background site in Southeast China",
+   "authors": [
+    "Weijie Yao",
+    "Yuting Zhang",
+    "Jing Ye",
+    "Zhuolun Li",
+    "Zhizhen Peng",
+    "Jinyuan Xin",
+    "Yele Sun",
+    "Lanzhong Liu",
+    "Xiaole Pan",
+    "Zifa Wang"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-15",
+   "doi": "10.1016/j.envpol.2026.129768",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129768",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129768",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129768",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "aerosols",
+    "china"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "중국 남동부 산악 배경지점에서 입경이 커질수록 편광소멸도가 커지고 봄 황사 때 미세 영역까지 확장",
+    "question": "관측이 드문 중국 남동부 산악 배경지점에서 입경별 에어로졸 편광소멸 특성과 이를 바꾸는 요인(황사 수송, 구름 과정)을 파악",
+    "dataMethod": "상황(Shanghuang) 대기경계층 관측소에서 2022년 가을과 2023년 봄 집중 관측. 자체 개발한 단일입자 광학계수기(SOPC)로 입경별 부피 편광소멸비(VDR)를 측정",
+    "findings": [
+     "평균 PM2.5는 가을 6.5±7.0, 봄 10.4±10.8 μg/m³로 비교적 청정",
+     "서브마이크론에서 6 μm로 커질 때 VDR은 가을 0.07→0.19, 봄 0.10→0.18로 증가",
+     "봄 황사 사례에서는 고편광소멸 입자가 전체 부피 농도의 48.8%를 차지했고, 구름 소산 때 VDR이 약 0.11에서 0.13으로 상승"
+    ],
+    "limitations": "단일 지점의 두 계절 집중 관측으로, 장기·지역 대표성은 확인이 필요함 (근거: PubMed 공개 초록)",
+    "aiMethod": "해당 없음",
+    "benchmark": "입경과 편광소멸비를 함께 보면 질량 농도만으로 놓치는 황사·오염 혼합 상태를 구분할 수 있음. 국내 배경지점(백령도·제주 등)에서 황사 유입 시 조대뿐 아니라 미세 영역의 편광 신호를 함께 점검하고, 편광 라이다 유형 분류의 지상 검증 자료로 활용해 볼 것",
+    "basis": "web"
+   },
+   "tags": [
+    "depolarization ratio",
+    "single particle",
+    "asian dust",
+    "background site",
+    "cloud processing"
+   ],
+   "n": 7
+  },
+  {
+   "id": "arXiv:2612.19787",
+   "category": "대기환경",
+   "preprint": true,
+   "title": "Pollutant Dispersion in Consecutive Urban Street Canyons with Void-Deck Buildings: A Numerical Study",
+   "authors": [
+    "Charbel Ziade",
+    "Elie Bou-Zeid",
+    "Issam Lakkis"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-12",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.19787",
+   "url": "https://arxiv.org/abs/2612.19787",
+   "pdfUrl": "https://arxiv.org/pdf/2612.19787",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 2.6,
+   "termsAtmos": [
+    "no2",
+    "traffic emissions"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 8,
+   "summary": {
+    "oneLiner": "1층이 트인 건물(보이드 데크)이 이어진 도로 협곡의 오염물질 확산을 수치 모의(초록 미제공)",
+    "question": "제목상, 저층부가 개방된 보이드 데크(void deck) 건물이 연속된 도시 도로 협곡에서 오염물질이 어떻게 퍼지는지 살핀 연구로 보임",
+    "dataMethod": "제목상 연속 도로 협곡을 대상으로 한 수치 모의 연구로 보임 (난류 모델·건물 배치·배출 조건은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공. 프리프린트(동료심사 전)",
+    "aiMethod": "해당 없음",
+    "benchmark": "건물 저층 개방은 도로변 환기를 바꾸는 설계 수단이 될 수 있음. 원문에서 보행자 높이 농도 변화, 하류 협곡으로 오염이 옮겨가는지, 풍동 실험 검증 여부를 확인해 국내 필로티 건물 밀집 도로에 적용할 수 있는지 볼 것",
+    "basis": "title"
+   },
+   "tags": [
+    "street canyon",
+    "pollutant dispersion",
+    "void deck",
+    "urban ventilation",
+    "numerical simulation"
+   ],
+   "n": 8
+  },
+  {
+   "id": "arXiv:2612.19357",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Sudden Stratospheric Warming Dynamics, Predictability, and Downward Coupling in a Global Ensemble AI Weather Model",
+   "authors": [
+    "Tianyi Xiong",
+    "Haonan Chen",
+    "Jingyin Tang",
+    "Warwick Norton"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-11",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.19357",
+   "url": "https://arxiv.org/abs/2612.19357",
+   "pdfUrl": "https://arxiv.org/pdf/2612.19357",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 6.4,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai"
+   ],
+   "titleOnly": false,
+   "rank": 9,
+   "summary": {
+    "oneLiner": "전 지구 앙상블 AI 기상모델이 성층권 돌연승온과 하향 영향을 재현·예측하는지 평가(초록 미제공)",
+    "question": "제목상, 전 지구 앙상블 AI 기상모델에서 성층권 돌연승온(SSW)의 역학, 예측 가능성, 대류권으로의 하향 결합을 평가한 연구로 보임",
+    "dataMethod": "제목상 AI 앙상블 예보를 이용한 SSW 사례 진단으로 보임 (모델명·대상 사례·비교 기준은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공. 프리프린트(동료심사 전)",
+    "aiMethod": "제목상 전 지구 앙상블 AI 기상모델의 물리적 타당성 평가",
+    "benchmark": "예보 점수만이 아니라 특정 현상의 역학을 제대로 재현하는지 따지는 검증 관점이 참고됨. AI 대기질 모델도 정체·황사·역전층 같은 현상별로 과정 재현성을 따로 점검하는 평가 설계를 해 볼 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "ai weather model",
+    "ensemble forecast",
+    "sudden stratospheric warming",
+    "predictability"
+   ],
+   "n": 9
+  },
+  {
+   "id": "arXiv:2612.19106",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model",
+   "authors": [
+    "Emanuele Mele",
+    "Italo Epicoco",
+    "Massimo Cafaro",
+    "Angelo Coluccia",
+    "Emanuela Clementi",
+    "Alessandro Grandi",
+    "Ali Aydogdu",
+    "Andrea Cipollone",
+    "Carla Cardinali",
+    "Giovanni Conti",
+    "Paolo Oddo",
+    "Paola Nassisi",
+    "Simona Masina"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-11-30",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.19106",
+   "url": "https://arxiv.org/abs/2612.19106",
+   "pdfUrl": "https://arxiv.org/pdf/2612.19106",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 2.8,
+   "termsAtmos": [],
+   "termsAi": [
+    "data assimilation"
+   ],
+   "titleOnly": false,
+   "rank": 10,
+   "summary": {
+    "oneLiner": "조건부 확산모델로 잠재공간에서 자료동화와 편향 보정을 함께 수행(초록 미제공)",
+    "question": "제목상, 조건부 잡음제거 확산확률모델(DDPM)로 잠재공간에서 자료동화와 편향 보정을 함께 처리하려는 연구로 보임",
+    "dataMethod": "제목상 상태장을 잠재공간으로 압축한 뒤 조건부 DDPM으로 분석장을 생성하는 구조로 보임 (대상 변수·관측 자료·검증은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공. 프리프린트(동료심사 전)",
+    "aiMethod": "제목상 조건부 DDPM을 잠재공간 자료동화·편향 보정에 사용",
+    "benchmark": "화학수송모델 농도장을 지상·위성 관측 조건으로 보정하는 문제와 구조가 비슷함. 원문에서 관측을 조건으로 넣는 방식, 독립 관측 검증, 기존 동화 기법 대비 계산 비용을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "data assimilation",
+    "diffusion model",
+    "bias correction",
+    "latent space"
+   ],
+   "n": 10
+  },
+  {
+   "id": "arXiv:2612.22169",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Nowsemble: Multimodal precipitation ensemble nowcasting with autocorrelated noise",
+   "authors": [
+    "Oph{é}lia Miralles",
+    "Håvard Homleid Haugen",
+    "M{á}t{é} Mile",
+    "Christoffer Artturi Elo",
+    "Ivar Seierstad",
+    "Thomas Nipen"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-14",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.22169",
+   "url": "https://arxiv.org/abs/2612.22169",
+   "pdfUrl": "https://arxiv.org/pdf/2612.22169",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 2.8,
+   "termsAtmos": [],
+   "termsAi": [
+    "graph neural",
+    "neural network"
+   ],
+   "titleOnly": false,
+   "rank": 11,
+   "summary": {
+    "oneLiner": "여러 자료원을 결합하고 자기상관 잡음을 쓰는 강수 앙상블 초단기 예측 모델(초록 미제공)",
+    "question": "제목상, 다중 자료(multimodal)와 자기상관 잡음(autocorrelated noise)을 이용해 강수 앙상블 초단기 예측을 만들려는 연구로 보임",
+    "dataMethod": "제목상 다중 입력 기반 앙상블 강수 나우캐스팅 모델로 보임 (입력 자료·모델 구조·예측 시간은 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공. 프리프린트(동료심사 전)",
+    "aiMethod": "제목상 자기상관 잡음으로 앙상블을 생성하는 다중 모달 예측 모델(세부 구조는 원문 확인 필요)",
+    "benchmark": "서로 독립인 잡음 대신 상관을 가진 잡음을 쓰는 발상은 시공간적으로 이어지는 PM2.5 예측 앙상블에도 시험해 볼 만함. 원문에서 앙상블 퍼짐과 오차의 일치도, 잡음 설계의 효과 분리 실험을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "precipitation nowcasting",
+    "ensemble",
+    "multimodal",
+    "autocorrelated noise"
+   ],
+   "n": 11
+  },
+  {
+   "id": "arXiv:2612.20405",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars",
+   "authors": [
+    "Minjong Cheon"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-13",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.20405",
+   "url": "https://arxiv.org/abs/2612.20405",
+   "pdfUrl": "https://arxiv.org/pdf/2612.20405",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 3.6,
+   "termsAtmos": [
+    "dust storms"
+   ],
+   "termsAi": [
+    "emulators",
+    "u-net"
+   ],
+   "titleOnly": false,
+   "rank": 12,
+   "summary": {
+    "oneLiner": "화성의 날씨와 먼지를 확률적으로 예보하는 경량 앙상블 모델(초록 미제공)",
+    "question": "제목상, 화성의 날씨와 먼지를 적은 계산 자원으로 확률 예보하는 앙상블 모델을 제안한 연구로 보임",
+    "dataMethod": "제목상 경량 앙상블 모델 Mars-ENS로 확률 예보를 수행한 것으로 보임 (학습 자료·모델 구조·검증 지표는 원문 확인 필요)",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미제공. 프리프린트(동료심사 전)",
+    "aiMethod": "제목상 경량 앙상블 예보 모델(구체 기법은 원문 확인 필요)",
+    "benchmark": "대상은 화성이지만 기상과 먼지를 함께 확률 예보한다는 문제 설정은 황사 예보와 닮아 있음. 원문에서 먼지 변수를 기상과 어떻게 결합했는지, 경량화에 따른 성능 손실을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "mars",
+    "dust forecast",
+    "ensemble",
+    "probabilistic forecast",
+    "lightweight model"
+   ],
+   "n": 12
+  }
+ ]
+}

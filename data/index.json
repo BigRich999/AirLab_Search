@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-14T23:03+09:00",
+ "updated": "2026-12-15T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-15",
+   "headline": "🎯 건물 공조 결합 직접공기포집(DAC)과 양돈 탄소중립 경로, 겨울 도심 테르펜의 VOC 반응성, 유기 에어로졸 실시간 분자 분석",
+   "counts": {
+    "journals": 7,
+    "preprints": 5,
+    "detailed": 12,
+    "titleOnly": 0,
+    "fetchedNew": 71,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 7,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 2
+   },
+   "top": [
+    "Integrating DAC with HVAC Systems: A Pathway toward Net-Zero Carbon Buildings",
+    "Moderate Dietary Shifts as a Key Lever for Achieving Net-Zero Pork Production in China",
+    "Wintertime VOC concentration measurements in a Northern traffic supersite demonstrate the role of anthropogenic terpene emissions in VOC chemistry"
+   ]
+  },
   {
    "date": "2026-12-14",
    "headline": "🎯 니켈 잔재 수소환원·동시 탈황 공정과 함께, 아민 오존화 산물의 황산염 생성, SOA 계절 기여, AI 오존 예보 격차 해소 연구",
@@ -194,8 +216,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 95,
-  "catalog": 862,
-  "days": 8
+  "published": 107,
+  "catalog": 874,
+  "days": 9
  }
 }

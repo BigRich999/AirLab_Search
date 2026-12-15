@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T23:03+09:00",
+ "updated": "2026-12-15T23:02+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 272,
- "baseN": 568,
+ "recentN": 266,
+ "baseN": 581,
  "weekly": [
   {
    "week": "2026-W36",
@@ -98,18 +98,18 @@
   {
    "week": "2026-W51",
    "AI×대기환경": 0,
-   "대기환경": 5,
+   "대기환경": 12,
    "AI×환경(벤치마킹)": 2
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 79
+   "n": 76
   },
   {
    "term": "pm2.5",
-   "n": 49
+   "n": 47
   },
   {
    "term": "ozone",
@@ -117,157 +117,157 @@
   },
   {
    "term": "machine learning",
-   "n": 30
+   "n": 29
   },
   {
    "term": "air quality",
-   "n": 22
+   "n": 21
   },
   {
    "term": "volatile organic compound",
-   "n": 20
+   "n": 21
   },
   {
    "term": "no2",
-   "n": 20
-  },
-  {
-   "term": "air pollution",
-   "n": 16
-  },
-  {
-   "term": "artificial intelligence",
-   "n": 16
+   "n": 21
   },
   {
    "term": "source apportionment",
    "n": 15
   },
   {
+   "term": "artificial intelligence",
+   "n": 15
+  },
+  {
+   "term": "air pollution",
+   "n": 14
+  },
+  {
+   "term": "greenhouse gas",
+   "n": 11
+  },
+  {
    "term": "interpretable",
-   "n": 12
+   "n": 11
   },
   {
    "term": "deep learning",
    "n": 11
   },
   {
-   "term": "lidar",
+   "term": "secondary organic aerosol",
    "n": 10
   },
   {
    "term": "methane",
    "n": 10
-  },
-  {
-   "term": "black carbon",
-   "n": 9
   }
  ],
  "emerging": [
   {
+   "term": "net-zero",
+   "recent": 3,
+   "base": 0,
+   "ratio": 8.72
+  },
+  {
    "term": "sulfur dioxide",
    "recent": 3,
    "base": 1,
-   "ratio": 4.17
+   "ratio": 4.36
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 4,
-   "ratio": 2.92
+   "ratio": 3.05
   },
   {
    "term": "interpretability",
    "recent": 3,
    "base": 2,
-   "ratio": 2.78
+   "ratio": 2.91
   },
   {
    "term": "exposure assessment",
    "recent": 3,
    "base": 2,
-   "ratio": 2.78
-  },
-  {
-   "term": "emission inventory",
-   "recent": 4,
-   "base": 3,
-   "ratio": 2.61
+   "ratio": 2.91
   },
   {
    "term": "generative",
    "recent": 4,
    "base": 3,
-   "ratio": 2.61
+   "ratio": 2.72
+  },
+  {
+   "term": "health impact",
+   "recent": 5,
+   "base": 4,
+   "ratio": 2.62
   },
   {
    "term": "data assimilation",
    "recent": 5,
    "base": 4,
-   "ratio": 2.5
+   "ratio": 2.62
   },
   {
    "term": "satellite retrieval",
    "recent": 5,
    "base": 4,
-   "ratio": 2.5
-  },
-  {
-   "term": "haze",
-   "recent": 9,
-   "base": 9,
-   "ratio": 2.08
-  },
-  {
-   "term": "health impact",
-   "recent": 4,
-   "base": 4,
-   "ratio": 2.08
+   "ratio": 2.62
   },
   {
    "term": "chemical transport model",
    "recent": 3,
    "base": 3,
-   "ratio": 2.08
+   "ratio": 2.18
   },
   {
-   "term": "vocs",
-   "recent": 6,
-   "base": 7,
-   "ratio": 1.82
+   "term": "greenhouse gas",
+   "recent": 11,
+   "base": 13,
+   "ratio": 1.87
   },
   {
    "term": "so2",
    "recent": 5,
    "base": 6,
-   "ratio": 1.79
+   "ratio": 1.87
   },
   {
-   "term": "tree ensemble (rf/gbm)",
+   "term": "haze",
    "recent": 8,
    "base": 10,
-   "ratio": 1.71
+   "ratio": 1.78
   },
   {
-   "term": "data-driven",
-   "recent": 6,
-   "base": 8,
-   "ratio": 1.62
+   "term": "emission inventory",
+   "recent": 3,
+   "base": 4,
+   "ratio": 1.74
+  },
+  {
+   "term": "photochemistry",
+   "recent": 4,
+   "base": 6,
+   "ratio": 1.56
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 30
+   "n": 29
   },
   {
    "term": "artificial intelligence",
-   "n": 16
+   "n": 15
   },
   {
    "term": "interpretable",
-   "n": 12
+   "n": 11
   },
   {
    "term": "deep learning",
@@ -275,11 +275,7 @@
   },
   {
    "term": "tree ensemble (rf/gbm)",
-   "n": 8
-  },
-  {
-   "term": "data-driven",
-   "n": 6
+   "n": 7
   },
   {
    "term": "explainable",
@@ -287,6 +283,10 @@
   },
   {
    "term": "data assimilation",
+   "n": 5
+  },
+  {
+   "term": "data-driven",
    "n": 5
   },
   {
@@ -298,38 +298,38 @@
    "n": 4
   },
   {
-   "term": "shap",
+   "term": "interpretability",
    "n": 3
   },
   {
-   "term": "interpretability",
+   "term": "convolutional",
    "n": 3
   }
  ],
  "journals": [
   {
-   "j": "ACP",
-   "n": 54
+   "j": "ES&T",
+   "n": 52
   },
   {
-   "j": "ES&T",
-   "n": 49
+   "j": "ACP",
+   "n": 51
   },
   {
    "j": "Atmos. Environ.",
-   "n": 47
-  },
-  {
-   "j": "J. Hazard. Mater.",
-   "n": 29
-  },
-  {
-   "j": "AMT",
-   "n": 26
+   "n": 46
   },
   {
    "j": "Environ. Pollut.",
-   "n": 26
+   "n": 27
+  },
+  {
+   "j": "J. Hazard. Mater.",
+   "n": 25
+  },
+  {
+   "j": "AMT",
+   "n": 24
   },
   {
    "j": "J. Clean. Prod.",
@@ -349,14 +349,18 @@
   }
  ],
  "categories": {
-  "AI×대기환경": 22,
-  "대기환경": 203,
-  "AI×환경(벤치마킹)": 47
+  "AI×대기환경": 20,
+  "대기환경": 200,
+  "AI×환경(벤치마킹)": 46
  },
- "focusN": 11,
+ "focusN": 12,
  "focusTerms": [
   {
-   "term": "carbon reduction",
+   "term": "net-zero",
+   "n": 3
+  },
+  {
+   "term": "carbon capture",
    "n": 2
   },
   {
@@ -368,11 +372,23 @@
    "n": 2
   },
   {
+   "term": "direct air capture",
+   "n": 1
+  },
+  {
+   "term": "carbon neutrality",
+   "n": 1
+  },
+  {
    "term": "desulfurization",
    "n": 1
   },
   {
    "term": "nh3 removal",
+   "n": 1
+  },
+  {
+   "term": "carbon reduction",
    "n": 1
   },
   {
@@ -385,22 +401,6 @@
   },
   {
    "term": "elemental mercury removal",
-   "n": 1
-  },
-  {
-   "term": "carbon capture",
-   "n": 1
-  },
-  {
-   "term": "catalytic oxidation",
-   "n": 1
-  },
-  {
-   "term": "selective catalytic reduction",
-   "n": 1
-  },
-  {
-   "term": "vocs oxidation",
    "n": 1
   }
  ]
