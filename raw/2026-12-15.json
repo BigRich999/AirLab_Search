@@ -12,6 +12,16 @@
     "Crossref(637)",
     "arXiv(100)"
    ]
+  },
+  {
+   "at": "2026-12-15T22:58+09:00",
+   "fetched": 740,
+   "new": 3,
+   "added": 0,
+   "via": [
+    "Crossref(640)",
+    "arXiv(100)"
+   ]
   }
  ],
  "items": [
@@ -556,9 +566,9 @@
    "terms_focus": []
   }
  ],
- "window": "2026-12-14 22:58 ~ 2026-12-15 19:46 (KST, 신규 등록 기준)",
+ "window": "2026-12-14 22:58 ~ 2026-12-15 22:58 (KST, 신규 등록 기준)",
  "counts": {
-  "fetchedNew": 68,
+  "fetchedNew": 71,
   "journals": 7,
   "preprints": 5,
   "noAbstract": 3,
@@ -574,5 +584,5 @@
   "acs": false,
   "ams": false
  },
- "generatedAt": "2026-12-15T19:46+09:00"
+ "generatedAt": "2026-12-15T22:58+09:00"
 }
