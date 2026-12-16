@@ -1,10 +1,10 @@
 {
- "lastRunAt": "2026-12-16T15:29+09:00",
+ "lastRunAt": "2026-12-16T22:58+09:00",
  "lastDate": "2026-12-16",
- "lastFetched": 707,
- "lastAdded": 9,
+ "lastFetched": 724,
+ "lastAdded": 4,
  "via": [
-  "Crossref(607)",
+  "Crossref(624)",
   "arXiv(100)"
  ]
 }
