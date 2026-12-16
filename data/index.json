@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-15T23:02+09:00",
+ "updated": "2026-12-16T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-16",
+   "headline": "🎯 암모니아 선박 엔진의 실린더 내 NOx 저감과 하이드레이트 CO2 포집, 분자·단일입자·구름 화학으로 좁혀 가는 2차 에어로졸의 기원",
+   "counts": {
+    "journals": 11,
+    "preprints": 2,
+    "detailed": 13,
+    "titleOnly": 0,
+    "fetchedNew": 57,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 11,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 2
+   },
+   "top": [
+    "Ammonia as a Marine Fuel: Trapping NO x Emissions inside the Engine through Selective Noncatalytic Reduction (SNCR)",
+    "Techno-economic and life cycle assessment of hydrate-based pre-combustion carbon capture: Comparing thermodynamic and kinetic promoters",
+    "First field deployment of VIA-NO 3 -CIMS for molecular characterization and source apportionment of particle-phase oxygenated organic molecules in eastern China"
+   ]
+  },
   {
    "date": "2026-12-15",
    "headline": "🎯 건물 공조 결합 직접공기포집(DAC)과 양돈 탄소중립 경로, 겨울 도심 테르펜의 VOC 반응성, 유기 에어로졸 실시간 분자 분석",
@@ -216,8 +238,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 107,
-  "catalog": 874,
-  "days": 9
+  "published": 120,
+  "catalog": 887,
+  "days": 10
  }
 }

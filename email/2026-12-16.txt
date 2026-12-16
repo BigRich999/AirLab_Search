@@ -1,0 +1,46 @@
+[AirLab Daily] 12월 16일 (수)
+🎯 암모니아 선박 엔진의 실린더 내 NOx 저감과 하이드레이트 CO2 포집, 분자·단일입자·구름 화학으로 좁혀 가는 2차 에어로졸의 기원
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-16
+
+- 🎯 연구 초점: 암모니아 후분사 SNCR로 선박 엔진 NOx를 약 60% 줄이는 해석 연구 [1]와, 하이드레이트 기반 연소 전 CO2 포집의 경제성·전과정 비교 [2](초록 미확보)
+- 2차 유기 에어로졸의 빠진 고리: 입자상 산화 유기분자 1,695종의 현장 식별 [3], 전 지구 SOA 생성의 16%로 추정된 이소프렌 구름 화학 [4], CO가 리모넨 SOA를 늘리는 기작 [6]
+- 도시·지역 입자의 생성 조건: 상하이 겨울 질산염의 혼합 상태와 복합 기원 [5], 류블랴나 신규 입자 생성의 아침·정오·저녁별 조건 [7]
+- 입자 특성과 기후·측정: 생물성 연소 연무의 입경별 수은 [8](초록 미확보), 온난화에 따른 북극 얼음핵입자 감소 [9], 로켓용 에어로졸 포집기 설계 [10]
+- AI×환경 벤치마킹(모두 초록 미확보 프리프린트): 해안 침수 딥러닝 에뮬레이터 [12], 유사 사례 초기화 기반 확률적 상세화 [13]
+
+■ 정독 추천
+#1 Ammonia as a Marine Fuel: Trapping NO x Emissions inside the Engine through Selective Noncatalytic Reduction (SNCR)
+  Yingying Gao, Xinyi Zhou, Weixi Ni 외 3명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10886
+  요약: 암모니아 선박 엔진 실린더 안에 암모니아를 후분사해 NOx를 약 60% 저감하는 SNCR 전략
+
+#2 Techno-economic and life cycle assessment of hydrate-based pre-combustion carbon capture: Comparing thermodynamic and kinetic promoters
+  Yima Tor, Ponnivalavan Babu, Nagu Daraboina / Journal of Cleaner Production (Elsevier)
+  DOI: https://doi.org/10.1016/j.jclepro.2026.150215
+  요약: 하이드레이트 기반 연소 전 CO2 포집의 경제성·환경성을 열역학·동역학 촉진제별로 비교 (초록 미확보)
+
+#3 First field deployment of VIA-NO 3 -CIMS for molecular characterization and source apportionment of particle-phase oxygenated organic molecules in eastern China
+  Maoyu Cao, Chao Yan, Yuliang Liu 외 22명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17891-2026
+  요약: 난징 현장에서 VIA-NO3-CIMS로 입자상 산화 유기분자 1,695종을 식별하고 7개 SOA 인자로 구분
+
+#4 Global Secondary Organic Aerosol Enhanced by Isoprene Cloud Chemistry
+  Xi Liu, Xuan Wang, Leyang Liu 외 7명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c09826
+  요약: 이소프렌 구름 화학을 GEOS-Chem에 넣으면 전 지구 SOA 생성의 16%를 차지할 수 있음
+
+#5 Mass-constrained characterization of nitrate-containing particles in eastern China using single-particle aerosol mass spectrometry
+  Wenfei Zhu, Yu Sun, Qinghong Wang 외 10명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17915-2026
+  요약: 상하이 교외 겨울 질산염은 노화된 혼합 입자에 집중되며 연소·해염·장거리 수송이 함께 작용
+
+■ 함께 볼 논문 · 프리프린트
+#6 Carbon Monoxide Unexpectedly Promotes Secondary Organic Aerosol Formation of Limonene Ozonolysis — ES&T https://doi.org/10.1021/acs.est.6c10978
+#7 Diurnal Drivers of Urban New Particle Formation in Ljubljana: A Multivariate Analysis of Atmospheric Regimes and Environmental Parameters — ES&T https://doi.org/10.1021/acs.est.6c13756
+#8 Size-Fractionated Particulate-Bound Mercury in Northern Thailand: Size-dependent Reductions in Mercury Content During Biomass Burning Haze — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122576
+#9 Impacts of Arctic warming on ice nucleating particles over recent decades: distributions and contributions of dust, marine organic aerosols, and bioaerosols — ACP https://doi.org/10.5194/acp-26-17875-2026
+#10 Design study of a rocket-borne free-flow aerosol collector for supersonic speed deployment by means of numerical efficiency analyses — AMT https://doi.org/10.5194/amt-19-8367-2026
+#11 Nitrogen-rich black carbon enhances hydroxyl radical generation during reduced humic acid oxygenation: Impact on As(III) oxidation — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144419
+#12 Deep learning for community-scale emulation of hurricane-driven coastal flooding with generalized stratified sampling — arXiv https://arxiv.org/abs/2612.23256
+#13 AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains — arXiv https://arxiv.org/abs/2612.23252
