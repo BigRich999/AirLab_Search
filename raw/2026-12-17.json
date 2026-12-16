@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-17",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-17T06:40+09:00",
+   "fetched": 697,
+   "new": 15,
+   "added": 4,
+   "via": [
+    "Crossref(597)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.envpol.2026.129769",
+   "category": "AI×대기환경",
+   "score": 12.1,
+   "score_atmos": 3.6,
+   "score_ai": 4.5,
+   "terms_atmos": [
+    "nitrogen dioxide"
+   ],
+   "terms_ai": [
+    "machine learning"
+   ],
+   "title": "Evaluating Space Syntax Metrics for Predicting Nitrogen Dioxide in Five Bulgarian Cities Using Machine Learning",
+   "authors": [
+    "Julian Hagenauer",
+    "Marco Helbich",
+    "Angel Burov",
+    "Angel M. Dzhambov"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-16",
+   "doi": "10.1016/j.envpol.2026.129769",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129769",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129769",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129769",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1021/acs.est.6c14872",
+   "category": "대기환경",
+   "score": 7.2,
+   "score_atmos": 6.0,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "atmospheric oxidation",
+    "nox"
+   ],
+   "terms_ai": [],
+   "title": "Fast Aminyl Radical Intramolecular Hydrogen Shift Reactions in the Atmospheric Oxidation of Amines",
+   "authors": [
+    "Thomas Golin Almeida",
+    "Sigrid Merete Berg-Jensen",
+    "Henrik G. Kjaergaard"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journal_abbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pub_date": "2026-12-16",
+   "created": "2026-12-16",
+   "doi": "10.1021/acs.est.6c14872",
+   "doi_url": "https://doi.org/10.1021/acs.est.6c14872",
+   "url": "https://doi.org/10.1021/acs.est.6c14872",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": false,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.5194/acp-26-17931-2026",
+   "category": "AI×환경(벤치마킹)",
+   "score": 5.3,
+   "score_atmos": 0.0,
+   "score_ai": 2.5,
+   "terms_atmos": [],
+   "terms_ai": [
+    "interpretable",
+    "machine learning"
+   ],
+   "title": "Predicting aviation contrail occurrence using Bayesian population statistics from reanalysis data",
+   "authors": [
+    "Daniel A. Williams",
+    "James M. Haywood",
+    "Ying Chen",
+    "Cyril J. Morcrette"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journal_abbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pub_date": "2026-12-16",
+   "created": "2026-12-16",
+   "doi": "10.5194/acp-26-17931-2026",
+   "doi_url": "https://doi.org/10.5194/acp-26-17931-2026",
+   "url": "https://doi.org/10.5194/acp-26-17931-2026",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.8,
+   "terms_focus": [
+    "decarbonisation"
+   ]
+  },
+  {
+   "id": "10.1016/j.jhazmat.2026.144537",
+   "category": "AI×환경(벤치마킹)",
+   "score": 5.1,
+   "score_atmos": 0.0,
+   "score_ai": 4.5,
+   "terms_atmos": [],
+   "terms_ai": [
+    "machine learning"
+   ],
+   "title": "Lower aggregate prediction error can mask severe underestimation in machine learning models of acute fish toxicity",
+   "authors": [
+    "Haitao Lv",
+    "Jianjun Shi",
+    "Shuo Wang",
+    "Juan Wang"
+   ],
+   "journal": "Journal of Hazardous Materials",
+   "journal_abbr": "J. Hazard. Mater.",
+   "publisher": "Elsevier",
+   "jif": 10.6,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-16",
+   "doi": "10.1016/j.jhazmat.2026.144537",
+   "doi_url": "https://doi.org/10.1016/j.jhazmat.2026.144537",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144537",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.jhazmat.2026.144537",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-16 22:58 ~ 2026-12-17 06:40 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 15,
+  "journals": 4,
+  "preprints": 0,
+  "noAbstract": 2,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-17T06:40+09:00"
+}
