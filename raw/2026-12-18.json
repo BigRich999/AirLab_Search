@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-18",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-18T03:20+09:00",
+   "fetched": 698,
+   "new": 15,
+   "added": 3,
+   "via": [
+    "Crossref(598)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.5194/acp-26-18067-2026",
+   "category": "대기환경",
+   "score": 26.0,
+   "score_atmos": 24.0,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "aerosol",
+    "atmospheric chemistry",
+    "chemical transport model",
+    "ozone",
+    "secondary organic aerosol",
+    "volatile organic compounds"
+   ],
+   "terms_ai": [],
+   "title": "The effect of spruce bark beetle on BVOC, secondary organic aerosol and ozone: integrating biotic stress in a chemical transport model",
+   "authors": [
+    "Jana Wackermann",
+    "Hanna Wiedenhaus",
+    "Marie Luise Luttkus",
+    "Roland Schrödner",
+    "Ralf Wolke"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journal_abbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pub_date": "2026-12-17",
+   "created": "2026-12-17",
+   "doi": "10.5194/acp-26-18067-2026",
+   "doi_url": "https://doi.org/10.5194/acp-26-18067-2026",
+   "url": "https://doi.org/10.5194/acp-26-18067-2026",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.5194/acp-26-18101-2026",
+   "category": "대기환경",
+   "score": 6.8,
+   "score_atmos": 4.8,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "black carbon"
+   ],
+   "terms_ai": [],
+   "title": "Towards better black carbon emission estimates in Europe: assimilating observations with a Bayesian inversion framework",
+   "authors": [
+    "August Thomasson",
+    "Pontus Roldin",
+    "Nick Schutgens",
+    "Babitha George",
+    "Hugo Denier van der Gon",
+    "Guillaume Monteil",
+    "Marko Scholze"
+   ],
+   "journal": "Atmospheric Chemistry and Physics",
+   "journal_abbr": "ACP",
+   "publisher": "Copernicus (EGU)",
+   "jif": 5.7,
+   "pub_date": "2026-12-17",
+   "created": "2026-12-17",
+   "doi": "10.5194/acp-26-18101-2026",
+   "doi_url": "https://doi.org/10.5194/acp-26-18101-2026",
+   "url": "https://doi.org/10.5194/acp-26-18101-2026",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129771",
+   "category": "AI×환경(벤치마킹)",
+   "score": 10.0,
+   "score_atmos": 0.0,
+   "score_ai": 9.0,
+   "terms_atmos": [],
+   "terms_ai": [
+    "llm",
+    "machine learning"
+   ],
+   "title": "From laboratory isotherms to rivers: machine learning prediction of copper adsorption on microplastics, field scaling and LLM-assisted explanation",
+   "authors": [
+    "Vu Khac Hoang Bui",
+    "Quoc Ba Tran",
+    "Chong Liu",
+    "Ekaterina Kravchenko",
+    "Hai Bang Truong",
+    "Xuan Cuong Nguyen"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-17",
+   "doi": "10.1016/j.envpol.2026.129771",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129771",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129771",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129771",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-17 22:58 ~ 2026-12-18 03:20 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 15,
+  "journals": 3,
+  "preprints": 0,
+  "noAbstract": 1,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-18T03:20+09:00"
+}
