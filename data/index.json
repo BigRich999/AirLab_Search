@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-16T23:02+09:00",
+ "updated": "2026-12-17T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-17",
+   "headline": "🎯 도로수송 탄소중립의 대기 개선 효과와 탄소 포집 아민의 대기 반응, 질산염으로 옮겨 가는 중국 북부 PM2.5",
+   "counts": {
+    "journals": 13,
+    "preprints": 2,
+    "detailed": 15,
+    "titleOnly": 0,
+    "fetchedNew": 48,
+    "byCategory": {
+     "AI×대기환경": 1,
+     "대기환경": 10,
+     "AI×환경(벤치마킹)": 2
+    },
+    "focus": 0
+   },
+   "top": [
+    "Uneven co-benefits of carbon neutrality measures in reducing air pollutant emissions: Evidence from South Korea's road transport sector",
+    "Fast Aminyl Radical Intramolecular Hydrogen Shift Reactions in the Atmospheric Oxidation of Amines",
+    "Decadal transition in the source structure of PM 2.5 at a coastal background site in North China: weakening combustion and nitrate amplification during high-PM 2.5 conditions"
+   ]
+  },
   {
    "date": "2026-12-16",
    "headline": "🎯 암모니아 선박 엔진의 실린더 내 NOx 저감과 하이드레이트 CO2 포집, 분자·단일입자·구름 화학으로 좁혀 가는 2차 에어로졸의 기원",
@@ -238,8 +260,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 120,
-  "catalog": 887,
-  "days": 10
+  "published": 135,
+  "catalog": 902,
+  "days": 11
  }
 }

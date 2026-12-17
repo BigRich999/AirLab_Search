@@ -1,0 +1,48 @@
+[AirLab Daily] 12월 17일 (목)
+🎯 도로수송 탄소중립의 대기 개선 효과와 탄소 포집 아민의 대기 반응, 질산염으로 옮겨 가는 중국 북부 PM2.5
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-17
+
+- 🎯 연구 초점: 한국 도로수송 탄소중립 대책의 불균등한 대기오염물질 동반 감축 [1](초록 미확보), 탄소 포집용 아민(DGA)에서 생긴 라디칼의 빠른 분자 내 수소 이동 [2]
+- PM2.5 구조 전환과 장기 추세: 중국 북부 배경지점에서 연소 기여는 줄고 질산염/황산염 비는 0.64에서 2.08로 상승 [3], CAMS 재분석에서도 중국 동부 AOD가 감소로 전환 [7]
+- SO3에서 출발하는 신규 입자 생성: 질산황산 [5]과 벤조산 황산 무수물 [6]이 오염 도시의 황산–암모니아 핵생성을 촉진한다는 이론 계산
+- 측정·산출의 신뢰도: LC-AMS 결합 분석 [8], 먼지 입자 모양 가정의 영향 [9], 구름·산불 연기에 취약한 자외선지수 예보 [10]
+- AI 평가와 해석 가능성: 공간 블록 검증을 쓴 도시 NO2 예측 [4], 베이지안 비행운 예측 [12], 종합 오차가 가리는 과소예측 문제 [13](초록 미확보)
+
+■ 정독 추천
+#1 Uneven co-benefits of carbon neutrality measures in reducing air pollutant emissions: Evidence from South Korea's road transport sector
+  Myeong Jin Jang, Yeongjun Yeo, Jisoo Lee 외 1명 / Journal of Cleaner Production (Elsevier)
+  DOI: https://doi.org/10.1016/j.jclepro.2026.150199
+  요약: 한국 도로수송 탄소중립 대책의 대기오염물질 동반 감축 효과가 고르지 않음을 다룬 연구 (초록 미확보)
+
+#2 Fast Aminyl Radical Intramolecular Hydrogen Shift Reactions in the Atmospheric Oxidation of Amines
+  Thomas Golin Almeida, Sigrid Merete Berg-Jensen, Henrik G. Kjaergaard / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c14872
+  요약: 아민 산화에서 생긴 아미닐 라디칼은 분자 내 수소 이동만으로도 대기 중 운명이 갈릴 수 있음
+
+#3 Decadal transition in the source structure of PM 2.5 at a coastal background site in North China: weakening combustion and nitrate amplification during high-PM 2.5 conditions
+  Yuchen Li, Zheng Zong, Xiaoping Wang 외 10명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17997-2026
+  요약: 중국 북부 배경지점 PM2.5, 12년 사이 연소·황산염 영향은 줄고 질산염의 비중이 커짐
+
+#4 Evaluating Space Syntax Metrics for Predicting Nitrogen Dioxide in Five Bulgarian Cities Using Machine Learning
+  Julian Hagenauer, Marco Helbich, Angel Burov 외 1명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129769
+  요약: 도로망 구조 지표를 더하면 도시 NO2 예측이 소폭 개선되지만, 공간 잔차 문제가 남음
+
+#5 Mechanistic insights into nitric sulfuric acid formation and its enhancement of sulfuric acid-ammonia nucleation under severe urban pollution
+  Chengyan Zhang, Guanhua Wang, Xiaokai Guo 외 4명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-17949-2026
+  요약: SO3와 질산이 만나 생긴 질산황산(NSA)이 오염 도시의 황산–암모니아 핵생성을 크게 촉진
+
+■ 함께 볼 논문 · 프리프린트
+#6 Rapid formation of gaseous benzoic sulfuric anhydride and its key role in urban-industrial sulfuric acid-ammonia nucleation — ACP https://doi.org/10.5194/acp-26-17981-2026
+#7 Two decades of aerosol optical depth evolution from CAMS reanalysis — ACP https://doi.org/10.5194/acp-26-18027-2026
+#8 Coupling liquid chromatography with aerosol mass spectrometry to enhance chemically resolved aerosol analysis — AMT https://doi.org/10.5194/amt-19-8477-2026
+#9 Combined lidar-polarimeter dust retrievals using spheroidal and hexahedral particle shape models — AMT https://doi.org/10.5194/amt-19-8439-2026
+#10 UV Index monitoring and forecasting in Cyprus: the effect of ozone, aerosols and clouds — AMT https://doi.org/10.5194/amt-19-8487-2026
+#11 A multi-decadal climatology of dust-on-snow from wet deposition in the Upper Colorado River Basin — ACP https://doi.org/10.5194/acp-26-18011-2026
+#12 Predicting aviation contrail occurrence using Bayesian population statistics from reanalysis data — ACP https://doi.org/10.5194/acp-26-17931-2026
+#13 Lower aggregate prediction error can mask severe underestimation in machine learning models of acute fish toxicity — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144537
+#14 DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk — arXiv https://arxiv.org/abs/2612.26174
+#15 Technical overview and architecture of the FastNet Machine Learning weather prediction model, version 2.0 (global deterministic) — arXiv https://arxiv.org/abs/2612.26768
