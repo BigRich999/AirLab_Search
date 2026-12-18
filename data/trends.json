@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T23:02+09:00",
+ "updated": "2026-12-18T23:02+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 266,
- "baseN": 605,
+ "recentN": 259,
+ "baseN": 622,
  "weekly": [
   {
    "week": "2026-W36",
@@ -97,19 +97,19 @@
   },
   {
    "week": "2026-W51",
-   "AI×대기환경": 1,
-   "대기환경": 33,
-   "AI×환경(벤치마킹)": 4
+   "AI×대기환경": 2,
+   "대기환경": 40,
+   "AI×환경(벤치마킹)": 6
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 84
+   "n": 82
   },
   {
    "term": "pm2.5",
-   "n": 44
+   "n": 41
   },
   {
    "term": "ozone",
@@ -117,23 +117,23 @@
   },
   {
    "term": "machine learning",
-   "n": 31
+   "n": 33
   },
   {
    "term": "no2",
-   "n": 23
+   "n": 21
   },
   {
    "term": "volatile organic compound",
-   "n": 19
+   "n": 20
   },
   {
    "term": "air quality",
-   "n": 18
+   "n": 17
   },
   {
    "term": "source apportionment",
-   "n": 16
+   "n": 15
   },
   {
    "term": "artificial intelligence",
@@ -152,7 +152,7 @@
    "n": 11
   },
   {
-   "term": "lidar",
+   "term": "black carbon",
    "n": 10
   },
   {
@@ -160,7 +160,7 @@
    "n": 10
   },
   {
-   "term": "new particle formation",
+   "term": "methane",
    "n": 9
   }
  ],
@@ -169,97 +169,97 @@
    "term": "carbon capture",
    "recent": 3,
    "base": 0,
-   "ratio": 9.08
+   "ratio": 9.58
   },
   {
    "term": "net-zero",
    "recent": 3,
    "base": 0,
-   "ratio": 9.08
+   "ratio": 9.58
   },
   {
    "term": "sulfur dioxide",
    "recent": 3,
    "base": 1,
-   "ratio": 4.54
-  },
-  {
-   "term": "geos-chem",
-   "recent": 7,
-   "base": 4,
-   "ratio": 3.63
+   "ratio": 4.79
   },
   {
    "term": "interpretability",
    "recent": 3,
    "base": 2,
-   "ratio": 3.03
+   "ratio": 3.19
   },
   {
    "term": "exposure assessment",
    "recent": 3,
    "base": 2,
-   "ratio": 3.03
+   "ratio": 3.19
   },
   {
    "term": "health impact",
    "recent": 5,
    "base": 4,
-   "ratio": 2.72
+   "ratio": 2.88
   },
   {
    "term": "data assimilation",
    "recent": 5,
    "base": 4,
-   "ratio": 2.72
+   "ratio": 2.88
   },
   {
-   "term": "satellite retrieval",
-   "recent": 5,
-   "base": 4,
-   "ratio": 2.72
-  },
-  {
-   "term": "chemical transport model",
-   "recent": 3,
-   "base": 3,
-   "ratio": 2.27
+   "term": "geos-chem",
+   "recent": 6,
+   "base": 5,
+   "ratio": 2.8
   },
   {
    "term": "greenhouse gas",
    "recent": 11,
    "base": 13,
-   "ratio": 1.95
+   "ratio": 2.05
   },
   {
-   "term": "haze",
-   "recent": 9,
-   "base": 11,
-   "ratio": 1.89
-  },
-  {
-   "term": "emission inventory",
-   "recent": 3,
-   "base": 4,
-   "ratio": 1.82
+   "term": "satellite retrieval",
+   "recent": 4,
+   "base": 5,
+   "ratio": 2.0
   },
   {
    "term": "generative",
    "recent": 3,
    "base": 4,
-   "ratio": 1.82
+   "ratio": 1.92
   },
   {
-   "term": "so2",
-   "recent": 5,
-   "base": 7,
-   "ratio": 1.7
+   "term": "photochemistry",
+   "recent": 4,
+   "base": 6,
+   "ratio": 1.71
+  },
+  {
+   "term": "haze",
+   "recent": 8,
+   "base": 12,
+   "ratio": 1.66
+  },
+  {
+   "term": "new particle formation",
+   "recent": 9,
+   "base": 14,
+   "ratio": 1.6
+  },
+  {
+   "term": "tropomi",
+   "recent": 9,
+   "base": 14,
+   "ratio": 1.6
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 31
+   "n": 33
   },
   {
    "term": "artificial intelligence",
@@ -271,11 +271,11 @@
   },
   {
    "term": "deep learning",
-   "n": 9
+   "n": 8
   },
   {
    "term": "tree ensemble (rf/gbm)",
-   "n": 6
+   "n": 7
   },
   {
    "term": "explainable",
@@ -290,11 +290,11 @@
    "n": 5
   },
   {
-   "term": "data-driven",
-   "n": 4
+   "term": "interpretability",
+   "n": 3
   },
   {
-   "term": "interpretability",
+   "term": "data-driven",
    "n": 3
   },
   {
@@ -309,15 +309,15 @@
  "journals": [
   {
    "j": "ACP",
-   "n": 56
+   "n": 55
   },
   {
    "j": "ES&T",
-   "n": 51
+   "n": 48
   },
   {
    "j": "Atmos. Environ.",
-   "n": 44
+   "n": 42
   },
   {
    "j": "Environ. Pollut.",
@@ -325,19 +325,19 @@
   },
   {
    "j": "AMT",
-   "n": 25
+   "n": 24
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 25
+   "n": 24
   },
   {
    "j": "J. Clean. Prod.",
-   "n": 19
+   "n": 17
   },
   {
    "j": "npj CAS",
-   "n": 10
+   "n": 13
   },
   {
    "j": "Atmos. Res.",
@@ -349,11 +349,11 @@
   }
  ],
  "categories": {
-  "AI×대기환경": 21,
-  "대기환경": 203,
+  "AI×대기환경": 22,
+  "대기환경": 195,
   "AI×환경(벤치마킹)": 42
  },
- "focusN": 13,
+ "focusN": 12,
  "focusTerms": [
   {
    "term": "carbon capture",

@@ -1,0 +1,45 @@
+[AirLab Daily] 12월 18일 (금)
+선박 연료 황 규제의 대기질 효과 평가와 위성·역모델로 다시 따져 보는 메탄·블랙카본 배출량, 생물기원 VOC의 2차 에어로졸 영향
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-18
+
+- 🎯 연구 초점(배출 저감 효과 평가): 선박 연료 황 함량 규제가 실제 대기질 개선으로 이어졌는지 측정한 연구 [1](초록 미확보)
+- 하향식(top-down) 배출량 재추정: 중국 산시 탄광 메탄의 장거리 수송이 위성 기반 추정에서 탄광 배출을 37% 과소평가하게 만든다는 분석 [2], 유럽 블랙카본(BC) 역모델 추정치가 상향식 인벤토리보다 13% 높다는 결과 [3]
+- 생물기원 휘발성유기화합물(BVOC)과 2차 유기 에어로졸(SOA): 가문비나무 나무좀 피해 시나리오에서 여름 지역 SOA 55% 증가 [5], 과거·현재·미래의 BVOC–에어로졸–기후 되먹임 [6](초록 미확보)
+- PM2.5 성분의 건강 영향: 성분 혼합 노출과 심혈관·신장·대사 증후군 [7](초록 미확보), 흡입 BC 단독으로도 생쥐에서 우울 유사 행동 유발 [8]
+- AI의 환경 데이터 활용: 산업 대기 유기황산염 분류 ML [4], 환경 ML용 대량 데이터 생성 [9], 결합 기후모델 에뮬레이터 SamudrACE2 [11] (모두 초록 미확보 또는 제한적 근거)
+
+■ 정독 추천
+#1 Measuring the Air Quality Success from Marine Vessel Fuel Sulfur Regulations
+  Robert A. Kotchenruther / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122580
+  요약: 선박 연료 황 함량 규제가 실제 대기질 개선으로 이어졌는지 정량한 연구 (초록 미확보)
+
+#2 Methane transport from the world’s densest fossil source region systematically biases satellite-based emission estimates
+  Bo Zheng, Jason Blake Cohen, Wei Hu 외 8명 / npj Climate and Atmospheric Science (Springer Nature)
+  DOI: https://doi.org/10.1038/s41612-026-01603-5
+  요약: 산시 탄광 메탄의 장거리 수송을 무시하면 위성 추정에서 탄광 배출이 37% 과소평가됨
+
+#3 Towards better black carbon emission estimates in Europe: assimilating observations with a Bayesian inversion framework
+  August Thomasson, Pontus Roldin, Nick Schutgens 외 4명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-18101-2026
+  요약: 유럽 24개 배경지점 BC 관측을 역모델에 동화하니 2021년 배출량이 상향식보다 13% 많음
+
+#4 Molecular-feature-refined machine-learning classification of organosulfates and nitrooxy-organosulfates: revealing chemical fingerprints and sources in industrial atmospheres
+  Weiqiang Deng, Han Meng, Chao Wang 외 9명 / npj Climate and Atmospheric Science (Springer Nature)
+  DOI: https://doi.org/10.1038/s41612-026-01683-3
+  요약: 분자 특성으로 다듬은 ML 분류로 산업 대기의 유기황산염·질산 유기황산염 배출원 지문을 찾음 (초록 미확보)
+
+#5 The effect of spruce bark beetle on BVOC, secondary organic aerosol and ozone: integrating biotic stress in a chemical transport model
+  Jana Wackermann, Hanna Wiedenhaus, Marie Luise Luttkus 외 2명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-18067-2026
+  요약: 나무좀 피해 가문비나무의 BVOC 증가를 화학수송모델에 넣으니 여름 SOA가 55% 늘어남
+
+■ 함께 볼 논문 · 프리프린트
+#6 BVOC-aerosol-climate feedback in past, present and future — npj CAS https://doi.org/10.1038/s41612-026-01680-6
+#7 Joint Associations of PM2.5 Chemical Components with Cardiovascular-Kidney-Metabolic Syndrome and Effect Modification by Residential Greenness — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129779
+#8 Inhaled black carbon induces depressive-like behavior and alters stress-related blood–brain molecular responses in male mice — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129762
+#9 CoSyER: A High-Throughput Data Generation Approach for Environmental Machine Learning — ES&T https://doi.org/10.1021/acs.est.6c11405
+#10 From laboratory isotherms to rivers: machine learning prediction of copper adsorption on microplastics, field scaling and LLM-assisted explanation — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129771
+#11 Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2 — arXiv https://arxiv.org/abs/2612.27511
+#12 Improved resilience estimates show diverging trends in tropical forest properties — arXiv https://arxiv.org/abs/2612.28638

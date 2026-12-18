@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-17T23:02+09:00",
+ "updated": "2026-12-18T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-18",
+   "headline": "선박 연료 황 규제의 대기질 효과 평가와 위성·역모델로 다시 따져 보는 메탄·블랙카본 배출량, 생물기원 VOC의 2차 에어로졸 영향",
+   "counts": {
+    "journals": 10,
+    "preprints": 2,
+    "detailed": 12,
+    "titleOnly": 0,
+    "fetchedNew": 57,
+    "byCategory": {
+     "AI×대기환경": 1,
+     "대기환경": 7,
+     "AI×환경(벤치마킹)": 2
+    },
+    "focus": 0
+   },
+   "top": [
+    "Measuring the Air Quality Success from Marine Vessel Fuel Sulfur Regulations",
+    "Methane transport from the world’s densest fossil source region systematically biases satellite-based emission estimates",
+    "Towards better black carbon emission estimates in Europe: assimilating observations with a Bayesian inversion framework"
+   ]
+  },
   {
    "date": "2026-12-17",
    "headline": "🎯 도로수송 탄소중립의 대기 개선 효과와 탄소 포집 아민의 대기 반응, 질산염으로 옮겨 가는 중국 북부 PM2.5",
@@ -260,8 +282,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 135,
-  "catalog": 902,
-  "days": 11
+  "published": 147,
+  "catalog": 914,
+  "days": 12
  }
 }
