@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-19",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-19T03:03+09:00",
+   "fetched": 675,
+   "new": 4,
+   "added": 0,
+   "via": [
+    "Crossref(575)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [],
+ "window": "2026-12-18 22:58 ~ 2026-12-19 03:03 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 4,
+  "journals": 0,
+  "preprints": 0,
+  "noAbstract": 0,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-19T03:03+09:00"
+}
