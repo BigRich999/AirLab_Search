@@ -1,0 +1,21 @@
+[AirLab Daily] 12월 19일 (토)
+알코올계 VOC를 태우지 않고 올레핀으로 바꾸는 황 개질 TiO2 촉매와 정유공장 VOC 7년 변화·건강위험 평가
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-19
+
+- 🎯 연구 초점(VOC 처리·자원화): 전자·인쇄 산업 배가스의 알코올계 휘발성유기화합물(VOC)을 촉매 산화 대신 올레핀으로 전환하는 황 개질 TiO2 촉매 — 140 °C에서 프로필렌 생성 속도가 무개질 TiO2의 1,430배 [1]
+- 산업 배출원 장기 감시: 정유공장 주변 VOC 농도·배출원·건강위험의 7년 변화를 추적한 연구 [2](초록 미확보)
+- 주말 영향으로 필터를 통과한 신규 논문은 학술지 2편뿐이며 AI 활용 논문은 없음
+
+■ 정독 추천
+#1 Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins
+  Honghong Zhang, Ning Liu, Peijie Ma 외 10명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10274
+  요약: 황 개질 TiO2가 알코올계 VOC를 저온에서 올레핀으로 바꿔 저감과 자원 회수를 동시에 노림
+
+#2 Seven-year changes in VOC concentrations, sources, and disproportionate health risks at a petroleum refinery
+  Huang Zheng, Shaofei Kong, Congbo Song 외 2명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129784
+  요약: 정유공장 VOC 농도·배출원·건강위험의 7년 변화를 추적한 장기 관측 연구 (초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트

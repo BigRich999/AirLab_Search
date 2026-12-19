@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-19",
+ "window": "2026-12-18 22:58 ~ 2026-12-19 22:58 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-19T23:01+09:00",
+ "headline": "알코올계 VOC를 태우지 않고 올레핀으로 바꾸는 황 개질 TiO2 촉매와 정유공장 VOC 7년 변화·건강위험 평가",
+ "trends": [
+  "🎯 연구 초점(VOC 처리·자원화): 전자·인쇄 산업 배가스의 알코올계 휘발성유기화합물(VOC)을 촉매 산화 대신 올레핀으로 전환하는 황 개질 TiO2 촉매 — 140 °C에서 프로필렌 생성 속도가 무개질 TiO2의 1,430배 [1]",
+  "산업 배출원 장기 감시: 정유공장 주변 VOC 농도·배출원·건강위험의 7년 변화를 추적한 연구 [2](초록 미확보)",
+  "주말 영향으로 필터를 통과한 신규 논문은 학술지 2편뿐이며 AI 활용 논문은 없음"
+ ],
+ "aiWatch": "",
+ "counts": {
+  "journals": 2,
+  "preprints": 0,
+  "detailed": 2,
+  "titleOnly": 0,
+  "fetchedNew": 20,
+  "byCategory": {
+   "AI×대기환경": 0,
+   "대기환경": 2,
+   "AI×환경(벤치마킹)": 0
+  },
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1021/acs.est.6c10274",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins",
+   "authors": [
+    "Honghong Zhang",
+    "Ning Liu",
+    "Peijie Ma",
+    "Xiang Liu",
+    "Zhiwei Wang",
+    "Lu Wei",
+    "Zhiquan Hou",
+    "Yuxi Liu",
+    "Hongxing Dai",
+    "Zhenxia Zhao",
+    "Daojian Cheng",
+    "Liangshi Wang",
+    "Jiguang Deng"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-19",
+   "created": "2026-12-19",
+   "doi": "10.1021/acs.est.6c10274",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c10274",
+   "url": "https://doi.org/10.1021/acs.est.6c10274",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [
+    "catalytic oxidation"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 7.0,
+   "termsAtmos": [
+    "vocs",
+    "volatile organic compounds"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "황 개질 TiO2가 알코올계 VOC를 저온에서 올레핀으로 바꿔 저감과 자원 회수를 동시에 노림",
+    "question": "전자·인쇄 산업에서 나오는 알코올계 VOC를 기존 촉매 산화(CO2로 완전 분해) 대신 고부가 올레핀으로 전환할 때, 탈수 반응 메커니즘을 밝혀 촉매 설계 근거를 마련하는 것이 목적",
+    "dataMethod": "황으로 개질한 TiO2(S-TiO2)와 무개질 TiO2로 C3·C4 알코올(이소프로판올 등) 탈수 반응 성능을 비교하고, 원자 수준 구조 분석과 표면 분석으로 황 화학종을 규명. 제일원리 분자동역학(AIMD) 모사로 두 촉매의 반응 경로를 비교",
+    "findings": [
+     "140 °C에서 S-TiO2의 이소프로판올 소비 속도는 TiO2의 283배, 프로필렌 생성 속도는 1,430배",
+     "황이 격자 산소 자리를 일부 치환해 Ti–S 국소 결합을 만들고 표면에는 황산염(SO4²⁻)이 함께 존재하며, 이로 인해 공공(vacancy) 클러스터·배위 불포화 Ti 자리·수산기가 늘어 산성도가 높아짐",
+     "AIMD상 무개질 TiO2에서는 Ti–O 루이스 산·염기 쌍을 통한 단계적 E2 유사 경로가, S-TiO2에서는 말단 수산기(브뢴스테드 산)와 Ti(루이스 산)의 협동으로 단계적 E1 경로가 우세"
+    ],
+    "limitations": "초록상 장기 운전 안정성(황 유실·코크 생성), 수분·혼합 VOC가 공존하는 실제 배가스 조건 성능, 경제성 평가는 언급 없음 (근거: PubMed 수록 초록)",
+    "aiMethod": "해당 없음",
+    "benchmark": "VOC 처리 공정을 '분해'에서 '전환·회수'로 바꾸는 사례. 현장 적용 관점에서는 140 °C 수준의 저온 운전이 축열식 산화(RTO) 대비 에너지 절감 가능성을 보여 주지만, 원문에서 GHSV·입구 농도 조건, 수증기 공존 시 활성 유지, 황 성분의 장기 유지(재생 필요 여부), 올레핀 선택도와 회수 방법을 확인할 것. 브뢴스테드–루이스 산 협동이라는 설계 원리는 다른 산소화 VOC(에탄올·부탄올) 처리 촉매 개발에도 적용해 볼 수 있음",
+    "basis": "web"
+   },
+   "tags": [
+    "vocs",
+    "catalytic dehydration",
+    "tio2",
+    "sulfur modification",
+    "resource recovery",
+    "aimd"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129784",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Seven-year changes in VOC concentrations, sources, and disproportionate health risks at a petroleum refinery",
+   "authors": [
+    "Huang Zheng",
+    "Shaofei Kong",
+    "Congbo Song",
+    "Nan Chen",
+    "Bo Zhu"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-19",
+   "doi": "10.1016/j.envpol.2026.129784",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 7.0,
+   "termsAtmos": [
+    "health risks",
+    "voc"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "정유공장 VOC 농도·배출원·건강위험의 7년 변화를 추적한 장기 관측 연구 (초록 미확보)",
+    "question": "제목상 한 정유공장에서 7년간 VOC 농도와 배출원 구성이 어떻게 변했는지, 그리고 건강위험이 특정 성분·배출원에 불균형하게 쏠리는지를 다룬 연구로 보임",
+    "dataMethod": "제목상 7년간의 VOC 관측 자료에 배출원 해석과 건강위험 평가를 결합한 것으로 보임. 관측 지점·측정 방법·배출원 해석 모델(예: PMF 여부)은 확인하지 못함",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 확인 불가",
+    "aiMethod": "제목에서는 확인되지 않음",
+    "benchmark": "산업 시설 VOC 장기 감시 사례로, 원문에서 배출원별 농도 기여와 건강위험 기여가 어떻게 다른지('불균형') 확인할 것. 농도 기준이 아닌 위해도 기준으로 저감 우선순위(예: 벤젠 등 발암성 성분 배출 공정)를 정하는 근거로 쓸 수 있고, 7년 동안 시행된 저감 조치의 효과가 추세에 드러나는지도 볼 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "vocs",
+    "petroleum refinery",
+    "source apportionment",
+    "health risk",
+    "long-term trend"
+   ],
+   "n": 2,
+   "featured": true
+  }
+ ]
+}

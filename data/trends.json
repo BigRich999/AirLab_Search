@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T23:02+09:00",
+ "updated": "2026-12-19T23:01+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 259,
- "baseN": 622,
+ "recentN": 257,
+ "baseN": 626,
  "weekly": [
   {
    "week": "2026-W36",
@@ -98,34 +98,34 @@
   {
    "week": "2026-W51",
    "AI×대기환경": 2,
-   "대기환경": 40,
+   "대기환경": 42,
    "AI×환경(벤치마킹)": 6
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 82
+   "n": 81
   },
   {
    "term": "pm2.5",
-   "n": 41
-  },
-  {
-   "term": "ozone",
-   "n": 34
+   "n": 40
   },
   {
    "term": "machine learning",
    "n": 33
   },
   {
-   "term": "no2",
-   "n": 21
+   "term": "ozone",
+   "n": 33
   },
   {
    "term": "volatile organic compound",
-   "n": 20
+   "n": 21
+  },
+  {
+   "term": "no2",
+   "n": 21
   },
   {
    "term": "air quality",
@@ -169,91 +169,91 @@
    "term": "carbon capture",
    "recent": 3,
    "base": 0,
-   "ratio": 9.58
+   "ratio": 9.72
   },
   {
    "term": "net-zero",
    "recent": 3,
    "base": 0,
-   "ratio": 9.58
+   "ratio": 9.72
   },
   {
    "term": "sulfur dioxide",
    "recent": 3,
    "base": 1,
-   "ratio": 4.79
+   "ratio": 4.86
   },
   {
    "term": "interpretability",
    "recent": 3,
    "base": 2,
-   "ratio": 3.19
+   "ratio": 3.24
   },
   {
    "term": "exposure assessment",
    "recent": 3,
    "base": 2,
-   "ratio": 3.19
+   "ratio": 3.24
   },
   {
    "term": "health impact",
    "recent": 5,
    "base": 4,
-   "ratio": 2.88
+   "ratio": 2.92
   },
   {
    "term": "data assimilation",
    "recent": 5,
    "base": 4,
-   "ratio": 2.88
+   "ratio": 2.92
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 5,
-   "ratio": 2.8
+   "ratio": 2.84
   },
   {
    "term": "greenhouse gas",
    "recent": 11,
    "base": 13,
-   "ratio": 2.05
+   "ratio": 2.08
   },
   {
    "term": "satellite retrieval",
    "recent": 4,
    "base": 5,
-   "ratio": 2.0
+   "ratio": 2.03
   },
   {
    "term": "generative",
    "recent": 3,
    "base": 4,
-   "ratio": 1.92
+   "ratio": 1.94
   },
   {
    "term": "photochemistry",
    "recent": 4,
    "base": 6,
-   "ratio": 1.71
+   "ratio": 1.74
   },
   {
    "term": "haze",
    "recent": 8,
    "base": 12,
-   "ratio": 1.66
+   "ratio": 1.68
   },
   {
    "term": "new particle formation",
    "recent": 9,
    "base": 14,
-   "ratio": 1.6
+   "ratio": 1.62
   },
   {
    "term": "tropomi",
    "recent": 9,
    "base": 14,
-   "ratio": 1.6
+   "ratio": 1.62
   }
  ],
  "aiMethods": [
@@ -321,7 +321,7 @@
   },
   {
    "j": "Environ. Pollut.",
-   "n": 26
+   "n": 27
   },
   {
    "j": "AMT",
@@ -329,7 +329,7 @@
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 24
+   "n": 23
   },
   {
    "j": "J. Clean. Prod.",
@@ -341,7 +341,7 @@
   },
   {
    "j": "Atmos. Res.",
-   "n": 9
+   "n": 7
   },
   {
    "j": "EER",
@@ -350,7 +350,7 @@
  ],
  "categories": {
   "AI×대기환경": 22,
-  "대기환경": 195,
+  "대기환경": 193,
   "AI×환경(벤치마킹)": 42
  },
  "focusN": 12,
@@ -362,6 +362,10 @@
   {
    "term": "net-zero",
    "n": 3
+  },
+  {
+   "term": "catalytic oxidation",
+   "n": 2
   },
   {
    "term": "carbon neutrality",
@@ -397,10 +401,6 @@
   },
   {
    "term": "carbon reduction",
-   "n": 1
-  },
-  {
-   "term": "so2 adsorption",
    "n": 1
   }
  ]

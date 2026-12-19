@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-18T23:02+09:00",
+ "updated": "2026-12-19T23:01+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-19",
+   "headline": "알코올계 VOC를 태우지 않고 올레핀으로 바꾸는 황 개질 TiO2 촉매와 정유공장 VOC 7년 변화·건강위험 평가",
+   "counts": {
+    "journals": 2,
+    "preprints": 0,
+    "detailed": 2,
+    "titleOnly": 0,
+    "fetchedNew": 20,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 2,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins",
+    "Seven-year changes in VOC concentrations, sources, and disproportionate health risks at a petroleum refinery"
+   ]
+  },
   {
    "date": "2026-12-18",
    "headline": "선박 연료 황 규제의 대기질 효과 평가와 위성·역모델로 다시 따져 보는 메탄·블랙카본 배출량, 생물기원 VOC의 2차 에어로졸 영향",
@@ -282,8 +303,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 147,
-  "catalog": 914,
-  "days": 12
+  "published": 149,
+  "catalog": 916,
+  "days": 13
  }
 }
