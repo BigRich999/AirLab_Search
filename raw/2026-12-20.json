@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-20",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-20T02:34+09:00",
+   "fetched": 647,
+   "new": 6,
+   "added": 2,
+   "via": [
+    "Crossref(547)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1021/acs.est.6c11117",
+   "category": "대기환경",
+   "score": 10.7,
+   "score_atmos": 9.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "air quality",
+    "health impacts",
+    "particulate matter",
+    "ultrafine particles"
+   ],
+   "terms_ai": [],
+   "title": "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
+   "authors": [
+    "Georgia M. Gamble",
+    "Roger Teoh",
+    "Teresa D. Tetley",
+    "Marc E. J. Stettler"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journal_abbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pub_date": "2026-12-19",
+   "created": "2026-12-19",
+   "doi": "10.1021/acs.est.6c11117",
+   "doi_url": "https://doi.org/10.1021/acs.est.6c11117",
+   "url": "https://doi.org/10.1021/acs.est.6c11117",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": false,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.atmosenv.2026.122581",
+   "category": "대기환경",
+   "score": 6.3,
+   "score_atmos": 4.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "air pollution"
+   ],
+   "terms_ai": [],
+   "title": "Interactions between Synoptic Weather Systems and Complex Terrain Shaping Air Pollution Events over Taiwan: Insights from KPEx Observations and Modeling",
+   "authors": [
+    "Hsin-Chih Lai",
+    "Wei-Hao Hong",
+    "Yu-Lun Ho",
+    "Li-Wei Lai",
+    "Sheng-Hsiang Wang",
+    "Neng-Huei Lin"
+   ],
+   "journal": "Atmospheric Environment",
+   "journal_abbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-19",
+   "doi": "10.1016/j.atmosenv.2026.122581",
+   "doi_url": "https://doi.org/10.1016/j.atmosenv.2026.122581",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122581",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosenv.2026.122581",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-19 22:58 ~ 2026-12-20 02:34 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 6,
+  "journals": 2,
+  "preprints": 0,
+  "noAbstract": 1,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-20T02:34+09:00"
+}
