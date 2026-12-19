@@ -12,15 +12,120 @@
     "Crossref(575)",
     "arXiv(100)"
    ]
+  },
+  {
+   "at": "2026-12-19T22:58+09:00",
+   "fetched": 691,
+   "new": 16,
+   "added": 2,
+   "via": [
+    "Crossref(591)",
+    "arXiv(100)"
+   ]
   }
  ],
- "items": [],
- "window": "2026-12-18 22:58 ~ 2026-12-19 03:03 (KST, 신규 등록 기준)",
+ "items": [
+  {
+   "id": "10.1021/acs.est.6c10274",
+   "category": "대기환경",
+   "score": 7.0,
+   "score_atmos": 4.8,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "vocs",
+    "volatile organic compounds"
+   ],
+   "terms_ai": [],
+   "title": "Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins",
+   "authors": [
+    "Honghong Zhang",
+    "Ning Liu",
+    "Peijie Ma",
+    "Xiang Liu",
+    "Zhiwei Wang",
+    "Lu Wei",
+    "Zhiquan Hou",
+    "Yuxi Liu",
+    "Hongxing Dai",
+    "Zhenxia Zhao",
+    "Daojian Cheng",
+    "Liangshi Wang",
+    "Jiguang Deng"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journal_abbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pub_date": "2026-12-19",
+   "created": "2026-12-19",
+   "doi": "10.1021/acs.est.6c10274",
+   "doi_url": "https://doi.org/10.1021/acs.est.6c10274",
+   "url": "https://doi.org/10.1021/acs.est.6c10274",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": false,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 1.0,
+   "terms_focus": [
+    "catalytic oxidation"
+   ]
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129784",
+   "category": "대기환경",
+   "score": 7.0,
+   "score_atmos": 6.0,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "health risks",
+    "voc"
+   ],
+   "terms_ai": [],
+   "title": "Seven-year changes in VOC concentrations, sources, and disproportionate health risks at a petroleum refinery",
+   "authors": [
+    "Huang Zheng",
+    "Shaofei Kong",
+    "Congbo Song",
+    "Nan Chen",
+    "Bo Zhu"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-19",
+   "doi": "10.1016/j.envpol.2026.129784",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129784",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-18 22:58 ~ 2026-12-19 22:58 (KST, 신규 등록 기준)",
  "counts": {
-  "fetchedNew": 4,
-  "journals": 0,
+  "fetchedNew": 20,
+  "journals": 2,
   "preprints": 0,
-  "noAbstract": 0,
+  "noAbstract": 1,
   "focus": 0
  },
  "access": {
@@ -33,5 +138,5 @@
   "acs": false,
   "ams": false
  },
- "generatedAt": "2026-12-19T03:03+09:00"
+ "generatedAt": "2026-12-19T22:58+09:00"
 }
