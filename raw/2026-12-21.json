@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-21",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-21T02:42+09:00",
+   "fetched": 651,
+   "new": 11,
+   "added": 2,
+   "via": [
+    "Crossref(551)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.atmosres.2026.109516",
+   "category": "대기환경",
+   "score": 5.2,
+   "score_atmos": 3.6,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "aerosols"
+   ],
+   "terms_ai": [],
+   "title": "Radiative energy redistribution, precipitation responses, and climate-mode modulation by Biomass-burning aerosols in Southeast Asia",
+   "authors": [
+    "Chenyang Zhao",
+    "Xinyu Han",
+    "Yaoqian Zhong",
+    "Jianwu Shi",
+    "Ping Ning"
+   ],
+   "journal": "Atmospheric Research",
+   "journal_abbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-19",
+   "doi": "10.1016/j.atmosres.2026.109516",
+   "doi_url": "https://doi.org/10.1016/j.atmosres.2026.109516",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109516",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosres.2026.109516",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.jclepro.2026.150132",
+   "category": "AI×환경(벤치마킹)",
+   "score": 5.1,
+   "score_atmos": 0.0,
+   "score_ai": 4.5,
+   "terms_atmos": [],
+   "terms_ai": [
+    "machine learning"
+   ],
+   "title": "Integrating machine learning models and metabolomics to decode habitat suitability and quality in medicinal Atractylodes",
+   "authors": [
+    "Dehua Wu",
+    "Siqi Liu",
+    "Xue Jiang",
+    "Tielin Wang",
+    "Binbin Yan",
+    "Feng Xiong",
+    "Zhixian Jing",
+    "Chengcai Zhang",
+    "Hongyang Wang",
+    "Yiheng Wang",
+    "Chuanzhi Kang",
+    "Lanping Guo"
+   ],
+   "journal": "Journal of Cleaner Production",
+   "journal_abbr": "J. Clean. Prod.",
+   "publisher": "Elsevier",
+   "jif": 10.7,
+   "pub_date": "2027-01-01",
+   "created": "2026-12-19",
+   "doi": "10.1016/j.jclepro.2026.150132",
+   "doi_url": "https://doi.org/10.1016/j.jclepro.2026.150132",
+   "url": "https://doi.org/10.1016/j.jclepro.2026.150132",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.jclepro.2026.150132",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-20 02:34 ~ 2026-12-21 02:42 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 11,
+  "journals": 2,
+  "preprints": 0,
+  "noAbstract": 2,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-21T02:42+09:00"
+}
