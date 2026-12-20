@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-19T23:01+09:00",
+ "updated": "2026-12-20T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-20",
+   "headline": "공항 풍하측 초미세입자가 폐포 상피세포 염증을 키운다는 실험 근거와 대만 복잡지형·종관기상의 오염사례 분석",
+   "counts": {
+    "journals": 2,
+    "preprints": 0,
+    "detailed": 2,
+    "titleOnly": 0,
+    "fetchedNew": 6,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 2,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
+    "Interactions between Synoptic Weather Systems and Complex Terrain Shaping Air Pollution Events over Taiwan: Insights from KPEx Observations and Modeling"
+   ]
+  },
   {
    "date": "2026-12-19",
    "headline": "알코올계 VOC를 태우지 않고 올레핀으로 바꾸는 황 개질 TiO2 촉매와 정유공장 VOC 7년 변화·건강위험 평가",
@@ -294,6 +315,13 @@
  ],
  "weekly": [
   {
+   "id": "2026-W51",
+   "period": "week",
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "summary": "이번 주(12/14~20)에는 7일간 65편이 수록됐고, 🎯 연구 초점 표시 논문 5편에 내용상 배출 저감 관련 논문 3편이 더해졌습니다. 암모니아 선박 엔진의 실린더 내 SNCR, 알코올계 VOC의 올레핀 전환 촉매, 하이드레이트·직접공기포집(DAC) 기반 CO2 포집, 한국 도로수송 탄소중립의 대기오염 동반 감축처럼 '저감'과 '탄소중립'을 함께 다루는 연구가 많았습니다. 대기화학 쪽에서는 SO3·아민이 관여하는 황산염·신규 입자 생성 계산 연구와 분자 수준 2차 유기 에어로졸(SOA) 측정이 이어졌고, 중국 북부 PM2.5가 연소·황산염 중심에서 질산염 중심으로 바뀌는 장기 관측도 나왔습니다. 주말(12/19~20)에는 수집분이 2편씩에 그쳤고, AI 관련 논문은 초록을 확보하지 못한 프리프린트가 많아 제목 수준 확인에 그친 경우가 적지 않습니다."
+  },
+  {
    "id": "2026-W50",
    "period": "week",
    "from": "2026-12-07",
@@ -303,8 +331,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 149,
-  "catalog": 916,
-  "days": 13
+  "published": 151,
+  "catalog": 918,
+  "days": 14
  }
 }

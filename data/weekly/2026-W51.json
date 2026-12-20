@@ -1,0 +1,27 @@
+{
+  "period": "week",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "publishedOn": "2026-12-20",
+  "summary": "이번 주(12/14~20)에는 7일간 65편이 수록됐고, 🎯 연구 초점 표시 논문 5편에 내용상 배출 저감 관련 논문 3편이 더해졌습니다. 암모니아 선박 엔진의 실린더 내 SNCR, 알코올계 VOC의 올레핀 전환 촉매, 하이드레이트·직접공기포집(DAC) 기반 CO2 포집, 한국 도로수송 탄소중립의 대기오염 동반 감축처럼 '저감'과 '탄소중립'을 함께 다루는 연구가 많았습니다. 대기화학 쪽에서는 SO3·아민이 관여하는 황산염·신규 입자 생성 계산 연구와 분자 수준 2차 유기 에어로졸(SOA) 측정이 이어졌고, 중국 북부 PM2.5가 연소·황산염 중심에서 질산염 중심으로 바뀌는 장기 관측도 나왔습니다. 주말(12/19~20)에는 수집분이 2편씩에 그쳤고, AI 관련 논문은 초록을 확보하지 못한 프리프린트가 많아 제목 수준 확인에 그친 경우가 적지 않습니다.",
+  "hotTopics": [
+    "🎯 배출 저감·자원화 공정: 암모니아 후분사 SNCR로 선박 엔진 NOx 약 60% 저감(12/16 #1), 황 개질 TiO2로 알코올계 VOC를 140 °C에서 올레핀으로 전환(12/19 #1), 니켈 잔재 수소 배소와 동시 탈황(12/14 #1, 초록 미확보), 선박 연료 황 규제의 대기질 효과 측정(12/18 #1, 초록 미확보)",
+    "🎯 탄소저감과 대기질 동반 효과: 건물 공조 결합 DAC 리뷰(12/15 #1), 하이드레이트 기반 연소 전 CO2 포집 경제성·전과정평가(12/16 #2), 한국 도로수송 탄소중립 대책의 불균등한 오염물질 동반 감축(12/17 #1) — 최근 4주 키워드에서 'carbon capture'·'net-zero'가 기준선 대비 9.7배",
+    "2차 무기 에어로졸과 신규 입자 생성: 질산황산·벤조산 황산 무수물이 황산–암모니아 핵생성을 촉진(12/17 #5·#6), 아민 오존화 산물의 황산염 생성 촉진(12/14 #2) — 'sulfur dioxide' 4.9배",
+    "PM2.5 구조 전환: 중국 북부 배경지점에서 연소 기여 43.37%→13.74%, 질산염/황산염 비 0.64→2.08(12/17 #3) — 황 저감 이후 질소산화물·암모니아 관리가 다음 과제임을 시사",
+    "배출원별 건강 영향: 공항 풍하측 초미세입자의 폐포 상피세포 IL-6 57% 증가(12/20 #1), 흡입 블랙카본의 우울 유사 행동(12/18 #8), 분만 전 PM2.5·NO2 노출과 신생아 가사(12/15 #6) — 'health impact' 3.4배"
+  ],
+  "aiMethods": "이번 주 AI×대기환경 논문은 2편으로 적었고, 핵심은 '평가 방법'이었습니다. 불가리아 5개 도시 NO2 예측(12/17 #4)은 GBDT 교차검증 R²가 도로망 지표를 넣으면 0.631→0.659로 오르지만, 부트스트랩 구간으로 보면 유의한 개선은 랜덤포레스트뿐이라는 점을 함께 보고해 '평균 성능 향상'만으로 변수 효과를 주장하지 않는 검증 설계가 벤치마킹할 만합니다. 도시 간 운영 오존 예보 격차를 하이브리드 AI로 줄인 연구(12/14 #3)와 종합 오차가 과소예측을 가린다는 프리프린트(12/17 #13)는 초록 미확보라 원문 확인이 필요합니다. 'interpretability'(3.2배)와 'data assimilation'(2.9배) 키워드 증가가 이어지고 있습니다.",
+  "readingList": [
+    {"date": "2026-12-16", "n": 1, "title": "Ammonia as a Marine Fuel: Trapping NO x Emissions inside the Engine through Selective Noncatalytic Reduction (SNCR)", "why": "🎯 후처리 없이 실린더 안에서 NOx를 약 60% 줄이고 IMO Tier III 대응 가능성을 보인 연구. 무탄소 연료 전환 시 NOx·NH3·N2O 상충 관계를 정량적으로 보여 줌"},
+    {"date": "2026-12-19", "n": 1, "title": "Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins", "why": "🎯 VOC를 태우지 않고 올레핀으로 회수하는 저온 촉매 설계 원리(브뢴스테드–루이스 산 협동). 산업 배가스 VOC 처리의 대안 공정으로 검토할 만함"},
+    {"date": "2026-12-17", "n": 1, "title": "Uneven co-benefits of carbon neutrality measures in reducing air pollutant emissions: Evidence from South Korea's road transport sector", "why": "🎯 국내 도로수송 탄소중립 대책별로 대기오염물질 동반 감축 효과가 다르다는 연구. 초록 미확보라 원문에서 대책별 감축량을 확인할 것"},
+    {"date": "2026-12-17", "n": 3, "title": "Decadal transition in the source structure of PM 2.5 at a coastal background site in North China: weakening combustion and nitrate amplification during high-PM 2.5 conditions", "why": "황 저감 이후 고농도 PM2.5가 질산염 주도로 바뀌는 과정을 12년 자료로 보여 줌. 국내 겨울철 고농도 대책(NOx·NH3 관리)에 직접 시사점"},
+    {"date": "2026-12-15", "n": 3, "title": "Wintertime VOC concentration measurements in a Northern traffic supersite demonstrate the role of anthropogenic terpene emissions in VOC chemistry", "why": "질량 1% 미만의 테르펜이 O3·NO3 반응성의 절반 이상을 차지 — VOC 저감 우선순위를 농도가 아닌 반응성으로 정해야 한다는 지난주 흐름과 이어짐"}
+  ],
+  "nextActions": [
+    "VOC 처리 공정 비교 시 산화 분해(RTO·촉매 산화)와 전환·회수(12/19 #1) 경로를 에너지 소비·운전 온도·부산물 기준으로 나란히 정리해 보기",
+    "NOx 저감 기술 평가 항목에 NH3 슬립과 N2O 생성을 함께 넣어, 암모니아 연료·SNCR 적용 시 2차 오염물질 상충을 점검하기(12/16 #1 참고)",
+    "국내 고농도 PM2.5 사례에서 질산염/황산염 비 추이를 계산해 중국 북부(0.64→2.08)와 같은 질산염 주도 전환이 나타나는지 확인하고, 저감 대상(NOx·NH3) 우선순위에 반영하기"
+  ]
+}

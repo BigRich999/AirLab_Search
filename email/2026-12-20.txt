@@ -1,0 +1,21 @@
+[AirLab Daily] 12월 20일 (일)
+공항 풍하측 초미세입자가 폐포 상피세포 염증을 키운다는 실험 근거와 대만 복잡지형·종관기상의 오염사례 분석
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-20
+
+- 배출원별 입자 독성 비교: 런던 개트윅 공항 풍하측에서 공항 방향 바람일 때 입자 개수 농도가 4.0배 높았고, 이 시료가 폐포 상피세포의 IL-6 분비를 57% 늘림 — 규제 기준 이하 농도에서도 염증 반응 확인 [1]
+- 기상·지형과 오염사례: 대만에서 종관 기상계와 복잡지형의 상호작용이 대기오염 사례를 만드는 과정을 KPEx 관측·모델로 분석한 연구 [2](초록 미확보)
+- 일요일 새벽 수집분이라 필터를 통과한 신규 논문은 학술지 2편뿐이며 🎯 연구 초점·AI 활용 논문은 없음
+
+■ 정독 추천
+#1 Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium
+  Georgia M. Gamble, Roger Teoh, Teresa D. Tetley 외 1명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c11117
+  요약: 공항발 초미세입자는 도심 입자와 다른 염증 반응을 일으키며, 규제 기준 이하에서도 영향이 나타남
+
+#2 Interactions between Synoptic Weather Systems and Complex Terrain Shaping Air Pollution Events over Taiwan: Insights from KPEx Observations and Modeling
+  Hsin-Chih Lai, Wei-Hao Hong, Yu-Lun Ho 외 3명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122581
+  요약: 대만의 대기오염 사례를 만드는 종관 기상계와 복잡지형의 상호작용을 KPEx 관측·모델로 분석
+
+■ 함께 볼 논문 · 프리프린트

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T23:01+09:00",
+ "updated": "2026-12-20T22:59+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 257,
- "baseN": 626,
+ "recentN": 258,
+ "baseN": 627,
  "weekly": [
   {
    "week": "2026-W36",
@@ -98,7 +98,7 @@
   {
    "week": "2026-W51",
    "AI×대기환경": 2,
-   "대기환경": 42,
+   "대기환경": 44,
    "AI×환경(벤치마킹)": 6
   }
  ],
@@ -129,11 +129,15 @@
   },
   {
    "term": "air quality",
-   "n": 17
+   "n": 18
   },
   {
    "term": "source apportionment",
    "n": 15
+  },
+  {
+   "term": "air pollution",
+   "n": 14
   },
   {
    "term": "artificial intelligence",
@@ -141,10 +145,6 @@
   },
   {
    "term": "secondary organic aerosol",
-   "n": 13
-  },
-  {
-   "term": "air pollution",
    "n": 13
   },
   {
@@ -169,49 +169,49 @@
    "term": "carbon capture",
    "recent": 3,
    "base": 0,
-   "ratio": 9.72
+   "ratio": 9.7
   },
   {
    "term": "net-zero",
    "recent": 3,
    "base": 0,
-   "ratio": 9.72
+   "ratio": 9.7
   },
   {
    "term": "sulfur dioxide",
    "recent": 3,
    "base": 1,
-   "ratio": 4.86
+   "ratio": 4.85
+  },
+  {
+   "term": "health impact",
+   "recent": 6,
+   "base": 4,
+   "ratio": 3.39
   },
   {
    "term": "interpretability",
    "recent": 3,
    "base": 2,
-   "ratio": 3.24
+   "ratio": 3.23
   },
   {
    "term": "exposure assessment",
    "recent": 3,
    "base": 2,
-   "ratio": 3.24
-  },
-  {
-   "term": "health impact",
-   "recent": 5,
-   "base": 4,
-   "ratio": 2.92
+   "ratio": 3.23
   },
   {
    "term": "data assimilation",
    "recent": 5,
    "base": 4,
-   "ratio": 2.92
+   "ratio": 2.91
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 5,
-   "ratio": 2.84
+   "ratio": 2.83
   },
   {
    "term": "greenhouse gas",
@@ -223,7 +223,7 @@
    "term": "satellite retrieval",
    "recent": 4,
    "base": 5,
-   "ratio": 2.03
+   "ratio": 2.02
   },
   {
    "term": "generative",
@@ -235,7 +235,7 @@
    "term": "photochemistry",
    "recent": 4,
    "base": 6,
-   "ratio": 1.74
+   "ratio": 1.73
   },
   {
    "term": "haze",
@@ -313,11 +313,11 @@
   },
   {
    "j": "ES&T",
-   "n": 48
+   "n": 49
   },
   {
    "j": "Atmos. Environ.",
-   "n": 42
+   "n": 43
   },
   {
    "j": "Environ. Pollut.",
@@ -329,7 +329,7 @@
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 23
+   "n": 22
   },
   {
    "j": "J. Clean. Prod.",
@@ -350,7 +350,7 @@
  ],
  "categories": {
   "AI×대기환경": 22,
-  "대기환경": 193,
+  "대기환경": 194,
   "AI×환경(벤치마킹)": 42
  },
  "focusN": 12,
