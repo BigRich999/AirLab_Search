@@ -1,0 +1,42 @@
+[AirLab Daily] 12월 21일 (월)
+동중국 블랙카본의 '주간 주기'는 배출이 아닌 종관 정체·환기 교대의 산물이며, 겨울 HONO·여름 오존 극값의 기원을 다룬 연구가 이어짐
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-21
+
+- 종관 기상과 오염물 변동: 동중국 지역배경 지점의 1년 시간별 블랙카본(BC) 자료에서 1주 안팎의 다일(多日) 변동이 고정된 주간 배출 주기가 아니라 정체(BC 1.30 µg m⁻³)·환기(0.90 µg m⁻³) 수송 상태의 반복에서 나온다는 분석 [2], 베이징 여름 오존 극값에 성층권-대류권 교환(STE)이 관여한다는 연구 [3](초록 미확보)
+- 겨울철 산화제 수지: 습도로 활성화되고 암모니아(NH3)가 증폭하는 불균일 반응으로 겨울 아질산(HONO) 수지를 맞춘다는 연구 [1](초록 미확보) — 암모니아 저감이 2차 오염 전구체에 미치는 영향 관점에서 확인 가치
+- 배출원 표지를 이용한 에어로졸-구름 상호작용: ARM 동북대서양(ENA) 관측에서 구름응결핵(CCN) 급증과 24시간 역궤적으로 선박 배출 영향 사례를 골라내는 방법론 [4], 동남아 생물성 연소 에어로졸의 복사·강수 영향 [5](초록 미확보)
+- AI 기상·기후 모델 검증: AI 기후모델의 고온·건조 복합 극한 재현성 평가 [7], AI 기상모델 간 내부 표현 유사도 비교 [8], 스위스 km급 초해상도 기후 전망 [9] — 모두 초록 미확보
+- 🎯 연구 초점(저감·탄소저감·폐가스) 논문은 오늘 없음
+
+■ 정독 추천
+#1 Closing the Winter HONO Budget through Humidity-Activated, Ammonia-Enhanced Heterogeneous Formation
+  Kun Lan, Feng Ding, Yuxuan Song 외 15명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c08154
+  요약: 습도 활성·암모니아 증폭형 불균일 반응으로 겨울철 HONO 수지의 빈틈을 메우려는 연구(초록 미확보)
+
+#2 Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China
+  Shuo Ding, Dantong Liu, Jian Wu 외 3명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-18143-2026
+  요약: 동중국 블랙카본의 '1주 주기' 변동은 배출 주기가 아니라 종관 정체·환기 상태 교대의 결과
+
+#3 Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region
+  Zhixiong Chen, Xiushu Qie, Xiangting Zeng 외 12명 / npj Climate and Atmospheric Science (Springer Nature)
+  DOI: https://doi.org/10.1038/s41612-026-01631-1
+  요약: 베이징 대도시권 여름 대류권 오존 극값에 성층권-대류권 교환이 미치는 영향(초록 미확보)
+
+#4 Investigating aerosol-cloud interactions by fusing DOE ARM observations with ship tracks: A methodology
+  Haipeng Zhang, Tianle Yuan, Hua Song 외 2명 / Atmospheric Measurement Techniques (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/amt-19-8519-2026
+  요약: ARM 지상 관측에서 선박 배출 영향 사례를 골라 에어로졸-구름 상호작용을 분리하는 방법론
+
+#5 Radiative energy redistribution, precipitation responses, and climate-mode modulation by Biomass-burning aerosols in Southeast Asia
+  Chenyang Zhao, Xinyu Han, Yaoqian Zhong 외 2명 / Atmospheric Research (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosres.2026.109516
+  요약: 동남아 생물성 연소 에어로졸이 복사 에너지 재분배·강수·기후 모드에 주는 영향(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Integrating machine learning models and metabolomics to decode habitat suitability and quality in medicinal Atractylodes — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150132
+#7 An Evaluation of Hot and Dry Compound Extremes in AI Climate Models — arXiv https://arxiv.org/abs/2612.31133
+#8 Representational Similarity Across AI Weather Models — arXiv https://arxiv.org/abs/2612.30599
+#9 ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland — arXiv https://arxiv.org/abs/2612.31163

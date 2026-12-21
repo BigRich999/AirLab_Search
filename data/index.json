@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-20T22:59+09:00",
+ "updated": "2026-12-21T23:03+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-21",
+   "headline": "동중국 블랙카본의 '주간 주기'는 배출이 아닌 종관 정체·환기 교대의 산물이며, 겨울 HONO·여름 오존 극값의 기원을 다룬 연구가 이어짐",
+   "counts": {
+    "journals": 6,
+    "preprints": 3,
+    "detailed": 9,
+    "titleOnly": 0,
+    "fetchedNew": 32,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 5,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "Closing the Winter HONO Budget through Humidity-Activated, Ammonia-Enhanced Heterogeneous Formation",
+    "Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China",
+    "Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region"
+   ]
+  },
   {
    "date": "2026-12-20",
    "headline": "공항 풍하측 초미세입자가 폐포 상피세포 염증을 키운다는 실험 근거와 대만 복잡지형·종관기상의 오염사례 분석",
@@ -331,8 +353,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 151,
-  "catalog": 918,
-  "days": 14
+  "published": 160,
+  "catalog": 927,
+  "days": 15
  }
 }
