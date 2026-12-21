@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-22",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-22T06:38+09:00",
+   "fetched": 643,
+   "new": 24,
+   "added": 4,
+   "via": [
+    "Crossref(543)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.5194/amt-19-8547-2026",
+   "category": "AI×대기환경",
+   "score": 17.6,
+   "score_atmos": 6.0,
+   "score_ai": 7.0,
+   "terms_atmos": [
+    "air quality"
+   ],
+   "terms_ai": [
+    "machine learning",
+    "random forest"
+   ],
+   "title": "Machine learning calibration of low-cost air quality gas sensors",
+   "authors": [
+    "Vincent Langat",
+    "Giannis Ioannidis",
+    "Roubina Papaconstantinou",
+    "Spyros Bezantakos",
+    "Prashant Kumar",
+    "George Biskos"
+   ],
+   "journal": "Atmospheric Measurement Techniques",
+   "journal_abbr": "AMT",
+   "publisher": "Copernicus (EGU)",
+   "jif": 3.7,
+   "pub_date": "2026-12-21",
+   "created": "2026-12-21",
+   "doi": "10.5194/amt-19-8547-2026",
+   "doi_url": "https://doi.org/10.5194/amt-19-8547-2026",
+   "url": "https://doi.org/10.5194/amt-19-8547-2026",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129740",
+   "category": "대기환경",
+   "score": 6.4,
+   "score_atmos": 5.4,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "korea",
+    "pm2.5"
+   ],
+   "terms_ai": [],
+   "title": "Opposing meteorological modulation of source-region impacts on winter PM2.5 variability over South Korea from 2015 to 2024",
+   "authors": [
+    "Jae-Ho Choi",
+    "Yesol Cha",
+    "Eunbyeol Kwon",
+    "Chang-Keun Song"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2027-02-01",
+   "created": "2026-12-21",
+   "doi": "10.1016/j.envpol.2026.129740",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129740",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129740",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129740",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.jhazmat.2026.144578",
+   "category": "대기환경",
+   "score": 6.0,
+   "score_atmos": 5.4,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "china",
+    "emission inventory"
+   ],
+   "terms_ai": [],
+   "title": "High-resolution life-cycle emission inventory and ecological risk assessment of phthalate esters in China",
+   "authors": [
+    "Longtian Huang",
+    "Tengyun Ma",
+    "Wangqiu Liu",
+    "Fengmei Liu",
+    "Xiaoyu Luan",
+    "Zhaojie Cui",
+    "Wei Liu"
+   ],
+   "journal": "Journal of Hazardous Materials",
+   "journal_abbr": "J. Hazard. Mater.",
+   "publisher": "Elsevier",
+   "jif": 10.6,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-21",
+   "doi": "10.1016/j.jhazmat.2026.144578",
+   "doi_url": "https://doi.org/10.1016/j.jhazmat.2026.144578",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144578",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.jhazmat.2026.144578",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129735",
+   "category": "대기환경",
+   "score": 5.5,
+   "score_atmos": 4.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "particulate matter"
+   ],
+   "terms_ai": [],
+   "title": "Fire-driven mobilisation of boreal organic soil metals and heavy metal contaminants into smoke particulate matter and post-fire ash",
+   "authors": [
+    "Luke Richardson-Foulger",
+    "Martin Wooster",
+    "Mark Grosvenor",
+    "Mark de Jong",
+    "Colin McFayden",
+    "Daniel Schillereff",
+    "Chiara E.P. Bancone",
+    "Joshua Johnston"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-21",
+   "doi": "10.1016/j.envpol.2026.129735",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129735",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129735",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129735",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-21 22:58 ~ 2026-12-22 06:38 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 24,
+  "journals": 4,
+  "preprints": 0,
+  "noAbstract": 3,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-22T06:38+09:00"
+}
