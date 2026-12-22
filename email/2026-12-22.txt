@@ -1,0 +1,32 @@
+[AirLab Daily] 12월 22일 (화)
+저가 가스센서 ML 보정의 학습자료 설계 기준이 제시되고, 한국 겨울 PM2.5의 기상·배출원 지역 상호작용과 산불 연기 중금속 연구가 이어짐
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-22
+
+- 저가 센서 보정의 실무 기준: 전기화학식 CO·NO2·O3·SO2 센서를 기계학습(ML)으로 보정할 때 랜덤포레스트(RF)가 가장 좋았고, 2분 해상도 학습자료와 보정 주기별 최소 학습 비율(약 22~60%)을 EU 지시 기준과 연결해 제시 [1]
+- 한국 겨울 PM2.5 변동: 2015~2024년 겨울 PM2.5 변동에서 배출원 지역(source region) 영향에 기상이 상반된 방향으로 작용한다는 연구 [2](초록 미확보) — 국내 고농도 대책 효과 평가 시 기상 보정 관점에서 확인 가치
+- 새로운 배출 경로의 정량화: 중국 프탈레이트(PAEs) 전과정 배출 인벤토리와 생태 위해성 [3], 북방림 유기토양 금속이 산불 연기 입자·재로 이동하는 과정 [4] — 둘 다 초록 미확보
+- 🎯 연구 초점(저감·탄소저감·폐가스) 논문은 오늘 없음
+
+■ 정독 추천
+#1 Machine learning calibration of low-cost air quality gas sensors
+  Vincent Langat, Giannis Ioannidis, Roubina Papaconstantinou 외 3명 / Atmospheric Measurement Techniques (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/amt-19-8547-2026
+  요약: 저가 가스센서 ML 보정에서 RF가 최선, 학습자료 해상도·보정 주기별 필요 학습 비율까지 제시
+
+#2 Opposing meteorological modulation of source-region impacts on winter PM2.5 variability over South Korea from 2015 to 2024
+  Jae-Ho Choi, Yesol Cha, Eunbyeol Kwon 외 1명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129740
+  요약: 한국 겨울 PM2.5 변동에서 배출원 지역 영향을 기상이 상반되게 조절(2015~2024, 초록 미확보)
+
+#3 Fire-driven mobilisation of boreal organic soil metals and heavy metal contaminants into smoke particulate matter and post-fire ash
+  Luke Richardson-Foulger, Martin Wooster, Mark Grosvenor 외 5명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129735
+  요약: 북방림 산불이 유기토양 금속·중금속을 연기 입자와 재로 옮기는 과정(초록 미확보)
+
+#4 High-resolution life-cycle emission inventory and ecological risk assessment of phthalate esters in China
+  Longtian Huang, Tengyun Ma, Wangqiu Liu 외 4명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144578
+  요약: 중국 프탈레이트 에스터의 고해상도 전과정 배출 인벤토리와 생태 위해성 평가(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트

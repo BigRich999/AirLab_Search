@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-21T23:03+09:00",
+ "updated": "2026-12-22T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-22",
+   "headline": "저가 가스센서 ML 보정의 학습자료 설계 기준이 제시되고, 한국 겨울 PM2.5의 기상·배출원 지역 상호작용과 산불 연기 중금속 연구가 이어짐",
+   "counts": {
+    "journals": 4,
+    "preprints": 0,
+    "detailed": 4,
+    "titleOnly": 0,
+    "fetchedNew": 24,
+    "byCategory": {
+     "AI×대기환경": 1,
+     "대기환경": 3,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "Machine learning calibration of low-cost air quality gas sensors",
+    "Opposing meteorological modulation of source-region impacts on winter PM2.5 variability over South Korea from 2015 to 2024",
+    "Fire-driven mobilisation of boreal organic soil metals and heavy metal contaminants into smoke particulate matter and post-fire ash"
+   ]
+  },
   {
    "date": "2026-12-21",
    "headline": "동중국 블랙카본의 '주간 주기'는 배출이 아닌 종관 정체·환기 교대의 산물이며, 겨울 HONO·여름 오존 극값의 기원을 다룬 연구가 이어짐",
@@ -353,8 +375,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 160,
-  "catalog": 927,
-  "days": 15
+  "published": 164,
+  "catalog": 931,
+  "days": 16
  }
 }
