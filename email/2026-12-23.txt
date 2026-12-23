@@ -1,0 +1,50 @@
+[AirLab Daily] 12월 23일 (수)
+MethaneSAT 운영 XCH4 산출과 TROPOMI 중위도 대류권 오존 확장 등 위성 관측이 두드러지고, 파리 도시 플룸의 2차 갈색탄소 생성이 정량화됨
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-23
+
+- 🎯 연구 초점: Mn·Ce·Co 복합산화물/Al2O3 촉매 오존산화(catalytic ozonation)로 양돈 폐수의 잔류 항생제 제거와 유기질소 전환을 동시에 노린 연구 [1] — 초록 미확보, 대상은 폐가스가 아닌 폐수
+- 위성 기반 배출·오염 감시의 고도화: MethaneSAT의 첫 운영 XCH4 산출에서 줄무늬 잡음을 약 15 ppb에서 무작위 잡음 수준으로 낮추고 TROPOMI 대비 평균 편차 0.1 ppb [2], TROPOMI 구름 차분(CCD) 대류권 오존을 60°S~60°N으로 확장해 오존존데 대비 편차 0.6 DU [3]
+- 에어로졸의 2차 생성과 연직 구조: 파리 도시 유출 플룸이 6시간 수송 동안 광화학 노화로 '갈색화'(AAE 1.1→2.6)한다는 항공 관측 [4], 지표~성층권 전 구간 에어로졸 조성 모의에서 하부 성층권 2차 유기 에어로졸(SOA) 약 15% [6]
+- 배출원 기여 평가의 견고성 점검: 유럽 PM2.5 도시 아틀라스 3개 판을 비교해 도시 배출원 기여 결과가 얼마나 안정적인지 따진 연구 [5](초록 미확보)
+- 기후 모델의 에어로졸·구름 냉각: TaiESM1의 단파 에어로졸 유효복사강제력 −2.34 W m⁻² 중 에어로졸-구름 상호작용이 −2.00 W m⁻²로 CMIP6 중 강한 냉각 쪽 [8]
+
+■ 정독 추천
+#1 Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms
+  Yanchun Xiao, Jing Huang, Xiuxiang Ke 외 4명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144591
+  요약: Mn·Ce·Co 복합산화물/Al2O3 촉매 오존산화로 양돈 폐수 항생제 제거·유기질소 전환 동시 달성(초록 미확보)
+
+#2 Operational X CH 4 retrievals from MethaneSAT: demonstrating sensor performance for constraining regional methane emissions
+  Christopher Chan Miller, Sébastien Roche, Jonas S. Wilzewski 외 18명 / Atmospheric Measurement Techniques (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/amt-19-8561-2026
+  요약: MethaneSAT 첫 운영 XCH4 산출: 주요 오차원 4가지를 진단해 분지 규모 메탄 배출 제약 성능 입증
+
+#3 Extension of the S5P-TROPOMI CCD tropospheric ozone retrieval to mid-latitudes
+  Swathi Maratt Satheesan, Kai-Uwe Eichmann, Mark Weber 외 3명 / Atmospheric Measurement Techniques (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/amt-19-8607-2026
+  요약: TROPOMI 구름 차분(CCD) 대류권 오존 산출을 열대 밖 60°S~60°N으로 확장, 오존존데 대비 편차 0.6 DU
+
+#4 Chemical and optical signatures of light-absorbing carbonaceous aerosol ageing in the Paris urban plume from airborne observations
+  Alejandra Velazquez-Garcia, Chenjie Yu, Sarah Tinorua 외 18명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-18175-2026
+  요약: 파리 도시 유출 플룸이 6시간 광화학 노화로 갈색화 — 2차 갈색탄소(BrC) 생성이 흡광 증가 주도
+
+#5 How robust are urban source apportionment results? Lessons from three editions of the European PM2.5 Urban Atlas
+  Stefano Zauli-Sajani, Philippe. Thunis, Alexander de Meij 외 3명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122582
+  요약: 유럽 PM2.5 도시 아틀라스 3개 판 비교로 도시 배출원 기여 결과의 견고성 점검(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Global atmospheric aerosol distributions and chemical composition from the Earth's surface to the stratosphere — ACP https://doi.org/10.5194/acp-26-18217-2026
+#7 From physics to AI: a multidisciplinary review of contrail prediction models — ACP https://doi.org/10.5194/acp-26-18261-2026
+#8 Strong cloud-mediated aerosol cooling in TaiESM1 diagnosed using cloud radiative kernels and APRP decomposition — ACP https://doi.org/10.5194/acp-26-18159-2026
+#9 Reactivity with Selected Environmental Materials for Consequence Assessment of Large-Scale Ammonia Releases — Atmos. Environ. https://doi.org/10.1016/j.atmosenv.2026.122584
+#10 Bridging the exposure gap: Origin-associated differences in aerosol transfer dynamics and human exposure risks for natural and synthetic nicotine e-liquids — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144600
+#11 Machine Learning-Driven Prediction and Interpretable Optimization of Uranium Removal via Capacitive Deionization Using Carbonaceous Cathodes — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144564
+#12 Integrated AI-Assisted Mixture Risk Assessment and Embryo Toxicity Screening to Ecotoxicologically Assess a Scandinavian Fjord System — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129790
+#13 Carbon naturally darkens as it browns — arXiv https://arxiv.org/abs/2612.35289
+#14 Grey Swan Tropical Cyclone Risk in an AI Climate Emulator — arXiv https://arxiv.org/abs/2612.31813
+#15 JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model — arXiv https://arxiv.org/abs/2612.31711
+#16 Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment — arXiv https://arxiv.org/abs/2612.35333
+#17 Feather v1.0: A light-weight modular framework for reproducible Earth system model evaluation and traceable AI-assisted interpretation applied to the EERIE ensemble — arXiv https://arxiv.org/abs/2612.33615

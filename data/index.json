@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-22T22:59+09:00",
+ "updated": "2026-12-23T23:01+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-23",
+   "headline": "MethaneSAT 운영 XCH4 산출과 TROPOMI 중위도 대류권 오존 확장 등 위성 관측이 두드러지고, 파리 도시 플룸의 2차 갈색탄소 생성이 정량화됨",
+   "counts": {
+    "journals": 12,
+    "preprints": 5,
+    "detailed": 17,
+    "titleOnly": 0,
+    "fetchedNew": 61,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 9,
+     "AI×환경(벤치마킹)": 3
+    },
+    "focus": 1
+   },
+   "top": [
+    "Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms",
+    "Operational X CH 4 retrievals from MethaneSAT: demonstrating sensor performance for constraining regional methane emissions",
+    "Extension of the S5P-TROPOMI CCD tropospheric ozone retrieval to mid-latitudes"
+   ]
+  },
   {
    "date": "2026-12-22",
    "headline": "저가 가스센서 ML 보정의 학습자료 설계 기준이 제시되고, 한국 겨울 PM2.5의 기상·배출원 지역 상호작용과 산불 연기 중금속 연구가 이어짐",
@@ -375,8 +397,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 164,
-  "catalog": 931,
-  "days": 16
+  "published": 181,
+  "catalog": 948,
+  "days": 17
  }
 }
