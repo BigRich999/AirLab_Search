@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-23T23:01+09:00",
+ "updated": "2026-12-24T23:00+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-24",
+   "headline": "튀르키예 직접공기포집·저장(DACCS) 입지 선정과 해염 에어로졸발 기체상 PFCA가 눈에 띄고, 9편 중 8편은 초록 미확보로 제목 기반 수록",
+   "counts": {
+    "journals": 9,
+    "preprints": 0,
+    "detailed": 9,
+    "titleOnly": 0,
+    "fetchedNew": 45,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 8,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 1
+   },
+   "top": [
+    "Regional screening of prospective direct air carbon capture and storage deployment areas in Türkiye using picture fuzzy decision-making",
+    "Electrochemical Conversion of Volatile Ammonia at a Hydrogel-Regulated Three-Phase Interface for Sustainable and Decentralized Wastewater Remediation",
+    "Driving Factors and Implications of Long-Term Variations in Gaseous Sulfuric Acid Concentrations in Urban Beijing"
+   ]
+  },
   {
    "date": "2026-12-23",
    "headline": "MethaneSAT 운영 XCH4 산출과 TROPOMI 중위도 대류권 오존 확장 등 위성 관측이 두드러지고, 파리 도시 플룸의 2차 갈색탄소 생성이 정량화됨",
@@ -397,8 +419,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 181,
-  "catalog": 948,
-  "days": 17
+  "published": 190,
+  "catalog": 957,
+  "days": 18
  }
 }

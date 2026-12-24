@@ -1,0 +1,41 @@
+[AirLab Daily] 12월 24일 (목)
+튀르키예 직접공기포집·저장(DACCS) 입지 선정과 해염 에어로졸발 기체상 PFCA가 눈에 띄고, 9편 중 8편은 초록 미확보로 제목 기반 수록
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-24
+
+- 🎯 연구 초점: 튀르키예에서 직접공기포집·저장(DACCS) 후보 지역을 픽처 퍼지(picture fuzzy) 다기준 의사결정으로 선별한 연구 [1] — 초록 미확보, 탄소저감 기술의 입지 평가 관점
+- 오염물질 저감·전환 기술: 하이드로젤로 조절한 삼상 계면에서 휘발성 암모니아를 전기화학적으로 전환해 분산형 폐수 처리를 노린 연구 [2](초록 미확보), 베이징 도심 기체상 황산 농도의 장기 변동 요인 분석 [3](초록 미확보)
+- 새로운 대기 오염원 규명: 해염 에어로졸(SSA) 속 과불화카복실산(PFCA)이 입자의 낮은 pH 때문에 기체상으로 분배되며, 기체상 양이 입자상보다 클 수 있다는 북대서양 동부 관측·실험 결과 [4]
+- 에어로졸의 수송·연직 분포: 비행선 직접 관측으로 본 히말라야 횡단 중층 대류권 블랙카본(BC) 수송 [5], CALIPSO·VIIRS 기반 전 지구 연기 에어로졸의 시공간·연직 변동 [6], 식물 유래 나노소포의 생물 에어로졸·빙정핵 활성 [7] (모두 초록 미확보)
+
+■ 정독 추천
+#1 Regional screening of prospective direct air carbon capture and storage deployment areas in Türkiye using picture fuzzy decision-making
+  Elif Yilmaz, Ertugrul Ayyildiz / Journal of Cleaner Production (Elsevier)
+  DOI: https://doi.org/10.1016/j.jclepro.2026.150242
+  요약: 픽처 퍼지 다기준 의사결정으로 튀르키예의 DACCS 유망 입지를 지역 단위로 선별(초록 미확보)
+
+#2 Electrochemical Conversion of Volatile Ammonia at a Hydrogel-Regulated Three-Phase Interface for Sustainable and Decentralized Wastewater Remediation
+  Kun Zhang, Jingjing Wang, Chengyu Yang 외 1명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c14447
+  요약: 하이드로젤로 조절한 삼상 계면에서 휘발성 암모니아를 전기화학 전환하는 분산형 폐수 처리(초록 미확보)
+
+#3 Driving Factors and Implications of Long-Term Variations in Gaseous Sulfuric Acid Concentrations in Urban Beijing
+  Mian Liu, Wei Ma, Yishuo Guo 외 20명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c07753
+  요약: 베이징 도심 기체상 황산 농도의 장기 변동을 이끈 요인과 그 함의 분석(초록 미확보)
+
+#4 Sea spray aerosol as a newly identified source of atmospheric gas-phase perfluoroalkyl carboxylic acids
+  Sneha Aggarwal, Matthew Salter, Olga Garmash 외 7명 / Atmospheric Chemistry and Physics (Copernicus (EGU))
+  DOI: https://doi.org/10.5194/acp-26-18325-2026
+  요약: 해염 에어로졸 속 PFCA가 낮은 입자 pH로 기체상에 분배돼 새 대기 PFCA 공급원이 됨
+
+#5 Mid-Tropospheric Transport of Black Carbon across the Himalayas Revealed by Direct Airship Observations
+  Baiqing Xu, Mo Wang, Jing Gao 외 1명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10754
+  요약: 비행선 직접 관측으로 히말라야를 넘는 중층 대류권 블랙카본 수송을 포착(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Global spatiotemporal and vertical variability of smoke aerosols based on CALIPSO and VIIRS observations — Atmos. Res. https://doi.org/10.1016/j.atmosres.2026.109525
+#7 Plant-Derived Nanovesicles as Bioaerosols: Aerosolization, Environmental Aging, and Ice-Nucleating Activity — ES&T https://doi.org/10.1021/acs.est.6c09863
+#8 Adherence to national particulate matter protective behavior guidelines and environmental contaminant concentrations in young children: the Ko-CHENS cohort study — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144609
+#9 Reaction-route-aware machine learning improves prediction reliability in spent NCM battery recycling — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150201
