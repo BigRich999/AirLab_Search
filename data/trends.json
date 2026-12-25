@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T23:00+09:00",
+ "updated": "2026-12-25T23:02+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
  "recentN": 245,
- "baseN": 671,
+ "baseN": 677,
  "weekly": [
   {
    "week": "2026-W37",
@@ -98,18 +98,18 @@
   {
    "week": "2026-W52",
    "AI×대기환경": 1,
-   "대기환경": 24,
+   "대기환경": 30,
    "AI×환경(벤치마킹)": 4
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 78
+   "n": 76
   },
   {
    "term": "pm2.5",
-   "n": 36
+   "n": 40
   },
   {
    "term": "ozone",
@@ -128,7 +128,7 @@
    "n": 17
   },
   {
-   "term": "secondary organic aerosol",
+   "term": "air pollution",
    "n": 13
   },
   {
@@ -140,7 +140,7 @@
    "n": 12
   },
   {
-   "term": "air pollution",
+   "term": "secondary organic aerosol",
    "n": 12
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "term": "artificial intelligence",
-   "n": 11
+   "n": 10
   },
   {
    "term": "ammonia",
@@ -169,91 +169,91 @@
    "term": "carbon capture",
    "recent": 4,
    "base": 0,
-   "ratio": 13.66
-  },
-  {
-   "term": "health impact",
-   "recent": 6,
-   "base": 4,
-   "ratio": 3.82
-  },
-  {
-   "term": "data assimilation",
-   "recent": 5,
-   "base": 4,
-   "ratio": 3.28
+   "ratio": 13.78
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 5,
-   "ratio": 3.19
+   "ratio": 3.22
+  },
+  {
+   "term": "health impact",
+   "recent": 5,
+   "base": 5,
+   "ratio": 2.76
   },
   {
    "term": "ammonia",
    "recent": 9,
    "base": 11,
-   "ratio": 2.28
+   "ratio": 2.3
   },
   {
    "term": "atmospheric oxidation",
    "recent": 4,
    "base": 5,
-   "ratio": 2.28
+   "ratio": 2.3
+  },
+  {
+   "term": "data assimilation",
+   "recent": 4,
+   "base": 5,
+   "ratio": 2.3
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "recent": 9,
    "base": 12,
-   "ratio": 2.1
+   "ratio": 2.12
   },
   {
    "term": "greenhouse gas",
    "recent": 11,
    "base": 15,
-   "ratio": 2.05
+   "ratio": 2.07
   },
   {
    "term": "photochemistry",
    "recent": 4,
    "base": 6,
-   "ratio": 1.95
+   "ratio": 1.97
   },
   {
    "term": "emission inventory",
    "recent": 3,
    "base": 5,
-   "ratio": 1.82
+   "ratio": 1.84
   },
   {
    "term": "haze",
    "recent": 8,
    "base": 13,
-   "ratio": 1.76
+   "ratio": 1.77
   },
   {
    "term": "vocs",
    "recent": 5,
    "base": 9,
-   "ratio": 1.64
-  },
-  {
-   "term": "tropomi",
-   "recent": 9,
-   "base": 16,
-   "ratio": 1.61
+   "ratio": 1.65
   },
   {
    "term": "satellite retrieval",
    "recent": 3,
    "base": 6,
-   "ratio": 1.56
+   "ratio": 1.57
+  },
+  {
+   "term": "new particle formation",
+   "recent": 8,
+   "base": 16,
+   "ratio": 1.46
   },
   {
    "term": "black carbon",
    "recent": 11,
-   "base": 21,
-   "ratio": 1.49
+   "base": 22,
+   "ratio": 1.44
   }
  ],
  "aiMethods": [
@@ -263,7 +263,7 @@
   },
   {
    "term": "artificial intelligence",
-   "n": 11
+   "n": 10
   },
   {
    "term": "tree ensemble (rf/gbm)",
@@ -279,14 +279,10 @@
   },
   {
    "term": "data assimilation",
-   "n": 5
+   "n": 4
   },
   {
    "term": "explainable",
-   "n": 3
-  },
-  {
-   "term": "data-driven",
    "n": 3
   },
   {
@@ -302,6 +298,10 @@
    "n": 2
   },
   {
+   "term": "data-driven",
+   "n": 2
+  },
+  {
    "term": "convolutional",
    "n": 2
   }
@@ -309,26 +309,26 @@
  "journals": [
   {
    "j": "ACP",
-   "n": 52
+   "n": 51
   },
   {
    "j": "ES&T",
-   "n": 42
+   "n": 44
   },
   {
    "j": "Atmos. Environ.",
-   "n": 38
+   "n": 36
   },
   {
    "j": "Environ. Pollut.",
-   "n": 25
-  },
-  {
-   "j": "AMT",
-   "n": 24
+   "n": 26
   },
   {
    "j": "J. Hazard. Mater.",
+   "n": 24
+  },
+  {
+   "j": "AMT",
    "n": 23
   },
   {
@@ -337,11 +337,11 @@
   },
   {
    "j": "npj CAS",
-   "n": 14
+   "n": 13
   },
   {
    "j": "Atmos. Res.",
-   "n": 9
+   "n": 10
   },
   {
    "j": "EER",
@@ -350,14 +350,18 @@
  ],
  "categories": {
   "AI×대기환경": 18,
-  "대기환경": 187,
-  "AI×환경(벤치마킹)": 40
+  "대기환경": 188,
+  "AI×환경(벤치마킹)": 39
  },
- "focusN": 13,
+ "focusN": 15,
  "focusTerms": [
   {
    "term": "carbon capture",
    "n": 4
+  },
+  {
+   "term": "nox control",
+   "n": 2
   },
   {
    "term": "catalytic oxidation",
@@ -376,6 +380,18 @@
    "n": 2
   },
   {
+   "term": "emission reduction",
+   "n": 1
+  },
+  {
+   "term": "emission reduction strategy",
+   "n": 1
+  },
+  {
+   "term": "pollution control strategie",
+   "n": 1
+  },
+  {
    "term": "nh3 conversion",
    "n": 1
   },
@@ -385,22 +401,6 @@
   },
   {
    "term": "decarbonisation",
-   "n": 1
-  },
-  {
-   "term": "nox control",
-   "n": 1
-  },
-  {
-   "term": "sncr",
-   "n": 1
-  },
-  {
-   "term": "direct air capture",
-   "n": 1
-  },
-  {
-   "term": "desulfurization",
    "n": 1
   }
  ]

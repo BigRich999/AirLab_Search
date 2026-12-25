@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-24T23:00+09:00",
+ "updated": "2026-12-25T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-25",
+   "headline": "발전·제철 배출 저감에서 자철석 나노입자 역할과 폐PCB 제련 2차 연소실 CO·NOx 제어가 눈에 띄고, 10편 모두 초록 미확보로 제목 기반 수록",
+   "counts": {
+    "journals": 6,
+    "preprints": 4,
+    "detailed": 10,
+    "titleOnly": 0,
+    "fetchedNew": 79,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 6,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 2
+   },
+   "top": [
+    "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants",
+    "Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards",
+    "Long-term trends and inhalation health risks of PM2.5-bound toxic metals in South Korea: Increasing arsenic concentrations associated with shifting long-range transport pathways"
+   ]
+  },
   {
    "date": "2026-12-24",
    "headline": "튀르키예 직접공기포집·저장(DACCS) 입지 선정과 해염 에어로졸발 기체상 PFCA가 눈에 띄고, 9편 중 8편은 초록 미확보로 제목 기반 수록",
@@ -419,8 +441,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 190,
-  "catalog": 957,
-  "days": 18
+  "published": 200,
+  "catalog": 967,
+  "days": 19
  }
 }

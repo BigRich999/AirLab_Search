@@ -1,0 +1,657 @@
+{
+ "date": "2026-12-25",
+ "window": "2026-12-24 04:33 ~ 2026-12-25 22:58 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-25T23:02+09:00",
+ "headline": "발전·제철 배출 저감에서 자철석 나노입자 역할과 폐PCB 제련 2차 연소실 CO·NOx 제어가 눈에 띄고, 10편 모두 초록 미확보로 제목 기반 수록",
+ "trends": [
+  "🎯 연구 초점: 발전소·제철소 배출 저감 전략에서 자철석(magnetite) 나노입자의 중요성을 규명한 연구 [1], 폐인쇄회로기판(WPCB) 산소부화 상취 제련 2차 연소실의 공기 분배로 CO·NOx를 함께 제어하는 수치해석 연구 [2] — 모두 초록 미확보",
+  "PM2.5 독성 금속의 장기 추세: 한국에서 PM2.5 결합 독성 금속의 장기 변화와 흡입 건강위해도를 평가하고, 장거리 수송 경로 변화와 연관된 비소(As) 증가를 지목한 연구 [3](초록 미확보)",
+  "PM2.5 성분별 건강·생물 영향: 임신 전 PM2.5 노출과 모체 갑상선 기능 이상 [4], 장기 PM2.5 성분 노출과 심혈관대사 다중질환 발생·진행 [6], PM2.5 성분이 항생제 내성 유전자(ARG) 접합 전달에 미치는 차등 기여 [5] (모두 초록 미확보)",
+  "AI 기상·지구시스템 모델: 확산 모델 기반 자료동화 가속 [7], 다중 규모 대기 정보를 넣은 고해상도 지역 위험기상 AI 예측 [8], 데이터 기반 기상 앙상블을 이용한 생성형 해빙 예측 [9], 해양 생지화학 예측용 마스크 오토인코더(OcMAE) [10] (프리프린트, 초록 미확보)"
+ ],
+ "aiWatch": "오늘 AI 논문은 모두 프리프린트(4편)로, 확산(diffusion) 생성 모델을 자료동화 가속[7]과 해빙 앙상블 예측[9]에 쓰는 흐름이 보임. 초록 미확보라 성능 수치는 원문 확인이 필요하며, 생성형 자료동화 틀은 대기질 모델의 관측 융합에 벤치마킹해 볼 만함.",
+ "counts": {
+  "journals": 6,
+  "preprints": 4,
+  "detailed": 10,
+  "titleOnly": 0,
+  "fetchedNew": 79,
+  "byCategory": {
+   "AI×대기환경": 0,
+   "대기환경": 6,
+   "AI×환경(벤치마킹)": 0
+  },
+  "focus": 2
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1021/acs.est.6c10184",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants",
+   "authors": [
+    "Zuoshun Niu",
+    "Miao Xu",
+    "Zhiqiang Shi",
+    "Xiaojing Yang",
+    "Yi Yang"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-24",
+   "created": "2026-12-24",
+   "doi": "10.1021/acs.est.6c10184",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c10184",
+   "url": "https://doi.org/10.1021/acs.est.6c10184",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": true,
+   "termsFocus": [
+    "emission reduction",
+    "emission reduction strategy",
+    "pollution control strategies"
+   ],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 19.3,
+   "termsAtmos": [
+    "air pollution",
+    "china",
+    "particulate matter"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "발전소·제철소 배출 저감 전략에서 자철석 나노입자의 중요성을 규명(초록 미확보)",
+    "question": "제목상 발전소와 제철소에서 배출되는 자철석(magnetite, Fe3O4) 나노 크기 입자가 배출 저감 전략에서 왜 중요한지를 밝히려는 것으로 보임",
+    "dataMethod": "제목상 발전·제철 시설 배출 입자 중 자철석 나노입자의 존재·특성을 분석한 것으로 보임. 측정 방법(시료 채취 위치, 분석 기법)과 자료는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가",
+    "aiMethod": "해당 없음",
+    "benchmark": "집진·탈진 설비 평가 시 질량 기준 제거율만이 아니라 나노 크기 자성 입자의 통과·배출 여부를 별도 지표로 볼 필요가 있는지 검토할 근거가 될 수 있음. 원문에서 설비 유형별 배출 특성, 자성 분리 등 저감 수단 제안 여부를 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "magnetite",
+    "nanoparticles",
+    "emission control",
+    "power plant",
+    "steel industry"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.jhazmat.2026.144622",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards",
+   "authors": [
+    "Wen Huang",
+    "Sensen Lu",
+    "Xuan Wang",
+    "Xiaoyun Liu",
+    "Qiankun Luo",
+    "Shengquan Zhou",
+    "Zhi Wang",
+    "Beibei Yan"
+   ],
+   "journal": "Journal of Hazardous Materials",
+   "journalAbbr": "J. Hazard. Mater.",
+   "publisher": "Elsevier",
+   "jif": 10.6,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-24",
+   "doi": "10.1016/j.jhazmat.2026.144622",
+   "doiUrl": "https://doi.org/10.1016/j.jhazmat.2026.144622",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144622",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.jhazmat.2026.144622",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": true,
+   "termsFocus": [
+    "nox control"
+   ],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 15.6,
+   "termsAtmos": [
+    "nox"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "폐PCB 산소부화 상취 제련 2차 연소실에서 공기 분배로 CO·NOx를 함께 제어하는 수치해석(초록 미확보)",
+    "question": "제목상 폐인쇄회로기판(WPCB) 산소부화 상취(top-blown) 제련 공정의 2차 연소실에서 공기 분배 방식이 CO와 질소산화물(NOx) 배출에 어떤 영향을 주는지 규명하려는 것으로 보임",
+    "dataMethod": "제목상 전산유체역학(CFD) 등 수치해석으로 2차 연소실 내 공기 주입·분배 조건을 바꿔 가며 연소 및 CO·NOx 생성을 모사한 것으로 보임. 모델 검증 자료와 조건 범위는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가. 수치해석 연구이므로 실측 검증 범위를 원문에서 확인할 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "CO 완전연소(공기 과잉)와 NOx 억제(공기 제한)의 상충 관계를 공기 다단 분배로 푸는 설계 사례로, 폐기물 소각·제련 배가스의 1차 저감(연소 제어) 조건 최적화에 참고할 수 있음. 원문에서 최적 공기비·분배 위치와 후단 SCR 부하 감소 효과를 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "nox",
+    "carbon monoxide",
+    "secondary combustion",
+    "cfd",
+    "e-waste smelting"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.atmosres.2026.109519",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Long-term trends and inhalation health risks of PM2.5-bound toxic metals in South Korea: Increasing arsenic concentrations associated with shifting long-range transport pathways",
+   "authors": [
+    "Ho-Young Lee",
+    "Jeong-Tae Ju",
+    "Sang-Jin Lee",
+    "Yong Pyo Kim",
+    "Ji Yi Lee",
+    "Seung Ha Lee",
+    "Joon-Young Ahn",
+    "Sung-Deuk Choi"
+   ],
+   "journal": "Atmospheric Research",
+   "journalAbbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-23",
+   "doi": "10.1016/j.atmosres.2026.109519",
+   "doiUrl": "https://doi.org/10.1016/j.atmosres.2026.109519",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109519",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosres.2026.109519",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 9.4,
+   "termsAtmos": [
+    "health risks",
+    "korea",
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "한국 PM2.5 결합 독성 금속의 장기 추세와 흡입 위해도, 수송 경로 변화에 따른 비소 증가(초록 미확보)",
+    "question": "제목상 한국의 PM2.5 결합 독성 금속 농도가 장기적으로 어떻게 변했고 흡입 건강위해도는 어떤지, 특히 비소(As) 증가가 장거리 수송 경로 변화와 관련 있는지 밝히려는 것으로 보임",
+    "dataMethod": "제목상 장기 PM2.5 금속 성분 관측 자료로 추세 분석과 흡입 위해성 평가를 하고, 역궤적 등으로 장거리 수송 경로 변화를 분석한 것으로 보임. 관측 지점·기간은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가",
+    "aiMethod": "해당 없음",
+    "benchmark": "국내 측정소 자료로 금속 성분 추세와 기원(국외 수송 vs 국내 배출)을 분리하는 분석 틀로, 석탄 연소 지표인 비소 등 배출원 관리 우선순위 설정에 참고할 수 있음",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "toxic metals",
+    "arsenic",
+    "long-range transport",
+    "health risk",
+    "south korea"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "10.1021/acs.est.6c15897",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study",
+   "authors": [
+    "Gaoju Pan",
+    "Sirui Yu",
+    "Ning Zhang",
+    "Yuting Cheng",
+    "Yujia Huang",
+    "Xu Wang",
+    "Mingzhi Zhang",
+    "Yankai Xia"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journalAbbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pubDate": "2026-12-25",
+   "created": "2026-12-25",
+   "doi": "10.1021/acs.est.6c15897",
+   "doiUrl": "https://doi.org/10.1021/acs.est.6c15897",
+   "url": "https://doi.org/10.1021/acs.est.6c15897",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": true,
+   "score": 10.2,
+   "termsAtmos": [
+    "black carbon",
+    "china",
+    "particulate matter",
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "임신 전 PM2.5 노출과 모체 갑상선 기능 이상의 민감 시기·성분 혼합 효과·대사체 양상(초록 미확보)",
+    "question": "제목상 임신 전 PM2.5 노출이 모체 갑상선 기능 이상과 관련 있는지, 어느 시기에 민감하며 어떤 성분 혼합물이 기여하는지 밝히려는 것으로 보임",
+    "dataMethod": "제목상 두 개 코호트(dual-cohort)를 이용해 노출 시기별 연관성, PM2.5 성분 혼합물 분석, 대사체(metabolomic) 분석을 결합한 것으로 보임",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가",
+    "aiMethod": "해당 없음",
+    "benchmark": "PM2.5 총량이 아니라 성분 혼합물 단위로 건강 영향을 보는 설계는 배출원별 저감 우선순위를 건강 편익과 연결할 때 참고할 수 있음",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "thyroid",
+    "maternal health",
+    "mixture analysis",
+    "metabolomics"
+   ],
+   "n": 4,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129807",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Differential Chemical Contributions of PM2.5 Components to the Conjugative Transfer of Antibiotic Resistance Genes",
+   "authors": [
+    "Zhouxu Wu",
+    "Haiyue Ma",
+    "Daqiang Yin",
+    "Yujuan Hou",
+    "Xueping Guo"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-24",
+   "doi": "10.1016/j.envpol.2026.129807",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129807",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129807",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129807",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "PM2.5 성분별로 항생제 내성 유전자 접합 전달에 주는 영향이 다름을 비교(초록 미확보)",
+    "question": "제목상 PM2.5를 구성하는 화학 성분들이 세균 간 항생제 내성 유전자(ARG) 접합 전달(conjugative transfer)을 얼마나 촉진하는지 성분별로 비교하려는 것으로 보임",
+    "dataMethod": "제목상 PM2.5 성분(또는 성분별 모사 물질)을 노출시킨 접합 전달 실험으로 보임. 대상 성분과 실험 조건은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가",
+    "aiMethod": "해당 없음",
+    "benchmark": "대기 입자의 생물학적 위해를 화학 성분 단위로 분해하는 접근으로, 특정 성분(예: 금속·유기물) 저감의 부수 편익을 설명하는 근거로 활용 가능한지 원문 확인",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "antibiotic resistance genes",
+    "conjugative transfer",
+    "chemical composition"
+   ],
+   "n": 5,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129806",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Long-term PM2.5 constituent exposure and cardiometabolic multimorbidity onset and progression: a prospective cohort study",
+   "authors": [
+    "Wenpu Shao",
+    "Yudiyang Ma",
+    "Ning Chen",
+    "Zhiping Niu",
+    "Rui Tang",
+    "Yaohua Tian"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-24",
+   "doi": "10.1016/j.envpol.2026.129806",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129806",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129806",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129806",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "pm2.5"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "장기 PM2.5 성분 노출과 심혈관대사 다중질환의 발생·진행을 본 전향적 코호트(초록 미확보)",
+    "question": "제목상 장기간의 PM2.5 성분별 노출이 심혈관대사 다중질환(cardiometabolic multimorbidity)의 발생과 진행에 어떤 영향을 주는지 밝히려는 것으로 보임",
+    "dataMethod": "제목상 전향적 코호트(prospective cohort)에서 PM2.5 성분 노출을 추정하고 질환 발생·진행 단계와의 연관을 분석한 것으로 보임. 코호트 규모와 노출 추정 방법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가",
+    "aiMethod": "해당 없음",
+    "benchmark": "성분별 건강 영향 차이를 정량화하면 배출원별 저감 정책의 건강 편익 평가에 쓸 수 있음. 원문에서 영향이 큰 성분을 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "pm2.5",
+    "chemical constituents",
+    "cardiometabolic disease",
+    "cohort study"
+   ],
+   "n": 6
+  },
+  {
+   "id": "arXiv:2612.38227",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation",
+   "authors": [
+    "Melissa Adrian",
+    "Dibyajyoti Chakraborty",
+    "Laura Dailey",
+    "Himanshu Singh",
+    "Steven J. Greybush",
+    "Ricardo Todling",
+    "Romit Maulik"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-23",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.38227",
+   "url": "https://arxiv.org/abs/2612.38227",
+   "pdfUrl": "https://arxiv.org/pdf/2612.38227",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 8.3,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai",
+    "data assimilation",
+    "generative"
+   ],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "확산 기반 생성 모델로 대기 자료동화를 가속(프리프린트, 초록 미확보)",
+    "question": "제목상 확산(diffusion) 기반 생성 모델을 써서 대기 자료동화(data assimilation)의 계산을 가속하려는 것으로 보임",
+    "dataMethod": "제목상 생성형 확산 모델을 자료동화 과정에 도입한 것으로 보임. 학습 자료·비교 기준(기존 변분·앙상블 동화)은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
+    "aiMethod": "확산 기반 생성 모델(diffusion model)로 자료동화 가속(제목 기준)",
+    "benchmark": "대기질 모델에 지상·위성 관측을 융합하는 자료동화의 계산 부담을 줄이는 대안으로 참고할 수 있음. 원문에서 정확도·속도 비교 지표를 확인할 것",
+    "basis": "title"
+   },
+   "tags": [
+    "data assimilation",
+    "diffusion model",
+    "generative ai",
+    "numerical weather prediction"
+   ],
+   "n": 7
+  },
+  {
+   "id": "arXiv:2612.38912",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+   "authors": [
+    "Shijin Yuan",
+    "Ao Li",
+    "Bin Mu",
+    "Bo Qin",
+    "Tianyu Shen",
+    "Yuxuan Chen",
+    "Xingzhou Wang"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-23",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.38912",
+   "url": "https://arxiv.org/abs/2612.38912",
+   "pdfUrl": "https://arxiv.org/pdf/2612.38912",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.3,
+   "termsAtmos": [
+    "china"
+   ],
+   "termsAi": [
+    "ai",
+    "downscaling"
+   ],
+   "titleOnly": false,
+   "rank": 8,
+   "summary": {
+    "oneLiner": "다중 규모 대기 정보로 고해상도 지역 위험기상 AI 예측을 개선(프리프린트, 초록 미확보)",
+    "question": "제목상 대규모·중규모 등 여러 규모의 대기 정보를 입력하면 지역 고영향 기상(high-impact weather)의 고해상도 AI 예측이 나아지는지 확인하려는 것으로 보임",
+    "dataMethod": "제목상 다중 규모 대기 입력을 결합한 고해상도 지역 AI 예측 모델로 보임. 모델 구조와 검증 사례는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
+    "aiMethod": "다중 규모 입력을 쓰는 고해상도 지역 AI 기상 예측(제목 기준)",
+    "benchmark": "전구 배경장과 지역 고해상도 정보를 함께 넣는 입력 설계는 지역 고농도 오염 사례(정체·역전층) 예측 모델의 입력 구성에 응용해 볼 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "ai weather prediction",
+    "multiscale",
+    "high-impact weather",
+    "regional forecasting"
+   ],
+   "n": 8
+  },
+  {
+   "id": "arXiv:2612.37961",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Generative sea ice forecasting with data-driven weather ensembles",
+   "authors": [
+    "Andrew McDonald",
+    "Jonathan Smith",
+    "J. Scott Hosking",
+    "Andrew Fleming",
+    "Richard E. Turner"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-22",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.37961",
+   "url": "https://arxiv.org/abs/2612.37961",
+   "pdfUrl": "https://arxiv.org/pdf/2612.37961",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 11.6,
+   "termsAtmos": [
+    "satellite retrievals"
+   ],
+   "termsAi": [
+    "ai",
+    "data-driven",
+    "generative",
+    "machine learning"
+   ],
+   "titleOnly": false,
+   "rank": 9,
+   "summary": {
+    "oneLiner": "데이터 기반 기상 앙상블을 이용한 생성형 해빙 예측(프리프린트, 초록 미확보)",
+    "question": "제목상 데이터 기반(AI) 기상 앙상블을 강제력으로 써서 생성형 모델로 해빙을 예측하려는 것으로 보임",
+    "dataMethod": "제목상 AI 기상 모델의 앙상블 출력을 입력으로 받는 생성형 해빙 예측 모델로 보임. 학습·검증 자료는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
+    "aiMethod": "생성형 모델 + 데이터 기반 기상 앙상블 결합(제목 기준)",
+    "benchmark": "AI 기상 앙상블을 하위 모델의 입력으로 연결하는 구조는 대기질 확률 예보(앙상블 기상 → 농도 예측)에 벤치마킹할 수 있음",
+    "basis": "title"
+   },
+   "tags": [
+    "sea ice",
+    "generative model",
+    "ensemble forecasting",
+    "data-driven weather"
+   ],
+   "n": 9
+  },
+  {
+   "id": "arXiv:2612.39547",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction",
+   "authors": [
+    "Zuchuan Li",
+    "Kaishan Song",
+    "Changyou Chen",
+    "Yibin Huang",
+    "Weiyi Tang",
+    "Weilei Wang"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-23",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.39547",
+   "url": "https://arxiv.org/abs/2612.39547",
+   "pdfUrl": "https://arxiv.org/pdf/2612.39547",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 2.9,
+   "termsAtmos": [],
+   "termsAi": [
+    "machine learning",
+    "random forests"
+   ],
+   "titleOnly": false,
+   "rank": 10,
+   "summary": {
+    "oneLiner": "마스크 오토인코더(OcMAE)로 해양 생지화학 변수를 예측(프리프린트, 초록 미확보)",
+    "question": "제목상 해양 자료에 마스크 오토인코더(masked autoencoder)를 적용해 생지화학 변수를 예측하려는 것으로 보임",
+    "dataMethod": "제목상 마스킹 기반 자기지도 사전학습 후 생지화학 예측에 쓰는 구조로 보임. 대상 변수와 자료는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
+    "aiMethod": "마스크 오토인코더(MAE) 자기지도 학습(제목 기준)",
+    "benchmark": "결측이 많은 관측 자료를 마스킹 사전학습으로 다루는 방식은 결측이 잦은 대기질 측정망·위성 자료의 보간·예측에 응용해 볼 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "masked autoencoder",
+    "self-supervised learning",
+    "ocean biogeochemistry"
+   ],
+   "n": 10
+  }
+ ]
+}

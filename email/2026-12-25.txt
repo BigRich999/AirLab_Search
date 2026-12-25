@@ -1,0 +1,42 @@
+[AirLab Daily] 12월 25일 (금)
+발전·제철 배출 저감에서 자철석 나노입자 역할과 폐PCB 제련 2차 연소실 CO·NOx 제어가 눈에 띄고, 10편 모두 초록 미확보로 제목 기반 수록
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-25
+
+- 🎯 연구 초점: 발전소·제철소 배출 저감 전략에서 자철석(magnetite) 나노입자의 중요성을 규명한 연구 [1], 폐인쇄회로기판(WPCB) 산소부화 상취 제련 2차 연소실의 공기 분배로 CO·NOx를 함께 제어하는 수치해석 연구 [2] — 모두 초록 미확보
+- PM2.5 독성 금속의 장기 추세: 한국에서 PM2.5 결합 독성 금속의 장기 변화와 흡입 건강위해도를 평가하고, 장거리 수송 경로 변화와 연관된 비소(As) 증가를 지목한 연구 [3](초록 미확보)
+- PM2.5 성분별 건강·생물 영향: 임신 전 PM2.5 노출과 모체 갑상선 기능 이상 [4], 장기 PM2.5 성분 노출과 심혈관대사 다중질환 발생·진행 [6], PM2.5 성분이 항생제 내성 유전자(ARG) 접합 전달에 미치는 차등 기여 [5] (모두 초록 미확보)
+- AI 기상·지구시스템 모델: 확산 모델 기반 자료동화 가속 [7], 다중 규모 대기 정보를 넣은 고해상도 지역 위험기상 AI 예측 [8], 데이터 기반 기상 앙상블을 이용한 생성형 해빙 예측 [9], 해양 생지화학 예측용 마스크 오토인코더(OcMAE) [10] (프리프린트, 초록 미확보)
+
+■ 정독 추천
+#1 Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants
+  Zuoshun Niu, Miao Xu, Zhiqiang Shi 외 2명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10184
+  요약: 발전소·제철소 배출 저감 전략에서 자철석 나노입자의 중요성을 규명(초록 미확보)
+
+#2 Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards
+  Wen Huang, Sensen Lu, Xuan Wang 외 5명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144622
+  요약: 폐PCB 산소부화 상취 제련 2차 연소실에서 공기 분배로 CO·NOx를 함께 제어하는 수치해석(초록 미확보)
+
+#3 Long-term trends and inhalation health risks of PM2.5-bound toxic metals in South Korea: Increasing arsenic concentrations associated with shifting long-range transport pathways
+  Ho-Young Lee, Jeong-Tae Ju, Sang-Jin Lee 외 5명 / Atmospheric Research (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosres.2026.109519
+  요약: 한국 PM2.5 결합 독성 금속의 장기 추세와 흡입 위해도, 수송 경로 변화에 따른 비소 증가(초록 미확보)
+
+#4 Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study
+  Gaoju Pan, Sirui Yu, Ning Zhang 외 5명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c15897
+  요약: 임신 전 PM2.5 노출과 모체 갑상선 기능 이상의 민감 시기·성분 혼합 효과·대사체 양상(초록 미확보)
+
+#5 Differential Chemical Contributions of PM2.5 Components to the Conjugative Transfer of Antibiotic Resistance Genes
+  Zhouxu Wu, Haiyue Ma, Daqiang Yin 외 2명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129807
+  요약: PM2.5 성분별로 항생제 내성 유전자 접합 전달에 주는 영향이 다름을 비교(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
+#6 Long-term PM2.5 constituent exposure and cardiometabolic multimorbidity onset and progression: a prospective cohort study — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129806
+#7 Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation — arXiv https://arxiv.org/abs/2612.38227
+#8 Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather — arXiv https://arxiv.org/abs/2612.38912
+#9 Generative sea ice forecasting with data-driven weather ensembles — arXiv https://arxiv.org/abs/2612.37961
+#10 OcMAE: Ocean Masked Autoencoders for Biogeochemistry Prediction — arXiv https://arxiv.org/abs/2612.39547
