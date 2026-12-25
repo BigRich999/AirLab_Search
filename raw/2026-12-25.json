@@ -12,6 +12,16 @@
     "Crossref(523)",
     "arXiv(100)"
    ]
+  },
+  {
+   "at": "2026-12-25T22:58+09:00",
+   "fetched": 647,
+   "new": 26,
+   "added": 1,
+   "via": [
+    "Crossref(547)",
+    "arXiv(100)"
+   ]
   }
  ],
  "items": [
@@ -107,6 +117,53 @@
    "terms_focus": [
     "nox control"
    ]
+  },
+  {
+   "id": "10.1021/acs.est.6c15897",
+   "category": "대기환경",
+   "score": 10.2,
+   "score_atmos": 9.0,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "black carbon",
+    "china",
+    "particulate matter",
+    "pm2.5"
+   ],
+   "terms_ai": [],
+   "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study",
+   "authors": [
+    "Gaoju Pan",
+    "Sirui Yu",
+    "Ning Zhang",
+    "Yuting Cheng",
+    "Yujia Huang",
+    "Xu Wang",
+    "Mingzhi Zhang",
+    "Yankai Xia"
+   ],
+   "journal": "Environmental Science & Technology",
+   "journal_abbr": "ES&T",
+   "publisher": "ACS",
+   "jif": 12.2,
+   "pub_date": "2026-12-25",
+   "created": "2026-12-25",
+   "doi": "10.1021/acs.est.6c15897",
+   "doi_url": "https://doi.org/10.1021/acs.est.6c15897",
+   "url": "https://doi.org/10.1021/acs.est.6c15897",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": false,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
   },
   {
    "id": "10.1016/j.atmosres.2026.109519",
@@ -418,10 +475,10 @@
    "terms_focus": []
   }
  ],
- "window": "2026-12-24 04:33 ~ 2026-12-25 04:29 (KST, 신규 등록 기준)",
+ "window": "2026-12-24 04:33 ~ 2026-12-25 22:58 (KST, 신규 등록 기준)",
  "counts": {
-  "fetchedNew": 53,
-  "journals": 5,
+  "fetchedNew": 79,
+  "journals": 6,
   "preprints": 4,
   "noAbstract": 4,
   "focus": 2
@@ -436,5 +493,5 @@
   "acs": false,
   "ams": false
  },
- "generatedAt": "2026-12-25T04:29+09:00"
+ "generatedAt": "2026-12-25T22:58+09:00"
 }
