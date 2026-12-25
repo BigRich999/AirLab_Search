@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-26",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-26T04:16+09:00",
+   "fetched": 609,
+   "new": 11,
+   "added": 1,
+   "via": [
+    "Crossref(509)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.envpol.2026.129821",
+   "category": "AI×환경(벤치마킹)",
+   "score": 8.5,
+   "score_atmos": 0.0,
+   "score_ai": 7.5,
+   "terms_atmos": [],
+   "terms_ai": [
+    "interpretable",
+    "machine learning"
+   ],
+   "title": "Environmental phenol mixture exposure and gestational diabetes mellitus: statistical mediation by plasma metabolites and prediction using interpretable machine learning",
+   "authors": [
+    "Renjie Lu",
+    "Wen Cai",
+    "Qing Zhang",
+    "Shenyu Zhao",
+    "Juan Mu",
+    "Yongle Heng",
+    "Yongmei Dai",
+    "Juan Wen",
+    "Lingmin Hu"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-25",
+   "doi": "10.1016/j.envpol.2026.129821",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129821",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129821",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129821",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-25 22:58 ~ 2026-12-26 04:16 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 11,
+  "journals": 1,
+  "preprints": 0,
+  "noAbstract": 1,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-26T04:16+09:00"
+}
