@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-27",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-27T03:00+09:00",
+   "fetched": 596,
+   "new": 18,
+   "added": 1,
+   "via": [
+    "Crossref(496)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.atmosres.2026.109529",
+   "category": "대기환경",
+   "score": 7.0,
+   "score_atmos": 5.4,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "korea",
+    "pm2.5"
+   ],
+   "terms_ai": [],
+   "title": "Thermal-wind balance of East Asian lower-tropospheric westerly shear and the sensitivity of springtime PM2.5 over Korea to emissions and meteorology",
+   "authors": [
+    "Jae-Hee Cho",
+    "Yu-Ri Song",
+    "Hak-Sung Kim"
+   ],
+   "journal": "Atmospheric Research",
+   "journal_abbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-26",
+   "doi": "10.1016/j.atmosres.2026.109529",
+   "doi_url": "https://doi.org/10.1016/j.atmosres.2026.109529",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109529",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosres.2026.109529",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-26 04:16 ~ 2026-12-27 03:00 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 18,
+  "journals": 1,
+  "preprints": 0,
+  "noAbstract": 1,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-27T03:00+09:00"
+}
