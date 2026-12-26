@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-25T23:02+09:00",
+ "updated": "2026-12-26T22:58+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-26",
+   "headline": "성탄 연휴로 신규 논문이 1편뿐이며, 환경 페놀 혼합노출과 임신성 당뇨를 해석 가능한 머신러닝으로 예측한 연구가 수록됨(초록 미확보)",
+   "counts": {
+    "journals": 1,
+    "preprints": 0,
+    "detailed": 1,
+    "titleOnly": 0,
+    "fetchedNew": 11,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 0,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "Environmental phenol mixture exposure and gestational diabetes mellitus: statistical mediation by plasma metabolites and prediction using interpretable machine learning"
+   ]
+  },
   {
    "date": "2026-12-25",
    "headline": "발전·제철 배출 저감에서 자철석 나노입자 역할과 폐PCB 제련 2차 연소실 CO·NOx 제어가 눈에 띄고, 10편 모두 초록 미확보로 제목 기반 수록",
@@ -441,8 +461,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 200,
-  "catalog": 967,
-  "days": 19
+  "published": 201,
+  "catalog": 968,
+  "days": 20
  }
 }

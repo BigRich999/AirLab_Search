@@ -1,0 +1,15 @@
+[AirLab Daily] 12월 26일 (토)
+성탄 연휴로 신규 논문이 1편뿐이며, 환경 페놀 혼합노출과 임신성 당뇨를 해석 가능한 머신러닝으로 예측한 연구가 수록됨(초록 미확보)
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-26
+
+- 환경 화학물질 혼합노출의 건강영향: 환경 페놀(phenol) 혼합노출과 임신성 당뇨(GDM)의 관련성을 혈장 대사체(metabolite) 매개 분석과 해석 가능한 머신러닝 예측으로 함께 다룬 연구 [1](초록 미확보)
+- 오늘은 🎯 연구 초점(대기오염물질 저감·탄소저감·폐가스) 논문과 대기환경 논문이 수집되지 않았음 — 연휴 기간 신규 등록 감소로 보임
+
+■ 정독 추천
+#1 Environmental phenol mixture exposure and gestational diabetes mellitus: statistical mediation by plasma metabolites and prediction using interpretable machine learning
+  Renjie Lu, Wen Cai, Qing Zhang 외 6명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129821
+  요약: 환경 페놀 혼합노출과 임신성 당뇨의 연관을 대사체 매개·해석 가능한 ML로 분석(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
