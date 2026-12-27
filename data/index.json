@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-26T22:58+09:00",
+ "updated": "2026-12-27T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-27",
+   "headline": "연휴 주말로 신규 논문이 1편뿐이며, 하층 서풍 시어의 온도풍 균형과 한국 봄철 PM2.5의 배출·기상 민감도를 다룬 연구가 수록됨(초록 미확보)",
+   "counts": {
+    "journals": 1,
+    "preprints": 0,
+    "detailed": 1,
+    "titleOnly": 0,
+    "fetchedNew": 18,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 1,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "Thermal-wind balance of East Asian lower-tropospheric westerly shear and the sensitivity of springtime PM2.5 over Korea to emissions and meteorology"
+   ]
+  },
   {
    "date": "2026-12-26",
    "headline": "성탄 연휴로 신규 논문이 1편뿐이며, 환경 페놀 혼합노출과 임신성 당뇨를 해석 가능한 머신러닝으로 예측한 연구가 수록됨(초록 미확보)",
@@ -445,6 +465,13 @@
  ],
  "weekly": [
   {
+   "id": "2026-W52",
+   "period": "week",
+   "from": "2026-12-21",
+   "to": "2026-12-27",
+   "summary": "이번 주(12/21~27)에는 7일간 51편이 수록됐고, 성탄 연휴가 겹친 후반(12/26~27)에는 하루 1편씩으로 줄었습니다. 🎯 연구 초점 논문은 4편으로, 튀르키예 직접공기포집·저장(DACCS) 입지 선별, 발전·제철 배출 저감에서 자철석 나노입자의 역할, 폐PCB 제련 2차 연소실의 CO·NOx 동시 제어, 촉매 오존산화 폐수 처리가 있었으나 모두 초록을 확보하지 못해 제목 수준 확인에 그쳤습니다. 초록이 확보된 논문에서는 MethaneSAT 운영 메탄 산출, TROPOMI 대류권 오존 산출의 중위도 확장, 파리 도시 플룸의 2차 갈색탄소 생성처럼 위성·항공 관측 연구가 두드러졌습니다. 한국 관련으로는 겨울·봄철 PM2.5의 기상·배출원 지역 상호작용, PM2.5 결합 독성 금속(비소 증가) 장기 추세 연구가 이어졌습니다."
+  },
+  {
    "id": "2026-W51",
    "period": "week",
    "from": "2026-12-14",
@@ -461,8 +488,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 201,
-  "catalog": 968,
-  "days": 20
+  "published": 202,
+  "catalog": 969,
+  "days": 21
  }
 }

@@ -1,0 +1,26 @@
+{
+  "period": "week",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "publishedOn": "2026-12-27",
+  "summary": "이번 주(12/21~27)에는 7일간 51편이 수록됐고, 성탄 연휴가 겹친 후반(12/26~27)에는 하루 1편씩으로 줄었습니다. 🎯 연구 초점 논문은 4편으로, 튀르키예 직접공기포집·저장(DACCS) 입지 선별, 발전·제철 배출 저감에서 자철석 나노입자의 역할, 폐PCB 제련 2차 연소실의 CO·NOx 동시 제어, 촉매 오존산화 폐수 처리가 있었으나 모두 초록을 확보하지 못해 제목 수준 확인에 그쳤습니다. 초록이 확보된 논문에서는 MethaneSAT 운영 메탄 산출, TROPOMI 대류권 오존 산출의 중위도 확장, 파리 도시 플룸의 2차 갈색탄소 생성처럼 위성·항공 관측 연구가 두드러졌습니다. 한국 관련으로는 겨울·봄철 PM2.5의 기상·배출원 지역 상호작용, PM2.5 결합 독성 금속(비소 증가) 장기 추세 연구가 이어졌습니다.",
+  "hotTopics": [
+    "🎯 배출 저감·탄소저감(모두 초록 미확보): 폐PCB 산소부화 제련 2차 연소실 공기 분배로 CO·NOx 동시 제어(12/25 #2), 발전소·제철소 배출 저감에서 자철석 나노입자(12/25 #1), 튀르키예 DACCS 유망 입지 다기준 선별(12/24 #1) — 최근 4주 키워드에서 'carbon capture'가 기준선 대비 14.1배",
+    "위성·항공 기반 배출·대기화학 감시: MethaneSAT 2×2 km² 평균 정밀도 약 3 ppb로 분지 규모 메탄 배출 제약 요건 충족(12/23 #2), TROPOMI 구름 차분 대류권 오존을 60°S~60°N으로 확장(12/23 #3), 파리 도시 플룸 6시간 노화 동안 2차 갈색탄소(BrC)가 흡광 증가 주도(12/23 #4)",
+    "기상이 만드는 농도 변동과 배출 효과의 분리: 동중국 블랙카본의 1주 주기는 배출이 아닌 종관 정체·환기 교대 결과(12/21 #2), 한국 겨울 PM2.5의 배출원 지역 영향을 기상이 상반되게 조절(12/22 #2), 서풍 시어와 한국 봄철 PM2.5의 배출·기상 민감도(12/27 #1)",
+    "새로운 오염물질 경로: 해염 에어로졸 속 과불화카복실산(PFCA)이 낮은 입자 pH로 기체상에 분배(12/24 #4), 북방림 산불의 토양 중금속 연기 입자 이동(12/22 #3), 한국 PM2.5 결합 비소 증가(12/25 #3) — 'ammonia' 2.4배, 'health impact' 2.8배"
+  ],
+  "aiMethods": "이번 주 AI×대기환경 논문은 1편으로 적었지만 설계 참고 가치가 컸습니다. 저가 가스센서 ML 보정 연구(12/22 #1)는 5개 알고리즘 중 랜덤포레스트가 가장 좋았고, 학습자료를 1시간에서 2분 해상도로 바꾸면 성능이 11~21% 개선되며, EU 지시적 측정 기준을 맞추는 최소 학습 비율(매월 보정 시 약 50%)까지 제시해 평가 지표를 R² 대신 규제 기준(REU)으로 잡는 방식이 벤치마킹할 만합니다. 그 밖의 AI 기상·기후 프리프린트(확산 기반 자료동화, AI 기후모델 극한 재현성, LLM 에이전트의 가중치 편집 등)는 초록 미확보로 원문 확인이 필요합니다. 'tree ensemble (rf/gbm)'(2.2배)와 'data assimilation'(2.4배) 키워드 증가가 이어지고 있습니다.",
+  "readingList": [
+    {"date": "2026-12-25", "n": 2, "title": "Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards", "why": "🎯 폐가스 처리 전 연소 단계에서 공기 분배로 CO와 NOx를 함께 줄이는 설계 연구. 초록 미확보라 원문에서 공기 분배 조건별 CO·NOx 상충 결과를 확인할 것"},
+    {"date": "2026-12-25", "n": 1, "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants", "why": "🎯 발전·제철 배출 저감 전략에서 기존 질량 기준 관리가 놓칠 수 있는 자철석 나노입자를 다룸. 집진 설비 효율 평가에 입자 크기·조성 기준을 더할지 판단하는 근거가 될 수 있음(초록 미확보)"},
+    {"date": "2026-12-22", "n": 1, "title": "Machine learning calibration of low-cost air quality gas sensors", "why": "사업장 경계·도로변 저가 센서망 보정에 바로 쓸 수 있는 학습자료 비율·해상도 기준과 규제 지표 기반 평가 설계를 제시"},
+    {"date": "2026-12-23", "n": 2, "title": "Operational X CH 4 retrievals from MethaneSAT: demonstrating sensor performance for constraining regional methane emissions", "why": "메탄 배출 저감 효과를 위성으로 검증할 때의 정밀도(2×2 km² 평균 약 3 ppb)와 남은 오차원(화소 내 CO2 변동)을 구체적으로 보여 줌"},
+    {"date": "2026-12-21", "n": 2, "title": "Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China", "why": "요일별 농도 차이를 배출 효과로 바로 해석하면 안 된다는 점을 관측으로 보여 줌 — 배출 저감 정책 효과 평가 시 수송 상태 층화 설계의 근거"}
+  ],
+  "nextActions": [
+    "연소·제련 공정의 배가스 저감안을 검토할 때 후처리(SCR·집진)만이 아니라 2차 연소실 공기 분배 같은 연소 단계 제어로 CO·NOx를 함께 줄이는 방안을 비교 항목에 넣어 보기(12/25 #2 원문 확인)",
+    "저감 사업 전후 PM2.5·BC 농도를 비교할 때 정체/환기 등 종관 수송 상태로 층화하거나 3~10일 성분을 분리해 기상 효과를 걷어낸 뒤 저감 효과를 산정하기(12/21 #2, 12/27 #1 참고)",
+    "현장 저가 센서 보정 계획에 월 단위 기준 장비 병행 측정 비율(약 50%)과 2분 수준 평균 자료를 반영하고, 성능 지표를 규제 기준(REU)으로 정하기(12/22 #1 참고)"
+  ]
+}

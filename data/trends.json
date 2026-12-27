@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T22:58+09:00",
+ "updated": "2026-12-27T22:59+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 240,
+ "recentN": 241,
  "baseN": 683,
  "weekly": [
   {
@@ -98,7 +98,7 @@
   {
    "week": "2026-W52",
    "AI×대기환경": 1,
-   "대기환경": 30,
+   "대기환경": 31,
    "AI×환경(벤치마킹)": 5
   }
  ],
@@ -109,7 +109,7 @@
   },
   {
    "term": "pm2.5",
-   "n": 39
+   "n": 40
   },
   {
    "term": "ozone",
@@ -169,61 +169,61 @@
    "term": "carbon capture",
    "recent": 4,
    "base": 0,
-   "ratio": 14.19
+   "ratio": 14.13
   },
   {
    "term": "geos-chem",
    "recent": 6,
    "base": 5,
-   "ratio": 3.31
+   "ratio": 3.3
   },
   {
    "term": "health impact",
    "recent": 5,
    "base": 5,
-   "ratio": 2.84
+   "ratio": 2.83
   },
   {
    "term": "ammonia",
    "recent": 9,
    "base": 11,
-   "ratio": 2.37
+   "ratio": 2.36
   },
   {
    "term": "atmospheric oxidation",
    "recent": 4,
    "base": 5,
-   "ratio": 2.37
+   "ratio": 2.36
   },
   {
    "term": "data assimilation",
    "recent": 4,
    "base": 5,
-   "ratio": 2.37
+   "ratio": 2.36
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "recent": 9,
    "base": 12,
-   "ratio": 2.18
+   "ratio": 2.17
   },
   {
    "term": "greenhouse gas",
    "recent": 11,
    "base": 15,
-   "ratio": 2.13
+   "ratio": 2.12
   },
   {
    "term": "photochemistry",
    "recent": 4,
    "base": 6,
-   "ratio": 2.03
+   "ratio": 2.02
   },
   {
    "term": "emission inventory",
    "recent": 3,
    "base": 5,
-   "ratio": 1.89
+   "ratio": 1.88
   },
   {
    "term": "haze",
@@ -253,7 +253,7 @@
    "term": "black carbon",
    "recent": 11,
    "base": 22,
-   "ratio": 1.48
+   "ratio": 1.47
   }
  ],
  "aiMethods": [
@@ -341,7 +341,7 @@
   },
   {
    "j": "Atmos. Res.",
-   "n": 10
+   "n": 11
   },
   {
    "j": "EER",
@@ -350,7 +350,7 @@
  ],
  "categories": {
   "AI×대기환경": 15,
-  "대기환경": 185,
+  "대기환경": 186,
   "AI×환경(벤치마킹)": 40
  },
  "focusN": 15,
