@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-29",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-29T08:19+09:00",
+   "fetched": 564,
+   "new": 16,
+   "added": 2,
+   "via": [
+    "Crossref(464)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.atmosenv.2026.122589",
+   "category": "대기환경",
+   "score": 9.9,
+   "score_atmos": 8.1,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "air quality",
+    "ozone"
+   ],
+   "terms_ai": [],
+   "title": "Synoptic weather modulation of ozone source contributions in the Fujian–Taiwan coastal region: Implications for cross-strait air quality management",
+   "authors": [
+    "Qianyue Zheng",
+    "Lei Shu",
+    "Mengyu Zhang",
+    "Xiuqin Zeng",
+    "Dezhi Wang",
+    "Shaofeng Hua",
+    "Jane Liu",
+    "Jing M. Chen"
+   ],
+   "journal": "Atmospheric Environment",
+   "journal_abbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-28",
+   "doi": "10.1016/j.atmosenv.2026.122589",
+   "doi_url": "https://doi.org/10.1016/j.atmosenv.2026.122589",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122589",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosenv.2026.122589",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129824",
+   "category": "대기환경",
+   "score": 5.5,
+   "score_atmos": 4.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "source apportionment"
+   ],
+   "terms_ai": [],
+   "title": "Pollution Characteristics, Media Partitioning, and Source Apportionment of Per- and Polyfluoroalkyl Substances in the Coastal Waters of Hainan Island",
+   "authors": [
+    "Tongyu Guo",
+    "Shengkai Cao",
+    "Yintian Zhang",
+    "Songyue Yang",
+    "Haofei Lu",
+    "Qing’an Xie",
+    "Xiaodi Zhang",
+    "Meiyan Hu",
+    "Jingyi Xie",
+    "Hui Deng",
+    "Xiaohui Wang"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-28",
+   "doi": "10.1016/j.envpol.2026.129824",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129824",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129824",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129824",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-28 22:58 ~ 2026-12-29 08:19 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 16,
+  "journals": 2,
+  "preprints": 0,
+  "noAbstract": 2,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-29T08:19+09:00"
+}
