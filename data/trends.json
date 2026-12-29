@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T23:01+09:00",
+ "updated": "2026-12-29T22:58+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 217,
- "baseN": 707,
+ "recentN": 206,
+ "baseN": 720,
  "weekly": [
   {
    "week": "2026-W38",
@@ -98,34 +98,38 @@
   {
    "week": "2026-W53",
    "AI×대기환경": 0,
-   "대기환경": 0,
+   "대기환경": 2,
    "AI×환경(벤치마킹)": 0
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 70
+   "n": 68
   },
   {
    "term": "pm2.5",
-   "n": 37
+   "n": 32
   },
   {
    "term": "machine learning",
-   "n": 28
+   "n": 25
   },
   {
    "term": "ozone",
-   "n": 26
+   "n": 24
   },
   {
    "term": "volatile organic compound",
-   "n": 17
+   "n": 16
   },
   {
    "term": "air quality",
-   "n": 15
+   "n": 14
+  },
+  {
+   "term": "source apportionment",
+   "n": 12
   },
   {
    "term": "black carbon",
@@ -133,10 +137,6 @@
   },
   {
    "term": "greenhouse gas",
-   "n": 11
-  },
-  {
-   "term": "source apportionment",
    "n": 11
   },
   {
@@ -149,15 +149,15 @@
   },
   {
    "term": "no2",
-   "n": 10
-  },
-  {
-   "term": "interpretable",
    "n": 9
   },
   {
    "term": "ammonia",
    "n": 9
+  },
+  {
+   "term": "interpretable",
+   "n": 8
   },
   {
    "term": "new particle formation",
@@ -169,101 +169,101 @@
    "term": "carbon capture",
    "recent": 4,
    "base": 0,
-   "ratio": 16.24
+   "ratio": 17.42
   },
   {
    "term": "health impact",
    "recent": 5,
    "base": 5,
-   "ratio": 3.25
+   "ratio": 3.48
   },
   {
    "term": "geos-chem",
    "recent": 5,
    "base": 6,
-   "ratio": 2.78
+   "ratio": 2.99
   },
   {
    "term": "ammonia",
    "recent": 9,
    "base": 11,
-   "ratio": 2.71
+   "ratio": 2.9
   },
   {
    "term": "atmospheric oxidation",
    "recent": 4,
    "base": 5,
-   "ratio": 2.71
-  },
-  {
-   "term": "data assimilation",
-   "recent": 4,
-   "base": 5,
-   "ratio": 2.71
+   "ratio": 2.9
   },
   {
    "term": "greenhouse gas",
    "recent": 11,
    "base": 15,
-   "ratio": 2.44
+   "ratio": 2.61
   },
   {
    "term": "photochemistry",
    "recent": 4,
    "base": 6,
-   "ratio": 2.32
+   "ratio": 2.49
   },
   {
    "term": "emission inventory",
    "recent": 3,
    "base": 5,
-   "ratio": 2.17
+   "ratio": 2.32
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "recent": 8,
    "base": 13,
-   "ratio": 2.09
+   "ratio": 2.24
   },
   {
-   "term": "haze",
-   "recent": 8,
-   "base": 13,
-   "ratio": 2.09
+   "term": "data assimilation",
+   "recent": 3,
+   "base": 6,
+   "ratio": 1.99
   },
   {
    "term": "satellite retrieval",
    "recent": 3,
    "base": 6,
+   "ratio": 1.99
+  },
+  {
+   "term": "haze",
+   "recent": 7,
+   "base": 14,
    "ratio": 1.86
   },
   {
    "term": "new particle formation",
    "recent": 8,
    "base": 16,
-   "ratio": 1.72
+   "ratio": 1.84
   },
   {
    "term": "black carbon",
    "recent": 11,
    "base": 22,
-   "ratio": 1.69
+   "ratio": 1.82
   },
   {
    "term": "atmospheric chemistry",
    "recent": 5,
    "base": 13,
-   "ratio": 1.39
+   "ratio": 1.49
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 28
+   "n": 25
   },
   {
    "term": "interpretable",
-   "n": 9
+   "n": 8
   },
   {
    "term": "tree ensemble (rf/gbm)",
@@ -275,18 +275,18 @@
   },
   {
    "term": "data assimilation",
-   "n": 4
+   "n": 3
   },
   {
    "term": "deep learning",
-   "n": 4
-  },
-  {
-   "term": "explainable",
    "n": 3
   },
   {
    "term": "shap",
+   "n": 2
+  },
+  {
+   "term": "explainable",
    "n": 2
   },
   {
@@ -309,7 +309,7 @@
  "journals": [
   {
    "j": "ACP",
-   "n": 47
+   "n": 46
   },
   {
    "j": "ES&T",
@@ -317,11 +317,11 @@
   },
   {
    "j": "Atmos. Environ.",
-   "n": 29
+   "n": 25
   },
   {
    "j": "Environ. Pollut.",
-   "n": 27
+   "n": 22
   },
   {
    "j": "AMT",
@@ -333,7 +333,7 @@
   },
   {
    "j": "J. Clean. Prod.",
-   "n": 14
+   "n": 13
   },
   {
    "j": "npj CAS",
@@ -345,11 +345,11 @@
   }
  ],
  "categories": {
-  "AI×대기환경": 14,
-  "대기환경": 169,
-  "AI×환경(벤치마킹)": 34
+  "AI×대기환경": 10,
+  "대기환경": 163,
+  "AI×환경(벤치마킹)": 33
  },
- "focusN": 15,
+ "focusN": 14,
  "focusTerms": [
   {
    "term": "carbon capture",

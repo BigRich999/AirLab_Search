@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-28T23:01+09:00",
+ "updated": "2026-12-29T22:58+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-29",
+   "headline": "연말 신규 논문 2편: 종관 기상에 따른 푸젠–대만 해안 오존 기여원 변화와 하이난 연안 PFAS 오염·기원 분석(모두 초록 미확보)",
+   "counts": {
+    "journals": 2,
+    "preprints": 0,
+    "detailed": 2,
+    "titleOnly": 0,
+    "fetchedNew": 16,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 2,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 0
+   },
+   "top": [
+    "Synoptic weather modulation of ozone source contributions in the Fujian–Taiwan coastal region: Implications for cross-strait air quality management",
+    "Pollution Characteristics, Media Partitioning, and Source Apportionment of Per- and Polyfluoroalkyl Substances in the Coastal Waters of Hainan Island"
+   ]
+  },
   {
    "date": "2026-12-28",
    "headline": "오늘은 필터를 통과한 신규 논문이 없습니다 (신규 등록 17건 모두 주제 필터 미통과)",
@@ -506,8 +527,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 202,
-  "catalog": 969,
-  "days": 22
+  "published": 204,
+  "catalog": 971,
+  "days": 23
  }
 }

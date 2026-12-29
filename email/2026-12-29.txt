@@ -1,0 +1,21 @@
+[AirLab Daily] 12월 29일 (화)
+연말 신규 논문 2편: 종관 기상에 따른 푸젠–대만 해안 오존 기여원 변화와 하이난 연안 PFAS 오염·기원 분석(모두 초록 미확보)
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-29
+
+- 기상–오존 상호작용: 종관 기상(synoptic weather) 유형에 따라 오존(O3) 기여원이 어떻게 달라지는지를 해협 양안(푸젠–대만) 대기질 관리 관점에서 다룬 연구 [1](초록 미확보)
+- 잔류성 오염물질의 기원 추적: 하이난섬 연안 해수에서 과불화화합물(PFAS)의 매체 간 분배와 오염원 할당(source apportionment)을 분석한 연구 [2](초록 미확보)
+- 오늘은 🎯 연구 초점(대기오염물질 저감·탄소저감·폐가스) 논문과 AI 활용 논문이 수집되지 않았음 — 연말 신규 등록 감소로 보임
+
+■ 정독 추천
+#1 Synoptic weather modulation of ozone source contributions in the Fujian–Taiwan coastal region: Implications for cross-strait air quality management
+  Qianyue Zheng, Lei Shu, Mengyu Zhang 외 5명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122589
+  요약: 종관 기상 유형별로 푸젠–대만 해안의 오존 기여원이 달라지는 양상을 분석(초록 미확보)
+
+#2 Pollution Characteristics, Media Partitioning, and Source Apportionment of Per- and Polyfluoroalkyl Substances in the Coastal Waters of Hainan Island
+  Tongyu Guo, Shengkai Cao, Yintian Zhang 외 8명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129824
+  요약: 하이난섬 연안 해수의 PFAS 오염 특성·매체 분배·오염원 할당을 분석(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
