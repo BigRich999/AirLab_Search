@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-31",
+ "status": "collecting",
+ "source": "Crossref + arXiv",
+ "runs": [
+  {
+   "at": "2026-12-31T05:11+09:00",
+   "fetched": 535,
+   "new": 36,
+   "added": 4,
+   "via": [
+    "Crossref(435)",
+    "arXiv(100)"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "10.1016/j.atmosenv.2026.122583",
+   "category": "대기환경",
+   "score": 7.2,
+   "score_atmos": 5.4,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "china",
+    "wrf-chem"
+   ],
+   "terms_ai": [],
+   "title": "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+   "authors": [
+    "Tibra Ishaq",
+    "Muhammad Burhan Khalid",
+    "Sana Ishaq",
+    "Muhammad Hamid Ch",
+    "Ling Bing Bu"
+   ],
+   "journal": "Atmospheric Environment",
+   "journal_abbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-30",
+   "doi": "10.1016/j.atmosenv.2026.122583",
+   "doi_url": "https://doi.org/10.1016/j.atmosenv.2026.122583",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122583",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.atmosenv.2026.122583",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.jhazmat.2026.144676",
+   "category": "대기환경",
+   "score": 4.2,
+   "score_atmos": 3.6,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "ozone"
+   ],
+   "terms_ai": [],
+   "title": "Indoor ozone emissions from ozonated water cleaning systems: use-phase dependence and near-field release during spraying",
+   "authors": [
+    "Benjamin Sutter",
+    "Annabelle Guilleux"
+   ],
+   "journal": "Journal of Hazardous Materials",
+   "journal_abbr": "J. Hazard. Mater.",
+   "publisher": "Elsevier",
+   "jif": 10.6,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-30",
+   "doi": "10.1016/j.jhazmat.2026.144676",
+   "doi_url": "https://doi.org/10.1016/j.jhazmat.2026.144676",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144676",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.jhazmat.2026.144676",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129846",
+   "category": "AI×환경(벤치마킹)",
+   "score": 8.5,
+   "score_atmos": 0.0,
+   "score_ai": 7.5,
+   "terms_atmos": [],
+   "terms_ai": [
+    "interpretable",
+    "machine learning"
+   ],
+   "title": "Occurrence, sources, and prioritization of legacy and emerging per- and polyfluoroalkyl substances in agricultural ditch-river systems: Integrating multimedia monitoring with interpretable machine learning",
+   "authors": [
+    "Minghua Zhu",
+    "Yihao Qin",
+    "Jun Wu",
+    "Jingkai Xu",
+    "Jianchao Liu"
+   ],
+   "journal": "Environmental Pollution",
+   "journal_abbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pub_date": "2026-12-01",
+   "created": "2026-12-30",
+   "doi": "10.1016/j.envpol.2026.129846",
+   "doi_url": "https://doi.org/10.1016/j.envpol.2026.129846",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129846",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.envpol.2026.129846",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "arXiv:2612.46401",
+   "category": "AI×환경(벤치마킹)",
+   "score": 3.4,
+   "score_atmos": 0.0,
+   "score_ai": 3.0,
+   "terms_atmos": [],
+   "terms_ai": [
+    "data assimilation",
+    "neural networks",
+    "u-net"
+   ],
+   "title": "Learning Optimal Drifter Release Locations for Surface Current Estimation in the Levantine Mediterranean",
+   "authors": [
+    "Anis Hammoud",
+    "Julien Brajard",
+    "Leila Issa"
+   ],
+   "journal": "arXiv (preprint)",
+   "journal_abbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pub_date": "2026-12-29",
+   "created": null,
+   "doi": "",
+   "doi_url": "https://arxiv.org/abs/2612.46401",
+   "url": "https://arxiv.org/abs/2612.46401",
+   "pdf_url": "https://arxiv.org/pdf/2612.46401",
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": true,
+   "abstract_source": null,
+   "preprint": true,
+   "source": "arxiv",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  }
+ ],
+ "window": "2026-12-30 05:44 ~ 2026-12-31 05:11 (KST, 신규 등록 기준)",
+ "counts": {
+  "fetchedNew": 36,
+  "journals": 3,
+  "preprints": 1,
+  "noAbstract": 3,
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "generatedAt": "2026-12-31T05:11+09:00"
+}
