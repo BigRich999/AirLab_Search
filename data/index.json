@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-29T22:58+09:00",
+ "updated": "2026-12-30T22:59+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-30",
+   "headline": "런던 지하철 파업이 대기질에 준 영향, 초미세입자 장기 노출과 급성 관상동맥증후군, 딥러닝 기반 기상 예측 연구 7편(모두 초록 미확보)",
+   "counts": {
+    "journals": 3,
+    "preprints": 4,
+    "detailed": 7,
+    "titleOnly": 0,
+    "fetchedNew": 44,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 2,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "How do Underground Strikes Affect Air Quality in London",
+    "Long-term exposure to ultrafine particles and incident acute coronary syndrome: effect modification by greenness and mediation by cardiometabolic risk factors",
+    "Frontogenesis mechanisms of spring cold fronts following two pathways over South China based on deep learning detection"
+   ]
+  },
   {
    "date": "2026-12-29",
    "headline": "연말 신규 논문 2편: 종관 기상에 따른 푸젠–대만 해안 오존 기여원 변화와 하이난 연안 PFAS 오염·기원 분석(모두 초록 미확보)",
@@ -527,8 +549,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 204,
-  "catalog": 971,
-  "days": 23
+  "published": 211,
+  "catalog": 978,
+  "days": 24
  }
 }

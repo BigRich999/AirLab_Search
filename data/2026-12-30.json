@@ -1,0 +1,453 @@
+{
+ "date": "2026-12-30",
+ "window": "2026-12-29 22:57 ~ 2026-12-30 05:44 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2026-12-30T22:59+09:00",
+ "headline": "런던 지하철 파업이 대기질에 준 영향, 초미세입자 장기 노출과 급성 관상동맥증후군, 딥러닝 기반 기상 예측 연구 7편(모두 초록 미확보)",
+ "trends": [
+  "교통 변화를 활용한 자연 실험: 런던 지하철(Underground) 파업 기간의 대기질 변화를 다뤄, 교통 수요 이동이 도로 배출과 오염도에 미치는 영향을 살핀 연구 [1](초록 미확보)",
+  "초미세입자(UFP) 건강 영향: 장기 노출과 급성 관상동맥증후군(ACS) 발생의 연관성을 녹지(greenness)의 효과 수정, 심혈관대사 위험인자의 매개 효과와 함께 분석한 연구 [2](초록 미확보)",
+  "딥러닝을 기상 현상 탐지·예측에 활용: 한랭전선 자동 탐지 [3], 물리 유도 머신러닝(physics-guided ML) 기반 몬순 강수 예측 [4], 머신러닝 전지구 기상예측의 열대저기압 학습자료 개선 [5], 데이터 기반 모델의 중규모 대류계(MCS) 전조 분석 [7]",
+  "오늘은 🎯 연구 초점(대기오염물질 저감·탄소저감·폐가스) 논문이 수집되지 않았음 — 연말 신규 등록 감소로 보임"
+ ],
+ "aiWatch": "프리프린트 4편이 모두 물리 지식을 결합하거나 학습자료를 다듬은 머신러닝 기상 예측 연구입니다(초록 미확보). 대기질 예측 모델에서도 물리 제약 결합과 극한 사례의 학습자료 보강을 검토해 볼 만합니다.",
+ "counts": {
+  "journals": 3,
+  "preprints": 4,
+  "detailed": 7,
+  "titleOnly": 0,
+  "fetchedNew": 44,
+  "byCategory": {
+   "AI×대기환경": 0,
+   "대기환경": 2,
+   "AI×환경(벤치마킹)": 1
+  },
+  "focus": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "acs": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1016/j.atmosenv.2026.122590",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "How do Underground Strikes Affect Air Quality in London",
+   "authors": [
+    "Vasileios N. Matthaios"
+   ],
+   "journal": "Atmospheric Environment",
+   "journalAbbr": "Atmos. Environ.",
+   "publisher": "Elsevier",
+   "jif": 3.8,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-28",
+   "doi": "10.1016/j.atmosenv.2026.122590",
+   "doiUrl": "https://doi.org/10.1016/j.atmosenv.2026.122590",
+   "url": "https://doi.org/10.1016/j.atmosenv.2026.122590",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosenv.2026.122590",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 6.3,
+   "termsAtmos": [
+    "air quality"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "런던 지하철 파업이 도시 대기질에 미친 영향을 분석(초록 미확보)",
+    "question": "제목상 런던 지하철(Underground) 파업으로 통행 수단이 바뀔 때 도시 대기오염 농도가 어떻게 달라지는지 밝히려는 것으로 보임",
+    "dataMethod": "제목상 파업 기간과 평상시의 대기질 비교(자연 실험 형태)로 보임. 대상 오염물질·관측망·통계 방법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "교통 수단 변화라는 단기 충격을 이용해 도로 배출 변화가 대기질에 주는 영향을 추정하는 설계는, 국내 대중교통 파업·차량 2부제·비상저감조치 기간의 배출 저감 효과를 정량 평가하는 연구 설계에 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "air quality",
+    "transport strike",
+    "natural experiment",
+    "traffic emissions",
+    "london"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129832",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Long-term exposure to ultrafine particles and incident acute coronary syndrome: effect modification by greenness and mediation by cardiometabolic risk factors",
+   "authors": [
+    "Zulipiye Aisan",
+    "Baode Xue",
+    "Zhengjie Feng",
+    "Mengxiao Yang",
+    "Wei Wang",
+    "Ningxin Zhang",
+    "Hui Miao",
+    "Kuai Yu"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-29",
+   "doi": "10.1016/j.envpol.2026.129832",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129832",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129832",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129832",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 4.6,
+   "termsAtmos": [
+    "ultrafine particles"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "초미세입자 장기 노출과 급성 관상동맥증후군 발생 연관성을 녹지·대사 위험인자와 함께 분석(초록 미확보)",
+    "question": "제목상 초미세입자(UFP) 장기 노출이 급성 관상동맥증후군(ACS) 발생과 연관되는지, 그 연관이 주거지 녹지(greenness)에 따라 달라지는지, 심혈관대사 위험인자가 매개하는지 밝히려는 것으로 보임",
+    "dataMethod": "제목상 코호트 등 발생(incident) 자료에 노출 추정치를 연결하고 효과 수정·매개 분석을 수행한 역학 연구로 보임. 대상 집단·노출 모델은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "질량 농도(PM2.5)가 아닌 입자 개수 기반 초미세입자 지표의 건강 영향을 다루므로, 연소·배가스 저감 기술 평가 시 질량 외에 입자 개수 저감 효과도 함께 보고해야 할 근거로 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "ultrafine particles",
+    "acute coronary syndrome",
+    "greenness",
+    "mediation analysis",
+    "long-term exposure"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.atmosres.2026.109534",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": false,
+   "title": "Frontogenesis mechanisms of spring cold fronts following two pathways over South China based on deep learning detection",
+   "authors": [
+    "Yujing Qin",
+    "Jiayi Tian",
+    "Xiang Wang",
+    "Qian Liu",
+    "Chuhan Lu"
+   ],
+   "journal": "Atmospheric Research",
+   "journalAbbr": "Atmos. Res.",
+   "publisher": "Elsevier",
+   "jif": 4.5,
+   "pubDate": "2026-12-01",
+   "created": "2026-12-28",
+   "doi": "10.1016/j.atmosres.2026.109534",
+   "doiUrl": "https://doi.org/10.1016/j.atmosres.2026.109534",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109534",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.atmosres.2026.109534",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 7.0,
+   "termsAtmos": [
+    "china"
+   ],
+   "termsAi": [
+    "deep learning"
+   ],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "딥러닝으로 탐지한 화남 지역 봄철 한랭전선의 두 이동 경로별 전선 발생 메커니즘 분석(초록 미확보)",
+    "question": "제목상 서로 다른 두 경로로 화남(South China)에 들어오는 봄철 한랭전선의 전선 발생(frontogenesis) 메커니즘 차이를 밝히려는 것으로 보임",
+    "dataMethod": "제목상 딥러닝으로 한랭전선을 자동 탐지한 뒤 경로별로 나눠 전선 발생 진단을 수행한 것으로 보임. 사용 자료·모델 구조는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "제목상 딥러닝 기반 전선 탐지(detection)를 사례 추출 단계에 활용한 것으로 보임. 구체적 기법은 원문 확인 필요",
+    "benchmark": "딥러닝으로 기상 현상 사례를 자동 추출한 뒤 물리 진단을 하는 2단계 구성은, 한반도 고농도 미세먼지 사례를 유발하는 기압 배치·전선 통과를 자동 분류해 오염 사례 분석에 쓰는 데 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "cold front",
+    "frontogenesis",
+    "deep learning",
+    "south china",
+    "feature detection"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "arXiv:2612.44662",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall",
+   "authors": [
+    "Naimish Mani B",
+    "James A. Baskaradas",
+    "Akhilesh Raja"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-28",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.44662",
+   "url": "https://arxiv.org/abs/2612.44662",
+   "pdfUrl": "https://arxiv.org/pdf/2612.44662",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 13.1,
+   "termsAtmos": [
+    "aerosol"
+   ],
+   "termsAi": [
+    "convolutional",
+    "machine learning",
+    "physics-guided",
+    "transformers"
+   ],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "물리 유도 머신러닝으로 인도 여름 몬순 강수를 격자 단위로 예측(초록 미확보)",
+    "question": "제목상 물리 지식을 결합한 머신러닝으로 인도 여름 몬순 강수를 격자 규모에서 예측하려는 것으로 보임",
+    "dataMethod": "제목상 물리 유도 머신러닝(physics-guided ML) 모델로 격자 강수를 예측한 것으로 보임. 입력 자료·검증 방식은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요(동료 심사 전 프리프린트)",
+    "aiMethod": "제목상 물리 제약·지식을 결합한 머신러닝 예측 모델로 보임",
+    "benchmark": "물리 지식을 결합한 격자 단위 예측 구성은, 대기질 예측에서 순수 데이터 모델 대신 배출·수송 정보를 제약으로 넣는 하이브리드 설계를 검토할 때 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "physics-guided machine learning",
+    "monsoon rainfall",
+    "india",
+    "gridded prediction"
+   ],
+   "n": 4
+  },
+  {
+   "id": "arXiv:2612.41805",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
+   "authors": [
+    "Zeyi Niu",
+    "Wei Huang",
+    "Zhuo Wang",
+    "Bo Qin",
+    "Yongqiang Sun",
+    "Zhaoyang Huo",
+    "Haofei Sun",
+    "Xinhai Han",
+    "Renlong Hang",
+    "Mu Mu"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-25",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.41805",
+   "url": "https://arxiv.org/abs/2612.41805",
+   "pdfUrl": "https://arxiv.org/pdf/2612.41805",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 6.8,
+   "termsAtmos": [],
+   "termsAi": [
+    "artificial intelligence",
+    "graph neural",
+    "machine learning",
+    "neural network",
+    "transformer"
+   ],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "머신러닝 전지구 기상예측 모델의 학습자료에서 열대저기압 표현을 개선(초록 미확보)",
+    "question": "제목상 머신러닝 전지구 기상예측 모델의 학습자료에서 열대저기압이 약하게 표현되는 문제를 개선하려는 것으로 보임",
+    "dataMethod": "제목상 학습자료의 열대저기압 표현을 보정·보강한 뒤 머신러닝 기상예측 모델을 학습한 것으로 보임. 구체적 방법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요(동료 심사 전 프리프린트)",
+    "aiMethod": "제목상 전지구 머신러닝 기상예측 모델과 학습자료 개선 전략으로 보임",
+    "benchmark": "모델 구조보다 학습자료 품질을 손보는 접근은, 대기질 예측 모델에서 드물게 나타나는 고농도 사례가 학습자료에서 과소 표현되는 문제를 다룰 때 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "tropical cyclone",
+    "machine learning weather prediction",
+    "training data",
+    "global forecasting"
+   ],
+   "n": 5
+  },
+  {
+   "id": "arXiv:2612.43468",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Critical exponents, topological transitions, and physics-informed prediction in a low-order atmospheric circulation model",
+   "authors": [
+    "Ju Kang"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-27",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.43468",
+   "url": "https://arxiv.org/abs/2612.43468",
+   "pdfUrl": "https://arxiv.org/pdf/2612.43468",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 6.2,
+   "termsAtmos": [],
+   "termsAi": [
+    "interpretable",
+    "physics-informed"
+   ],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "저차 대기순환 모델의 임계 지수·위상 전이와 물리 정보 기반 예측(초록 미확보)",
+    "question": "제목상 저차(low-order) 대기순환 모델에서 임계 지수(critical exponents)와 위상 전이(topological transitions)를 분석하고 물리 정보 기반 예측 가능성을 살피려는 것으로 보임",
+    "dataMethod": "제목상 저차 대기순환 모델의 동역학 분석과 물리 정보 기반(physics-informed) 예측을 결합한 것으로 보임. 구체적 방법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요(동료 심사 전 프리프린트)",
+    "aiMethod": "제목상 물리 정보 기반 예측 기법으로 보임. 머신러닝 사용 여부는 원문 확인 필요",
+    "benchmark": "단순 모델로 체제 전이와 예측 가능성을 따져 보는 접근은, 대기 정체·환기 조건의 급변을 다루는 이론적 배경으로 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "low-order model",
+    "atmospheric circulation",
+    "critical exponents",
+    "physics-informed prediction"
+   ],
+   "n": 6
+  },
+  {
+   "id": "arXiv:2612.44136",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model",
+   "authors": [
+    "Bo Qin",
+    "Yi Deng",
+    "Zhenyu You",
+    "Shijin Yuan"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-28",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.44136",
+   "url": "https://arxiv.org/abs/2612.44136",
+   "pdfUrl": "https://arxiv.org/pdf/2612.44136",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 3.6,
+   "termsAtmos": [],
+   "termsAi": [
+    "data-driven"
+   ],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "데이터 기반 모델로 미국 봄철 중규모 대류계의 대규모 순환 전조 경로를 분석(초록 미확보)",
+    "question": "제목상 미국 봄철 중규모 대류계(MCS)에 앞서 나타나는 대규모 순환 전조 경로를 찾아 예측에 활용하려는 것으로 보임",
+    "dataMethod": "제목상 데이터 기반(data-driven) 모델로 대규모 순환 전조와 MCS 발생의 관계를 분석한 것으로 보임. 구체적 자료·모델은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요(동료 심사 전 프리프린트)",
+    "aiMethod": "제목상 데이터 기반 예측 모델로 보임. 구체적 기법은 원문 확인 필요",
+    "benchmark": "대규모 순환 전조로 국지 현상을 예측하는 구성은, 고농도 미세먼지 사례를 며칠 앞선 순환 패턴으로 조기 예측하는 연구 설계에 참고할 만함",
+    "basis": "title"
+   },
+   "tags": [
+    "mesoscale convective systems",
+    "precursors",
+    "data-driven model",
+    "large-scale circulation"
+   ],
+   "n": 7
+  }
+ ]
+}

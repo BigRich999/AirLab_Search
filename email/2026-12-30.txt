@@ -1,0 +1,31 @@
+[AirLab Daily] 12월 30일 (수)
+런던 지하철 파업이 대기질에 준 영향, 초미세입자 장기 노출과 급성 관상동맥증후군, 딥러닝 기반 기상 예측 연구 7편(모두 초록 미확보)
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2026-12-30
+
+- 교통 변화를 활용한 자연 실험: 런던 지하철(Underground) 파업 기간의 대기질 변화를 다뤄, 교통 수요 이동이 도로 배출과 오염도에 미치는 영향을 살핀 연구 [1](초록 미확보)
+- 초미세입자(UFP) 건강 영향: 장기 노출과 급성 관상동맥증후군(ACS) 발생의 연관성을 녹지(greenness)의 효과 수정, 심혈관대사 위험인자의 매개 효과와 함께 분석한 연구 [2](초록 미확보)
+- 딥러닝을 기상 현상 탐지·예측에 활용: 한랭전선 자동 탐지 [3], 물리 유도 머신러닝(physics-guided ML) 기반 몬순 강수 예측 [4], 머신러닝 전지구 기상예측의 열대저기압 학습자료 개선 [5], 데이터 기반 모델의 중규모 대류계(MCS) 전조 분석 [7]
+- 오늘은 🎯 연구 초점(대기오염물질 저감·탄소저감·폐가스) 논문이 수집되지 않았음 — 연말 신규 등록 감소로 보임
+
+■ 정독 추천
+#1 How do Underground Strikes Affect Air Quality in London
+  Vasileios N. Matthaios / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122590
+  요약: 런던 지하철 파업이 도시 대기질에 미친 영향을 분석(초록 미확보)
+
+#2 Long-term exposure to ultrafine particles and incident acute coronary syndrome: effect modification by greenness and mediation by cardiometabolic risk factors
+  Zulipiye Aisan, Baode Xue, Zhengjie Feng 외 5명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129832
+  요약: 초미세입자 장기 노출과 급성 관상동맥증후군 발생 연관성을 녹지·대사 위험인자와 함께 분석(초록 미확보)
+
+#3 Frontogenesis mechanisms of spring cold fronts following two pathways over South China based on deep learning detection
+  Yujing Qin, Jiayi Tian, Xiang Wang 외 2명 / Atmospheric Research (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosres.2026.109534
+  요약: 딥러닝으로 탐지한 화남 지역 봄철 한랭전선의 두 이동 경로별 전선 발생 메커니즘 분석(초록 미확보)
+
+■ 함께 볼 논문 · 프리프린트
+#4 Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall — arXiv https://arxiv.org/abs/2612.44662
+#5 Improving tropical cyclone representation in training data for global machine-learning weather prediction — arXiv https://arxiv.org/abs/2612.41805
+#6 Critical exponents, topological transitions, and physics-informed prediction in a low-order atmospheric circulation model — arXiv https://arxiv.org/abs/2612.43468
+#7 Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model — arXiv https://arxiv.org/abs/2612.44136
