@@ -1,11 +1,33 @@
 {
- "updated": "2026-12-30T22:59+09:00",
+ "updated": "2026-12-31T22:58+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2026-12-31",
+   "headline": "파키스탄 펀자브 XCO2 변동 모델링·예측, 오존수 세정기의 실내 오존 배출, 농업 수계 PFAS 해석형 머신러닝 등 4편(모두 초록 미확보)",
+   "counts": {
+    "journals": 3,
+    "preprints": 1,
+    "detailed": 4,
+    "titleOnly": 0,
+    "fetchedNew": 36,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 2,
+     "AI×환경(벤치마킹)": 1
+    },
+    "focus": 0
+   },
+   "top": [
+    "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+    "Indoor ozone emissions from ozonated water cleaning systems: use-phase dependence and near-field release during spraying",
+    "Occurrence, sources, and prioritization of legacy and emerging per- and polyfluoroalkyl substances in agricultural ditch-river systems: Integrating multimedia monitoring with interpretable machine learning"
+   ]
+  },
   {
    "date": "2026-12-30",
    "headline": "런던 지하철 파업이 대기질에 준 영향, 초미세입자 장기 노출과 급성 관상동맥증후군, 딥러닝 기반 기상 예측 연구 7편(모두 초록 미확보)",
@@ -549,8 +571,8 @@
  ],
  "monthly": [],
  "totals": {
-  "published": 211,
-  "catalog": 978,
-  "days": 24
+  "published": 215,
+  "catalog": 982,
+  "days": 25
  }
 }
