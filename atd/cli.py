@@ -266,6 +266,13 @@ def run_fulltext(args):
             tries.append(("arxiv-pdf", lambda: pdf_text(f"https://arxiv.org/pdf/{pid.split(':', 1)[1]}")))
         if p.get("pdf_url"):
             tries.append(("oa-pdf", lambda: pdf_text(p["pdf_url"])))
+        m = re.match(r"10\.5194/([a-z]+)-(\d+)-(\d+)-(\d{4})$", doi)
+        if m:  # Copernicus(EGU) 오픈액세스: DOI → PDF 주소 규칙
+            j, v, pg, y = m.groups()
+            tries.append(("copernicus-pdf", lambda: pdf_text(
+                f"https://{j}.copernicus.org/articles/{v}/{pg}/{y}/{doi.split('/', 1)[1]}.pdf")))
+        if doi.startswith("10.1038/") and p.get("is_oa"):
+            tries.append(("nature-pdf", lambda: pdf_text(f"https://www.nature.com/articles/{doi.split('/', 1)[1]}.pdf")))
         if p.get("oa_landing"):
             tries.append(("oa-html", lambda: html_text(p["oa_landing"])))
         for name, fn in tries:
