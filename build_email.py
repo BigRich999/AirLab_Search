@@ -122,6 +122,7 @@ def build(date):
   <div style="margin-top:12px;padding:10px 14px;background:{ACCENT_SOFT};border-radius:12px;font-size:14.5px;line-height:1.65;color:{INK}"><b style="color:{ACCENT}">한 줄 요약</b> {e(s["oneLiner"])}</div>
   <ul style="margin:10px 0 0;padding-left:18px;font-size:14px;line-height:1.6;color:{INK2}">{finds}</ul>
   <div style="margin-top:8px;font-size:13.5px;line-height:1.6;color:{INK2}"><b style="color:{MINT}">💡 벤치마킹</b> {e(s["benchmark"])}</div>
+  {f'<div style="margin-top:6px;font-size:13.5px;line-height:1.6;color:{INK2}"><b style="color:#7c55c4">🔭 연구 공백</b> {e(s["gap"])}</div>' if s.get("gap") else ""}
   {basis}
 </td></tr></table>
 </td></tr>'''
@@ -152,6 +153,28 @@ def build(date):
                       f'<span style="color:{INK3}">— {e(x.get("journalAbbr"))}</span></li>' for x in tonly[:20])
         tonly_html = (f'<tr><td style="padding:0 0 14px;font-size:13px;color:{INK2}"><b>서지만 수록 {len(tonly)}편</b>'
                       f'<ul style="padding-left:18px;margin:6px 0">{lis}</ul></td></tr>')
+
+    concepts, seen = [], set()
+    for it in items:
+        for cc in it.get("concepts") or []:
+            k = cc["term"].lower()
+            if k not in seen:
+                seen.add(k)
+                concepts.append((cc, it["n"]))
+    concept_html = ""
+    if concepts:
+        lis = "".join(
+            f'<li style="margin:5px 0"><b style="color:{INK}">{e(cc.get("ko") or cc["term"])}</b>'
+            f'{(" (" + e(cc["term"]) + ")") if cc.get("ko") else ""} — {e(cc["def"])} '
+            f'<a href="{link(date, n)}" style="color:{ACCENT};text-decoration:none">#{n}</a></li>'
+            for cc, n in concepts[:8])
+        concept_html = f'''
+<tr><td style="padding:0 0 14px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f0e9fc;border-radius:18px"><tr><td style="padding:16px 20px">
+  <div style="font-size:13px;font-weight:800;color:#7c55c4">📘 오늘의 핵심 개념 — 전공 용어 익히기</div>
+  <ul style="padding-left:18px;margin:8px 0 0;font-size:14px;line-height:1.6;color:{INK2}">{lis}</ul>
+  <a href="{SITE}#glossary" style="display:inline-block;margin-top:8px;color:#7c55c4;font-weight:700;font-size:13px;text-decoration:none">누적 용어집 보기 →</a>
+</td></tr></table></td></tr>'''
 
     brief_html = ""
     if datetime.date(y, m, dd).weekday() == 6 or dd == 1:
@@ -190,6 +213,7 @@ def build(date):
 {brief_html}
 <tr><td style="font-size:13px;font-weight:700;color:{INK3};padding:4px 2px 10px">⭐ 정독 추천</td></tr>
 {feat_html}
+{concept_html}
 {block("📚 함께 볼 논문", rest)}
 {block("📝 프리프린트 (동료심사 전)", pre)}
 {tonly_html}
@@ -206,6 +230,10 @@ def build(date):
         lines += [f"#{it['n']} {it['title']}", f"  {authors(it, 3)} / {it.get('journal')} ({it.get('publisher')})",
                   f"  DOI: https://doi.org/{it['doi']}" if it.get("doi") else f"  {it.get('url')}",
                   f"  요약: {it['summary']['oneLiner']}", ""]
+    if concepts:
+        lines.append("■ 오늘의 핵심 개념")
+        lines += [f"- {cc.get('ko') or cc['term']} ({cc['term']}): {cc['def']} [#{n}]" for cc, n in concepts[:8]]
+        lines.append("")
     lines.append("■ 함께 볼 논문 · 프리프린트")
     for it in rest + pre:
         lines.append(f"#{it['n']} {it['title']} — {it.get('journalAbbr')} "

@@ -1,0 +1,230 @@
+{
+ "updated": "2027-01-01T13:40+09:00",
+ "terms": [
+  {
+   "term": "ConvLSTM",
+   "ko": "합성곱 LSTM",
+   "def": "LSTM의 행렬곱을 합성곱 연산으로 바꿔 격자 자료의 공간 구조와 시간 의존성을 함께 학습하는 순환 신경망. 강수 나우캐스팅·농도장 예측 등 시공간 예측에 널리 쓰인다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 1,
+     "t": "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+     "why": "XCO2 변동 예측 모델로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "frontogenesis",
+   "ko": "전선 발생",
+   "def": "수평 온도 경도가 바람의 변형·수렴 등으로 강해져 전선이 만들어지거나 강화되는 과정. 전선 발생 함수로 그 기여 항목을 정량 진단한다.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 3,
+     "t": "Frontogenesis mechanisms of spring cold fronts following two pathways over South China based on deep learning detection",
+     "why": "두 경로별 한랭전선의 메커니즘 비교에 쓴 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "indoor ozone",
+   "ko": "실내 오존",
+   "def": "실내 오존은 주로 외기 유입이나 오존 발생 기기에서 생기며, 실내 표면·테르펜류와 반응해 포름알데하이드·2차 유기 에어로졸 같은 2차 오염물질을 만든다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 2,
+     "t": "Indoor ozone emissions from ozonated water cleaning systems: use-phase dependence and near-field release during spraying",
+     "why": "오존수 세정기가 실내 오존 발생원이 되는지 다룸",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "interpretable machine learning",
+   "ko": "해석형 머신러닝",
+   "def": "예측 성능뿐 아니라 어떤 입력 변수가 결과에 얼마나, 어느 방향으로 기여했는지 설명할 수 있게 만든 머신러닝. SHAP·부분의존도(PDP) 같은 사후 해석 기법이 대표적이다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 3,
+     "t": "Occurrence, sources, and prioritization of legacy and emerging per- and polyfluoroalkyl substances in agricultural ditch-river systems: Integrating multimedia monitoring with interpretable machine learning",
+     "why": "PFAS 분포의 영향 요인·출처를 해석하는 데 쓴 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "mediation analysis",
+   "ko": "매개 분석",
+   "def": "노출이 결과에 미치는 전체 효과를, 중간 변수(매개변수)를 거치는 간접 효과와 나머지 직접 효과로 나눠 추정하는 통계 방법.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 2,
+     "t": "Long-term exposure to ultrafine particles and incident acute coronary syndrome: effect modification by greenness and mediation by cardiometabolic risk factors",
+     "why": "심혈관대사 위험인자를 매개변수로 본 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "mesoscale convective system",
+   "ko": "중규모 대류계(MCS)",
+   "def": "여러 뇌우가 모여 수백 km 규모로 조직화된 대류 시스템. 수 시간 이상 지속되며 집중호우를 일으킨다.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 7,
+     "t": "Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Springtime Mesoscale Convective Systems in a Data-Driven Model",
+     "why": "데이터 기반 모델의 예측 대상",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "natural experiment",
+   "ko": "자연 실험",
+   "def": "연구자가 통제하지 않은 외부 사건(파업·정책 시행·봉쇄 등)이 만든 급격한 변화를 처치처럼 보고, 사건 전후나 영향권 안팎을 비교해 인과 효과를 추정하는 설계.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 1,
+     "t": "How do Underground Strikes Affect Air Quality in London",
+     "why": "지하철 파업을 교통 수요 충격으로 이용한 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "near-field exposure",
+   "ko": "근거리 노출",
+   "def": "오염원 바로 주변(대개 1~2 m 이내)에서 실내 전체 평균보다 훨씬 높은 농도에 사람이 노출되는 현상. 방 전체를 균일 혼합으로 가정하는 단일 구획 모델은 이를 과소평가한다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 2,
+     "t": "Indoor ozone emissions from ozonated water cleaning systems: use-phase dependence and near-field release during spraying",
+     "why": "분사 중 사용자 주변의 오존 방출을 보려는 관점으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "optimal sensor placement",
+   "ko": "최적 관측 지점 선정",
+   "def": "한정된 수의 센서·관측 장비를 어디에 둬야 관심 변수를 가장 정확히 추정할 수 있는지 찾는 최적화 문제. 관측망 설계(network design)라고도 한다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 4,
+     "t": "Learning Optimal Drifter Release Locations for Surface Current Estimation in the Levantine Mediterranean",
+     "why": "표류 부이 투하 위치를 학습으로 고르는 문제로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "PFAS",
+   "ko": "과불화화합물",
+   "def": "탄소-불소 결합이 여러 개 이어진 합성 화학물질군. 분해가 매우 어려워 '영원한 화학물질'로 불리며, PFOA·PFOS 같은 기존 물질 규제 이후 대체 물질(신규 PFAS)이 늘고 있다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 3,
+     "t": "Occurrence, sources, and prioritization of legacy and emerging per- and polyfluoroalkyl substances in agricultural ditch-river systems: Integrating multimedia monitoring with interpretable machine learning",
+     "why": "농업 수계에서 기존·신규 PFAS 분포를 다룸",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "physics-guided machine learning",
+   "ko": "물리 유도 머신러닝",
+   "def": "보존 법칙·물리 모델 출력·물리 제약 손실 항 등을 머신러닝의 입력이나 학습 목표에 넣어, 자료가 적거나 외삽할 때도 물리적으로 그럴듯한 예측을 얻으려는 접근.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 4,
+     "t": "Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall",
+     "why": "몬순 강수 격자 예측에 쓴 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "reanalysis",
+   "ko": "재분석 자료",
+   "def": "과거 관측을 하나의 고정된 수치모델·자료동화 체계로 일관되게 다시 분석해 만든 장기 격자 자료(예: ERA5). 머신러닝 기상 모델의 주된 학습 자료로 쓰인다.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 5,
+     "t": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
+     "why": "ML 기상예측 학습자료의 열대저기압 표현 문제와 관련된 것으로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "ultrafine particles",
+   "ko": "초미세입자(UFP)",
+   "def": "지름 100 nm 이하의 입자. 질량은 작지만 개수 농도가 매우 높고 폐포 깊숙이 침투하며, 연소 배출과 신규 입자 생성이 주된 발생원이다. 질량 기준 PM2.5로는 잘 드러나지 않는다.",
+   "first": "2026-12-30",
+   "papers": [
+    {
+     "d": "2026-12-30",
+     "n": 2,
+     "t": "Long-term exposure to ultrafine particles and incident acute coronary syndrome: effect modification by greenness and mediation by cardiometabolic risk factors",
+     "why": "장기 노출 변수로 다룸",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "WRF-Chem",
+   "ko": "WRF-Chem 기상-화학 결합 모델",
+   "def": "기상 모델 WRF에 기체·에어로졸 화학과 배출·침적 과정을 온라인으로 결합한 지역 규모 수치모델. 기상과 화학을 같은 시간 단계에서 함께 계산해 상호작용을 반영한다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 1,
+     "t": "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+     "why": "XCO2 시공간장을 모의하는 도구로 보임",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "XCO2",
+   "ko": "CO2 기둥 평균 건조공기 몰분율",
+   "def": "지표부터 대기 꼭대기까지 공기 기둥 전체의 CO2 양을 건조공기 기준 평균 몰분율(ppm)로 나타낸 값. OCO-2·GOSAT 같은 위성이 분광 관측으로 산출하며, 지표 농도와 달리 수송·혼합의 영향을 함께 담는다.",
+   "first": "2026-12-31",
+   "papers": [
+    {
+     "d": "2026-12-31",
+     "n": 1,
+     "t": "Integrating WRF-Chem simulations, satellite validation, and ConvLSTM forecasting to characterize XCO2 variability along the China–Pakistan economic corridor in Punjab",
+     "why": "펀자브 CPEC 구간의 변동을 나타내는 분석 대상 변수로 보임",
+     "f": 0
+    }
+   ]
+  }
+ ]
+}

@@ -3,6 +3,7 @@
   data/index.json   날짜 목록·헤드라인·분류별 편수, 주간/월간 브리핑 목록
   data/catalog.json 누적 전체 논문 (검색용, 가벼운 형식) — 발간분 + 백필 기준선
   data/trends.json  주간 추이, 상위·부상 키워드, AI 기법, 학술지 분포
+  data/glossary.json 발간호 concepts(핵심 개념)를 모은 누적 용어집
 """
 import collections
 import datetime as dt
@@ -67,14 +68,32 @@ def check_day(f, d):
                 assert s.get(k), (f, it["id"], k)
 
 
+NOVELTY = {"높음", "보통", "낮음"}
+GROUNDING = {"직접 근거", "간접 근거", "근거 부족"}
+FEASIBILITY = {"가능", "조건부 가능", "어려움"}
+
+
 def check_brief(f, b):
     for k in ("period", "from", "to", "summary", "hotTopics"):
         assert b.get(k), (f, k)
+    for i, x in enumerate(b.get("ideas") or []):
+        for k in ("title", "gap", "refs"):
+            assert x.get(k), (f, "ideas", i, k)
+        assert x.get("novelty") in NOVELTY, (f, "ideas", i, "novelty", sorted(NOVELTY))
+        assert x.get("grounding") in GROUNDING, (f, "ideas", i, "grounding", sorted(GROUNDING))
+        assert x.get("feasibility") in FEASIBILITY, (f, "ideas", i, "feasibility", sorted(FEASIBILITY))
+        for r in x["refs"]:
+            assert r.get("date") and r.get("n"), (f, "ideas", i, "refs")
+
+
+def gkey(term):
+    return re.sub(r"[^0-9a-z가-힣.+]+", " ", (term or "").lower()).strip()
 
 
 def main():
     days = sorted(glob.glob("data/20??-??-??.json"), reverse=True)
     index_dates, catalog = [], []
+    gloss = {}
     for f in days:
         d = json.load(open(f, encoding="utf-8"))
         check_day(f, d)
@@ -84,6 +103,12 @@ def main():
             "top": [x["title"] for x in d["items"] if x.get("featured")][:3],
         })
         for it in d["items"]:
+            for c in it.get("concepts") or []:
+                g = gloss.setdefault(gkey(c["term"]), {"term": c["term"], "ko": c.get("ko", ""), "def": c["def"],
+                                                       "first": d["date"], "papers": []})
+                g["first"] = min(g["first"], d["date"])
+                g["papers"].append({"d": d["date"], "n": it["n"], "t": it["title"], "why": c.get("why", ""),
+                                    "f": 1 if it.get("focus") else 0})
             a = it.get("authors") or []
             catalog.append({
                 "d": d["date"], "e": eff_date(it, dd).isoformat(), "n": it["n"], "c": it["category"],
@@ -94,6 +119,8 @@ def main():
                 "tm": sorted({norm(t) for t in it.get("termsAtmos", []) + it.get("termsAi", []) + it.get("termsFocus", [])} - IGNORE),
                 "f": 1 if it.get("focus") else 0, "tf": sorted({norm(t) for t in it.get("termsFocus", [])}),
                 "ta": sorted({norm(t) for t in it.get("termsAi", [])} - IGNORE),
+                "cn": [c["term"] for c in it.get("concepts") or []],
+                **({"i": it["id"]} if it["id"] != it.get("doi") else {}),
                 "p": 1,
             })
     published = {c["doi"] for c in catalog if c.get("doi")}
@@ -163,7 +190,7 @@ def main():
             b = json.load(open(f, encoding="utf-8"))
             check_brief(f, b)
             lst.append({"id": os.path.basename(f)[:-5], "period": b["period"], "from": b["from"], "to": b["to"],
-                        "summary": b["summary"]})
+                        "summary": b["summary"], "ideas": len(b.get("ideas") or [])})
         briefs[kind] = lst
 
     idx = {"updated": dt.datetime.now(KST).isoformat(timespec="minutes"), "categories": CATS,
@@ -174,9 +201,14 @@ def main():
     json.dump(catalog, open("data/catalog.json", "w", encoding="utf-8"), ensure_ascii=False,
               separators=(",", ":"))
     json.dump(trends, open("data/trends.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    glist = sorted(gloss.values(), key=lambda g: g["term"].lower())
+    for g in glist:
+        g["papers"].sort(key=lambda p: p["d"], reverse=True)
+    json.dump({"updated": idx["updated"], "terms": glist}, open("data/glossary.json", "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
     print(f"[build_index] 발간 {len(index_dates)}일, 누적 {len(catalog)}편 "
           f"(발간 {idx['totals']['published']}, 기준선 {len(catalog) - idx['totals']['published']}), "
-          f"부상 키워드 {len(trends['emerging'])}개, 브리핑 주간 {len(briefs['weekly'])}·월간 {len(briefs['monthly'])}")
+          f"부상 키워드 {len(trends['emerging'])}개, 용어집 {len(glist)}개, 브리핑 주간 {len(briefs['weekly'])}·월간 {len(briefs['monthly'])}")
 
 
 if __name__ == "__main__":

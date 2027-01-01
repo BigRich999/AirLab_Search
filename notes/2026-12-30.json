@@ -27,7 +27,18 @@
         "traffic emissions",
         "london"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "natural experiment",
+          "ko": "자연 실험",
+          "def": "연구자가 통제하지 않은 외부 사건(파업·정책 시행·봉쇄 등)이 만든 급격한 변화를 처치처럼 보고, 사건 전후나 영향권 안팎을 비교해 인과 효과를 추정하는 설계.",
+          "why": "지하철 파업을 교통 수요 충격으로 이용한 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "파업 기간의 농도 변화에서 기상 변동의 영향을 걷어내려면 어떤 통제 방법(기상 정규화, 대조 지역 등)을 쓸 수 있을까?"
+      ]
     },
     "10.1016/j.envpol.2026.129832": {
       "rank": 2,
@@ -47,7 +58,24 @@
         "mediation analysis",
         "long-term exposure"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "ultrafine particles",
+          "ko": "초미세입자(UFP)",
+          "def": "지름 100 nm 이하의 입자. 질량은 작지만 개수 농도가 매우 높고 폐포 깊숙이 침투하며, 연소 배출과 신규 입자 생성이 주된 발생원이다. 질량 기준 PM2.5로는 잘 드러나지 않는다.",
+          "why": "장기 노출 변수로 다룸"
+        },
+        {
+          "term": "mediation analysis",
+          "ko": "매개 분석",
+          "def": "노출이 결과에 미치는 전체 효과를, 중간 변수(매개변수)를 거치는 간접 효과와 나머지 직접 효과로 나눠 추정하는 통계 방법.",
+          "why": "심혈관대사 위험인자를 매개변수로 본 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "배가스 저감 기술이 PM 질량은 줄이지만 입자 개수는 덜 줄인다면, 건강 관점에서 그 기술을 어떻게 평가해야 할까?"
+      ]
     },
     "10.1016/j.atmosres.2026.109534": {
       "rank": 3,
@@ -67,7 +95,15 @@
         "south china",
         "feature detection"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "frontogenesis",
+          "ko": "전선 발생",
+          "def": "수평 온도 경도가 바람의 변형·수렴 등으로 강해져 전선이 만들어지거나 강화되는 과정. 전선 발생 함수로 그 기여 항목을 정량 진단한다.",
+          "why": "두 경로별 한랭전선의 메커니즘 비교에 쓴 것으로 보임"
+        }
+      ]
     },
     "arXiv:2612.44662": {
       "rank": 4,
@@ -86,7 +122,18 @@
         "india",
         "gridded prediction"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "physics-guided machine learning",
+          "ko": "물리 유도 머신러닝",
+          "def": "보존 법칙·물리 모델 출력·물리 제약 손실 항 등을 머신러닝의 입력이나 학습 목표에 넣어, 자료가 적거나 외삽할 때도 물리적으로 그럴듯한 예측을 얻으려는 접근.",
+          "why": "몬순 강수 격자 예측에 쓴 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "대기질 예측 모델에 넣을 수 있는 물리 제약(질량 보존, 배출-농도 관계 등)에는 무엇이 있을까?"
+      ]
     },
     "arXiv:2612.41805": {
       "rank": 5,
@@ -105,7 +152,15 @@
         "training data",
         "global forecasting"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "reanalysis",
+          "ko": "재분석 자료",
+          "def": "과거 관측을 하나의 고정된 수치모델·자료동화 체계로 일관되게 다시 분석해 만든 장기 격자 자료(예: ERA5). 머신러닝 기상 모델의 주된 학습 자료로 쓰인다.",
+          "why": "ML 기상예측 학습자료의 열대저기압 표현 문제와 관련된 것으로 보임"
+        }
+      ]
     },
     "arXiv:2612.43468": {
       "rank": 6,
@@ -143,7 +198,15 @@
         "data-driven model",
         "large-scale circulation"
       ],
-      "basis": "title"
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "mesoscale convective system",
+          "ko": "중규모 대류계(MCS)",
+          "def": "여러 뇌우가 모여 수백 km 규모로 조직화된 대류 시스템. 수 시간 이상 지속되며 집중호우를 일으킨다.",
+          "why": "데이터 기반 모델의 예측 대상"
+        }
+      ]
     }
   }
 }

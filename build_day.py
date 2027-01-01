@@ -22,6 +22,24 @@ def fail(msg):
     sys.exit(1)
 
 
+def check_extras(pid, n):
+    """대학원생 학습용 선택 필드: concepts(핵심 개념)·gap(연구 공백)·discuss(토론 질문)"""
+    cs = n.get("concepts")
+    if cs is not None:
+        if not isinstance(cs, list) or len(cs) > 3:
+            fail(f"{pid}: concepts 는 0~3개 목록")
+        for c in cs:
+            if not isinstance(c, dict) or not c.get("term") or not c.get("def"):
+                fail(f"{pid}: concepts 항목에는 term·def 가 필요합니다 (ko·why 선택)")
+            if len(c["def"]) > 220:
+                fail(f"{pid}: concepts '{c['term']}' 정의는 220자 이내")
+    if n.get("gap") is not None and not isinstance(n["gap"], str):
+        fail(f"{pid}: gap 은 문자열")
+    ds = n.get("discuss")
+    if ds is not None and (not isinstance(ds, list) or len(ds) > 2 or not all(isinstance(x, str) and x for x in ds)):
+        fail(f"{pid}: discuss 는 1~2개 문자열 목록")
+
+
 def main(day):
     settings = yaml.safe_load(open("config/settings.yaml", encoding="utf-8"))
     pub = settings["publish"]
@@ -52,6 +70,7 @@ def main(day):
             fail(f"{pid}: basis 는 abstract|title|web")
         if "rank" in n:
             ranks.append(n["rank"])
+        check_extras(pid, n)
     if len(ranks) != len(set(ranks)):
         fail("rank 중복")
     if len(nitems) > pub["max_detailed"]:
@@ -79,6 +98,12 @@ def main(day):
                              ["oneLiner", "question", "dataMethod", "findings", "limitations", "aiMethod",
                               "benchmark", "basis"]}
             it["summary"]["basis"] = n.get("basis", "abstract")
+            if n.get("concepts"):
+                it["concepts"] = [{k: c.get(k) for k in ("term", "ko", "def", "why") if c.get(k)} for c in n["concepts"]]
+            if n.get("gap"):
+                it["summary"]["gap"] = n["gap"]
+            if n.get("discuss"):
+                it["summary"]["discuss"] = n["discuss"]
             it["tags"] = [t.lower() for t in (n.get("tags") or [])][:6]
         items.append(it)
 

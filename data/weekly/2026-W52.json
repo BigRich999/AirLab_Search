@@ -12,15 +12,96 @@
   ],
   "aiMethods": "이번 주 AI×대기환경 논문은 1편으로 적었지만 설계 참고 가치가 컸습니다. 저가 가스센서 ML 보정 연구(12/22 #1)는 5개 알고리즘 중 랜덤포레스트가 가장 좋았고, 학습자료를 1시간에서 2분 해상도로 바꾸면 성능이 11~21% 개선되며, EU 지시적 측정 기준을 맞추는 최소 학습 비율(매월 보정 시 약 50%)까지 제시해 평가 지표를 R² 대신 규제 기준(REU)으로 잡는 방식이 벤치마킹할 만합니다. 그 밖의 AI 기상·기후 프리프린트(확산 기반 자료동화, AI 기후모델 극한 재현성, LLM 에이전트의 가중치 편집 등)는 초록 미확보로 원문 확인이 필요합니다. 'tree ensemble (rf/gbm)'(2.2배)와 'data assimilation'(2.4배) 키워드 증가가 이어지고 있습니다.",
   "readingList": [
-    {"date": "2026-12-25", "n": 2, "title": "Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards", "why": "🎯 폐가스 처리 전 연소 단계에서 공기 분배로 CO와 NOx를 함께 줄이는 설계 연구. 초록 미확보라 원문에서 공기 분배 조건별 CO·NOx 상충 결과를 확인할 것"},
-    {"date": "2026-12-25", "n": 1, "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants", "why": "🎯 발전·제철 배출 저감 전략에서 기존 질량 기준 관리가 놓칠 수 있는 자철석 나노입자를 다룸. 집진 설비 효율 평가에 입자 크기·조성 기준을 더할지 판단하는 근거가 될 수 있음(초록 미확보)"},
-    {"date": "2026-12-22", "n": 1, "title": "Machine learning calibration of low-cost air quality gas sensors", "why": "사업장 경계·도로변 저가 센서망 보정에 바로 쓸 수 있는 학습자료 비율·해상도 기준과 규제 지표 기반 평가 설계를 제시"},
-    {"date": "2026-12-23", "n": 2, "title": "Operational X CH 4 retrievals from MethaneSAT: demonstrating sensor performance for constraining regional methane emissions", "why": "메탄 배출 저감 효과를 위성으로 검증할 때의 정밀도(2×2 km² 평균 약 3 ppb)와 남은 오차원(화소 내 CO2 변동)을 구체적으로 보여 줌"},
-    {"date": "2026-12-21", "n": 2, "title": "Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China", "why": "요일별 농도 차이를 배출 효과로 바로 해석하면 안 된다는 점을 관측으로 보여 줌 — 배출 저감 정책 효과 평가 시 수송 상태 층화 설계의 근거"}
+    {
+      "date": "2026-12-25",
+      "n": 2,
+      "title": "Numerical investigation of air distribution for CO and NOx control in a secondary combustion chamber during oxygen-enriched top-blown smelting of waste printed circuit boards",
+      "why": "🎯 폐가스 처리 전 연소 단계에서 공기 분배로 CO와 NOx를 함께 줄이는 설계 연구. 초록 미확보라 원문에서 공기 분배 조건별 CO·NOx 상충 결과를 확인할 것"
+    },
+    {
+      "date": "2026-12-25",
+      "n": 1,
+      "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants",
+      "why": "🎯 발전·제철 배출 저감 전략에서 기존 질량 기준 관리가 놓칠 수 있는 자철석 나노입자를 다룸. 집진 설비 효율 평가에 입자 크기·조성 기준을 더할지 판단하는 근거가 될 수 있음(초록 미확보)"
+    },
+    {
+      "date": "2026-12-22",
+      "n": 1,
+      "title": "Machine learning calibration of low-cost air quality gas sensors",
+      "why": "사업장 경계·도로변 저가 센서망 보정에 바로 쓸 수 있는 학습자료 비율·해상도 기준과 규제 지표 기반 평가 설계를 제시"
+    },
+    {
+      "date": "2026-12-23",
+      "n": 2,
+      "title": "Operational X CH 4 retrievals from MethaneSAT: demonstrating sensor performance for constraining regional methane emissions",
+      "why": "메탄 배출 저감 효과를 위성으로 검증할 때의 정밀도(2×2 km² 평균 약 3 ppb)와 남은 오차원(화소 내 CO2 변동)을 구체적으로 보여 줌"
+    },
+    {
+      "date": "2026-12-21",
+      "n": 2,
+      "title": "Synoptic-scale organization of multi-day black carbon variability in a regional-background environment over eastern China",
+      "why": "요일별 농도 차이를 배출 효과로 바로 해석하면 안 된다는 점을 관측으로 보여 줌 — 배출 저감 정책 효과 평가 시 수송 상태 층화 설계의 근거"
+    }
   ],
   "nextActions": [
     "연소·제련 공정의 배가스 저감안을 검토할 때 후처리(SCR·집진)만이 아니라 2차 연소실 공기 분배 같은 연소 단계 제어로 CO·NOx를 함께 줄이는 방안을 비교 항목에 넣어 보기(12/25 #2 원문 확인)",
     "저감 사업 전후 PM2.5·BC 농도를 비교할 때 정체/환기 등 종관 수송 상태로 층화하거나 3~10일 성분을 분리해 기상 효과를 걷어낸 뒤 저감 효과를 산정하기(12/21 #2, 12/27 #1 참고)",
     "현장 저가 센서 보정 계획에 월 단위 기준 장비 병행 측정 비율(약 50%)과 2분 수준 평균 자료를 반영하고, 성능 지표를 규제 기준(REU)으로 정하기(12/22 #1 참고)"
+  ],
+  "ideas": [
+    {
+      "title": "저감 사업 효과 평가에서 종관 수송 상태로 층화한 기상 보정 절차 만들기",
+      "gap": "동중국 블랙카본의 1주 주기가 배출이 아니라 정체·환기 교대로 설명된다는 결과(12/21 #2)와, 한국 PM2.5의 배출·기상 민감도 연구(12/22 #2, 12/27 #1)는 있으나, 이를 저감 사업 전후 비교에 표준 절차로 적용한 사례는 이번 주 수록 논문에서 보이지 않음",
+      "refs": [
+        {
+          "date": "2026-12-21",
+          "n": 2
+        },
+        {
+          "date": "2026-12-22",
+          "n": 2
+        },
+        {
+          "date": "2026-12-27",
+          "n": 1
+        }
+      ],
+      "novelty": "보통",
+      "grounding": "직접 근거",
+      "feasibility": "가능",
+      "note": "필요 자료: 대상 지역 측정망 시간 자료 + 재분석 기상장. 설계: 정체/환기 유형 분류 → 유형별 전후 비교. 같은 접근(기상 정규화)이 이미 많으므로 선행 문헌 검색으로 차별점 확인 필요"
+    },
+    {
+      "title": "연소 단계 제어(공기 분배)와 후처리(SCR·집진)의 CO·NOx 저감 비용·효율 비교",
+      "gap": "폐PCB 제련 2차 연소실의 공기 분배로 CO·NOx를 함께 제어하는 수치 연구(12/25 #2)가 있었으나 초록 미확보로 후처리 설비와의 비교 여부는 알 수 없음",
+      "refs": [
+        {
+          "date": "2026-12-25",
+          "n": 2
+        }
+      ],
+      "novelty": "보통",
+      "grounding": "간접 근거",
+      "feasibility": "조건부 가능",
+      "note": "원문에서 공기 분배 조건별 CO·NOx 상충 결과를 먼저 확인할 것. 비교 연구는 현장 운전 자료나 CFD 모의가 있어야 가능"
+    },
+    {
+      "title": "집진 설비 평가에 입자 크기·조성(자철석 나노입자) 기준 추가",
+      "gap": "발전·제철 배출 저감 전략에서 자철석 나노입자의 중요성을 다룬 연구(12/25 #1)가 있으나 초록 미확보로 질량 기준 대비 차이의 크기는 알 수 없음",
+      "refs": [
+        {
+          "date": "2026-12-25",
+          "n": 1
+        },
+        {
+          "date": "2026-12-30",
+          "n": 2
+        }
+      ],
+      "novelty": "높음",
+      "grounding": "간접 근거",
+      "feasibility": "조건부 가능",
+      "note": "입자 개수·크기 분포 측정 장비(SMPS 등)와 사업장 접근이 필요. 초미세입자 건강 영향 연구(12/30 #2)를 근거로 보완 가능하나 두 논문 모두 원문 확인 필요"
+    }
   ]
 }

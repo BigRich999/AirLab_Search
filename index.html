@@ -152,6 +152,26 @@ svg text{font-family:var(--mono);fill:var(--ink-3);font-size:10px}
 .result:first-child{border-top:0}
 mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
 .foot{max-width:1240px;margin:0 auto;padding:0 20px 40px;color:var(--ink-3);font-size:12.5px;line-height:1.7}
+/* learning: concepts · gap · discuss · library · glossary · ideas */
+.concepts{display:grid;gap:6px}
+.concept{background:var(--c1s);border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.6}
+.concept b{color:var(--c1)} .concept .en{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
+.concept .why{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+.gaprow{background:var(--c4s);border-radius:12px;padding:8px 12px} .gaprow .k{color:var(--c4)}
+.lk.save{cursor:pointer;background:transparent}
+.lk.save.on{background:var(--c3s);color:var(--c3);border-color:transparent;font-weight:700}
+.navcount{font-family:var(--mono);font-size:10.5px;background:var(--c3s);color:var(--c3);border-radius:999px;padding:0 6px;margin-left:2px}
+.lib-item{padding:14px 0;border-top:1px dashed var(--rule-2)} .lib-item:first-child{border-top:0}
+.lib-tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.lib-item textarea{width:100%;min-height:58px;margin-top:8px;border:1px solid var(--rule-2);border-radius:10px;background:var(--bg);padding:8px 10px;font:inherit;font-size:14px;color:var(--ink);resize:vertical}
+.gl-item{padding:14px 0;border-top:1px dashed var(--rule-2)} .gl-item:first-child{border-top:0}
+.gl-item h4{margin:0;font-size:16px} .gl-item h4 .en{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);font-weight:500;margin-left:6px}
+.gl-papers{margin:6px 0 0;padding-left:18px;font-size:13.5px;color:var(--ink-2)}
+.idea{border:1px solid var(--rule-2);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--paper)}
+.idea h5{margin:0 0 4px;font-size:15px}
+.axis{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.axis span{font-size:12px;border-radius:999px;padding:1px 9px;background:var(--chip);color:var(--ink-2)}
+.axis .good{background:var(--mint-soft);color:var(--mint)} .axis .mid{background:var(--c3s);color:var(--c3)} .axis .low{background:var(--warn-soft);color:var(--warn)}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
@@ -173,6 +193,8 @@ mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
     <button data-v="daily" aria-pressed="true">데일리 <span class="kbd">D</span></button>
     <button data-v="trends" aria-pressed="false">동향 <span class="kbd">T</span></button>
     <button data-v="search" aria-pressed="false">누적 검색 <span class="kbd">/</span></button>
+    <button data-v="glossary" aria-pressed="false" title="발간 논문의 핵심 개념을 모은 전공 용어집">📘 용어집 <span class="kbd">G</span></button>
+    <button data-v="library" aria-pressed="false" title="담아 둔 논문·읽기 상태·메모 (이 브라우저에 저장)">📌 내 서재<span class="navcount" id="libCount"></span> <span class="kbd">L</span></button>
   </div>
   <label class="search"><span aria-hidden="true">🔎</span><input id="q" type="search" placeholder="제목·저자·학술지·키워드 검색 (전체 기간)" autocomplete="off"></label>
 </div></nav>
@@ -181,7 +203,7 @@ mark{background:var(--c3s);color:inherit;border-radius:3px;padding:0 2px}
   <aside class="rail" id="rail">
     <h2>발간일</h2>
     <ul class="dates" id="dates"></ul>
-    <div class="rail-foot">← → 날짜 이동 · / 검색 · T 동향<br>요약은 초록·공개 정보 기반 AI 생성 결과입니다. 인용 전 원문을 확인하세요.</div>
+    <div class="rail-foot">← → 날짜 이동 · / 검색 · T 동향 · G 용어집 · L 내 서재<br>요약은 초록·공개 정보 기반 AI 생성 결과입니다. 인용 전 원문을 확인하세요.</div>
   </aside>
   <section id="view"><div class="empty">불러오는 중…</div></section>
 </main>
@@ -201,6 +223,20 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const css = v => `var(${v})`;
 const catStyle = c => { const k = CC[c] || ["--ink-2","--chip"]; return `--cc:${css(k[0])};--cs:${css(k[1])}`; };
 async function getJSON(u){ const r = await fetch(u, {cache:"no-cache"}); if(!r.ok) throw new Error(u+" "+r.status); return r.json(); }
+// ── 내 서재 (per-viewer, localStorage) ──
+const LIB_KEY="airlab-library", STATUS=[["todo","📥 읽을 것"],["reading","📖 읽는 중"],["done","✅ 읽음"]];
+let LIB={}; try{ LIB=JSON.parse(localStorage.getItem(LIB_KEY)||"{}")||{}; }catch(e){ LIB={}; }
+function saveLib(){ try{ localStorage.setItem(LIB_KEY, JSON.stringify(LIB)); }catch(e){ toast("이 브라우저에서는 저장할 수 없습니다"); } updLibCount(); }
+function updLibCount(){ const n=Object.keys(LIB).length; const el=$("#libCount"); if(el) el.textContent=n?n:""; }
+const REG={}; // id → 서지 (카드·검색 결과에서 등록)
+function reg(it){ REG[it.id]=it; return it.id; }
+function libRec(it, date){ const s=it.summary||{}; return {id:it.id, title:it.title, authors:(it.authors||[]).slice(0,30), journal:it.journal||"", journalAbbr:it.journalAbbr||"", year:(it.pubDate||it.created||"").slice(0,4), doi:it.doi||"", url:it.doiUrl||it.url||"", d:date||null, n:it.n||null, oneLiner:s.oneLiner||"", tags:it.tags||[], focus:!!it.focus, status:"todo", memo:"", added:new Date().toISOString().slice(0,10)}; }
+function saveBtn(it, date){ reg(it); if(date) REG[it.id].__d=date; const on=!!LIB[it.id]; return `<button class="lk save ${on?"on":""}" data-save="${esc(it.id)}" title="내 서재에 담기 (이 브라우저에 저장)">${on?"★ 서재에 있음":"☆ 서재에 담기"}</button>`; }
+function bibKey(r){ const a=(r.authors&&r.authors[0])||"anon"; const last=a.includes(",")? a.split(",")[0] : a.split(" ").slice(-1)[0]; const w=(r.title||"").toLowerCase().match(/[a-z]{4,}/); return (last.normalize("NFKD").replace(/[^A-Za-z]/g,"")||"ref")+(r.year||"")+(w?w[0]:""); }
+function toBib(r){ const au=(r.authors||[]).join(" and "); const f=[["title",`{${r.title}}`],["author",au],["journal",r.journal],["year",r.year],["doi",r.doi],["url",r.doi?`https://doi.org/${r.doi}`:r.url]].filter(x=>x[1]); const type=/arxiv/i.test(r.journal||"")||/^arXiv:/.test(r.id)?"misc":"article"; return `@${type}{${bibKey(r)},\n${f.map(([k,v])=>`  ${k} = {${String(v).replace(/[{}]/g,m=>m)}}`).join(",\n")}\n}`; }
+function toRIS(r){ const L=[`TY  - ${/^arXiv:/.test(r.id)?"UNPB":"JOUR"}`, `TI  - ${r.title}`, ...(r.authors||[]).map(a=>`AU  - ${a}`), r.journal?`JO  - ${r.journal}`:"", r.year?`PY  - ${r.year}`:"", r.doi?`DO  - ${r.doi}`:"", r.url?`UR  - ${r.url}`:"", r.memo?`N1  - ${r.memo.replace(/\n/g," ")}`:"", "ER  - "]; return L.filter(Boolean).join("\n"); }
+function download(name, text, type){ const b=new Blob([text],{type:type||"text/plain;charset=utf-8"}); const a=document.createElement("a"); a.href=URL.createObjectURL(b); a.download=name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },500); }
+
 function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("on"); setTimeout(()=>el.classList.remove("on"),1500); }
 
 // theme (per-viewer convenience)
@@ -222,6 +258,8 @@ function linksHTML(it){
   if(it.proxyUrl) o.push(`<a class="lk" href="${esc(it.proxyUrl)}" target="_blank" rel="noopener">🏛️ 기관 구독</a>`);
   if(!(it.pdfUrl||it.oaLanding||it.isOA||it.proxyUrl||it.subUrl)) o.push(`<span class="lk lock">🔒 구독 필요</span>`);
   if(it.doi) o.push(`<button class="lk copy" data-copy="${esc(citation(it))}" title="인용 정보 복사">📋 인용 복사</button>`);
+  o.push(`<button class="lk copy" data-copy="${esc(toBib(libRec(it)))}" title="BibTeX 복사 (Zotero·EndNote·LaTeX)">BibTeX</button>`);
+  o.push(saveBtn(it, S.date));
   return `<div class="links">${o.join("")}</div>`;
 }
 function citation(it){ const a=it.authors||[]; const au=a.length>3? a.slice(0,3).join(", ")+" et al." : a.join(", "); const y=(it.pubDate||it.created||"").slice(0,4); return `${au} (${y}). ${it.title}. ${it.journal}. https://doi.org/${it.doi}`; }
@@ -239,13 +277,16 @@ function card(it, date, full){
     <div class="row"><div class="k">핵심 결과</div><div><ul>${(s.findings||[]).map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div></div>
     ${s.limitations?`<div class="row"><div class="k">한계</div><div>${esc(s.limitations)}</div></div>`:""}
     ${s.aiMethod && s.aiMethod!=="해당 없음"?`<div class="row"><div class="k">AI 기법</div><div>${esc(s.aiMethod)}</div></div>`:""}
-    <div class="row bench"><div class="k">💡 벤치마킹</div><div>${esc(s.benchmark)}</div></div>`;
+    <div class="row bench"><div class="k">💡 벤치마킹</div><div>${esc(s.benchmark)}</div></div>
+    ${s.gap?`<div class="row gaprow"><div class="k">🔭 연구 공백</div><div>${esc(s.gap)}</div></div>`:""}
+    ${(it.concepts||[]).length?`<div class="row"><div class="k">📘 핵심 개념</div><div class="concepts">${it.concepts.map(c=>`<div class="concept"><b>${esc(c.ko||c.term)}</b>${c.ko?` <span class="en">${esc(c.term)}</span>`:""} — ${esc(c.def)}${c.why?`<span class="why">↳ 이 논문에서: ${esc(c.why)}</span>`:""}</div>`).join("")}</div></div>`:""}
+    ${(s.discuss||[]).length?`<div class="row"><div class="k">💬 토론 질문</div><div><ul>${s.discuss.map(q=>`<li>${esc(q)}</li>`).join("")}</ul><div style="font-size:12.5px;color:var(--ink-3)">랩미팅·저널클럽·지도교수 면담 때 던져 볼 질문</div></div></div>`:""}`;
   const tags = (it.tags||[]).length? `<div class="tags">${it.tags.map(t=>`<button class="tag" data-q="${esc(t)}">#${esc(t)}</button>`).join("")}</div>`:"";
   return `<article class="card ${full?"feat":"compact"} ${it.focus?"is-focus":""}" id="n${it.n}" style="${catStyle(cat)}">
     <div class="c-top"><span class="cat">${esc(cat)}</span><span class="num">#${it.n}</span>${it.focus?`<span class="badge focus" title="${esc((it.termsFocus||[]).join(", "))}">🎯 연구 초점</span>`:""}${ai}${basis}${it.featured?`<span class="badge" style="background:var(--accent-soft);color:var(--accent)">⭐ 정독 추천</span>`:""}</div>
     <h3>${esc(it.title)}</h3>${bib(it)}
     <div class="one"><b>한 줄 요약</b> ${esc(s.oneLiner)}</div>
-    ${full? `<div class="det">${rows}</div>${tags}` : `<details class="more"><summary>▸ 자세히 (질문·방법·결과·벤치마킹)</summary><div class="det">${rows}</div>${tags}</details>`}
+    ${full? `<div class="det">${rows}</div>${tags}` : `<details class="more"><summary>▸ 자세히 (질문·방법·결과·벤치마킹${(it.concepts||[]).length?"·핵심 개념":""})</summary><div class="det">${rows}</div>${tags}</details>`}
   </article>`;
 }
 
@@ -339,14 +380,70 @@ async function renderTrends(){
       ${b.hotTopics?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">부상 주제</div><ul class="trend-list">${b.hotTopics.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
       ${b.aiMethods?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">AI 기법 경향</div><div style="font-size:14.5px;color:var(--ink-2)">${esc(b.aiMethods)}</div>`:""}
       ${b.readingList?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--ink-3)">꼭 읽을 논문</div><ul class="trend-list">${b.readingList.map(r=>`<li>${r.date?`<a href="#${esc(r.date)}/n${esc(r.n)}" style="color:var(--accent)">${esc(r.title)}</a>`:esc(r.title)} — ${esc(r.why)}</li>`).join("")}</ul>`:""}
-      ${b.nextActions?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--mint)">내 연구에 적용해 볼 아이디어</div><ul class="trend-list">${b.nextActions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}`; }catch(e){} });
+      ${b.nextActions?.length?`<div style="margin-top:8px;font-weight:700;font-size:13px;color:var(--mint)">내 연구에 적용해 볼 아이디어</div><ul class="trend-list">${b.nextActions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+      ${b.ideas?.length?`<div style="margin-top:12px;font-weight:700;font-size:13px;color:var(--c4)">🔭 연구 공백에서 찾은 아이디어 · 사전 점검</div><div class="sub" style="margin:2px 0 0">근거 논문에서 드러난 공백을 바탕으로 한 제안입니다. 신규성은 이 사이트에 수록된 논문 범위에서만 본 것이므로 주제로 정하기 전에 문헌 검색으로 꼭 확인하세요.</div>${b.ideas.map(ideaHTML).join("")}`:""}`; }catch(e){} });
+}
+
+const AX={"높음":"good","보통":"mid","낮음":"low","직접 근거":"good","간접 근거":"mid","근거 부족":"low","가능":"good","조건부 가능":"mid","어려움":"low"};
+function ideaHTML(x){ return `<div class="idea"><h5>💡 ${esc(x.title)}</h5>
+  <div class="axis"><span class="${AX[x.novelty]||""}">신규성 ${esc(x.novelty)}</span><span class="${AX[x.grounding]||""}">이론·선행 근거 ${esc(x.grounding)}</span><span class="${AX[x.feasibility]||""}">실현 가능성 ${esc(x.feasibility)}</span></div>
+  <div style="font-size:14px;color:var(--ink-2)"><b style="color:var(--c4)">공백</b> ${esc(x.gap)}</div>
+  ${x.note?`<div style="font-size:14px;color:var(--ink-2);margin-top:2px"><b>검증 메모</b> ${esc(x.note)}</div>`:""}
+  <div style="font-size:13px;margin-top:4px;color:var(--ink-3)">근거 논문: ${(x.refs||[]).map(r=>`<a href="#${esc(r.date)}/n${esc(r.n)}" style="color:var(--accent);text-decoration:none">${esc(r.date.slice(5))} #${esc(r.n)}</a>`).join(" · ")}</div></div>`; }
+
+async function renderGlossary(){
+  $("#wrap").classList.add("full"); $("#rail").style.display="none";
+  if(!S.glossary){ try{ S.glossary = await getJSON("data/glossary.json"); }catch(e){ S.glossary={terms:[]}; } }
+  const q=(S.gq||"").trim().toLowerCase();
+  let ts=S.glossary.terms.filter(g=>!q || [g.term,g.ko,g.def].join(" ").toLowerCase().includes(q));
+  if(S.gsort==="freq") ts=[...ts].sort((a,b)=>b.papers.length-a.papers.length||a.term.localeCompare(b.term)); else if(S.gsort==="new") ts=[...ts].sort((a,b)=>b.first.localeCompare(a.first));
+  const so=[["az","가나다·ABC"],["freq","많이 나온 순"],["new","새로 추가된 순"]].map(([v,l])=>`<button class="fchip" data-gsort="${v}" aria-pressed="${(S.gsort||"az")===v}">${l}</button>`).join("");
+  $("#view").innerHTML = `<div class="panel"><h3>📘 전공 용어집</h3><div class="sub">매일 발간 논문에서 뽑은 핵심 개념을 모읍니다. 정의는 교과서 수준의 일반 설명이고, "↳" 줄은 해당 논문에서 그 개념이 쓰인 맥락입니다. 지금 ${S.glossary.terms.length}개.</div>
+    <div class="filters" style="margin:8px 0 0"><label class="search" style="max-width:360px;height:36px"><span>🔎</span><input id="gq" type="search" placeholder="용어·정의 안에서 찾기" value="${esc(S.gq||"")}"></label>${so}</div></div>
+    <div class="panel">${ts.length? ts.map(g=>`<div class="gl-item"><h4>${esc(g.ko||g.term)}${g.ko?`<span class="en">${esc(g.term)}</span>`:""} <span class="badge">${g.papers.length}편</span></h4>
+      <div style="font-size:14.5px;margin-top:4px">${esc(g.def)}</div>
+      <ul class="gl-papers">${g.papers.slice(0,6).map(p=>`<li>${p.f?"🎯 ":""}<a href="#${esc(p.d)}/n${esc(p.n)}" style="color:var(--accent);text-decoration:none">${esc(p.d)} #${esc(p.n)}</a> ${esc(p.t)}${p.why?` <span style="color:var(--ink-3)">— ${esc(p.why)}</span>`:""}</li>`).join("")}</ul>
+      <div class="tags"><button class="tag" data-q="${esc(g.term)}">#${esc(g.term)} 누적 검색</button></div></div>`).join("")
+      : `<div class="empty">${q?"맞는 용어가 없습니다.":"아직 모인 용어가 없습니다. 다음 발간부터 쌓입니다."}</div>`}</div>`;
+  const gi=$("#gq"); gi.oninput=e=>{ S.gq=e.target.value; clearTimeout(gi._t); gi._t=setTimeout(()=>{ renderGlossary().then(()=>{ const x=$("#gq"); x.focus(); x.setSelectionRange(x.value.length,x.value.length); }); },200); };
+  document.querySelectorAll("[data-gsort]").forEach(b=>b.onclick=()=>{ S.gsort=b.dataset.gsort; renderGlossary(); });
+}
+
+function renderLibrary(){
+  $("#wrap").classList.add("full"); $("#rail").style.display="none";
+  const all=Object.values(LIB).sort((a,b)=>(b.added||"").localeCompare(a.added||""));
+  const st=S.lst||"all", vis=all.filter(r=>st==="all"||r.status===st);
+  const chips=[["all","전체"],...STATUS].map(([v,l])=>`<button class="fchip" data-lst="${v}" aria-pressed="${st===v}">${l} ${v==="all"?all.length:all.filter(r=>r.status===v).length}</button>`).join("");
+  $("#view").innerHTML = `<div class="panel"><h3>📌 내 서재</h3><div class="sub">카드의 "☆ 서재에 담기"로 모은 논문입니다. 읽기 상태와 메모는 <b>이 브라우저에만</b> 저장되므로, 기기를 바꾸거나 브라우저 데이터를 지우기 전에 백업(JSON)을 받아 두세요.</div>
+    <div class="filters" style="margin:6px 0 0">${chips}</div>
+    <div class="lib-tools"><button class="lk copy" data-exp="bib">⬇ BibTeX (.bib)</button><button class="lk copy" data-exp="ris">⬇ RIS (EndNote·Zotero)</button><button class="lk copy" data-exp="csv">⬇ CSV</button><button class="lk copy" data-exp="json">⬇ 백업 JSON</button><label class="lk copy" style="cursor:pointer">⬆ 백업 불러오기<input type="file" id="libImp" accept=".json,application/json" hidden></label></div></div>
+    <div class="panel">${vis.length? vis.map(r=>`<div class="lib-item" data-lid="${esc(r.id)}">
+      <div class="c-top">${r.focus?`<span class="badge focus">🎯 연구 초점</span>`:""}${r.d?`<a class="badge" href="#${esc(r.d)}/n${esc(r.n)}" style="text-decoration:none;background:var(--accent-soft);color:var(--accent)">📄 ${esc(r.d)} #${esc(r.n)}</a>`:""}<span class="num">담은 날 ${esc(r.added)}</span></div>
+      <div style="font-weight:700;margin-top:4px">${esc(r.title)}</div>
+      <div class="bib">${esc(authors(r.authors,4))} · <span class="jr">${esc(r.journal)}</span>${r.year?` · ${esc(r.year)}`:""}${r.doi?` · <a href="https://doi.org/${esc(r.doi)}" target="_blank" rel="noopener" style="color:var(--accent)">DOI</a>`:""}</div>
+      ${r.oneLiner?`<div style="font-size:14px;color:var(--ink-2);margin-top:2px">💬 ${esc(r.oneLiner)}</div>`:""}
+      <div class="lib-tools">${STATUS.map(([v,l])=>`<button class="fchip" data-setst="${v}" aria-pressed="${r.status===v}">${l}</button>`).join("")}<button class="lk copy" data-copy="${esc(toBib(r))}">BibTeX</button><button class="lk copy" data-del="1" style="color:var(--warn)">빼기</button></div>
+      <textarea placeholder="메모: 핵심 주장, 내 연구와의 연결, 확인할 점…" data-memo="1">${esc(r.memo||"")}</textarea></div>`).join("")
+      : `<div class="empty">${all.length?"이 상태의 논문이 없습니다.":"아직 담은 논문이 없습니다. 데일리·검색 화면에서 \"☆ 서재에 담기\"를 눌러 보세요."}</div>`}</div>`;
+  document.querySelectorAll("[data-lst]").forEach(b=>b.onclick=()=>{ S.lst=b.dataset.lst; renderLibrary(); });
+  document.querySelectorAll(".lib-item").forEach(el=>{ const id=el.dataset.lid;
+    el.querySelectorAll("[data-setst]").forEach(b=>b.onclick=()=>{ LIB[id].status=b.dataset.setst; saveLib(); renderLibrary(); });
+    el.querySelector("[data-del]").onclick=()=>{ delete LIB[id]; saveLib(); renderLibrary(); toast("서재에서 뺐습니다"); };
+    const ta=el.querySelector("[data-memo]"); ta.oninput=()=>{ clearTimeout(ta._t); ta._t=setTimeout(()=>{ LIB[id].memo=ta.value; saveLib(); },400); }; });
+  const rows=vis.length?vis:all, stamp=new Date().toISOString().slice(0,10);
+  document.querySelectorAll("[data-exp]").forEach(b=>b.onclick=()=>{ if(!rows.length) return toast("내보낼 논문이 없습니다"); const k=b.dataset.exp;
+    if(k==="bib") download(`airlab-library-${stamp}.bib`, rows.map(toBib).join("\n\n"));
+    else if(k==="ris") download(`airlab-library-${stamp}.ris`, rows.map(toRIS).join("\n\n"));
+    else if(k==="csv"){ const q=v=>`"${String(v??"").replace(/"/g,'""')}"`; download(`airlab-library-${stamp}.csv`, "\ufeff"+[["상태","제목","저자","학술지","연도","DOI","발간호","메모"].join(","),...rows.map(r=>[STATUS.find(s=>s[0]===r.status)?.[1]||r.status,r.title,(r.authors||[]).join("; "),r.journal,r.year,r.doi,r.d?`${r.d} #${r.n}`:"",r.memo].map(q).join(","))].join("\n"), "text/csv;charset=utf-8"); }
+    else download(`airlab-library-${stamp}.json`, JSON.stringify(LIB,null,1), "application/json"); });
+  $("#libImp").onchange=async e=>{ const f=e.target.files[0]; if(!f) return; try{ const o=JSON.parse(await f.text()); let k=0; for(const [id,r] of Object.entries(o)){ if(r&&r.title&&!LIB[id]){ LIB[id]=r; k++; } } saveLib(); renderLibrary(); toast(`${k}편을 불러왔습니다`); }catch(err){ toast("백업 파일을 읽지 못했습니다"); } };
 }
 
 async function renderSearch(){
   $("#wrap").classList.add("full"); $("#rail").style.display="none";
   if(!S.catalog){ $("#view").innerHTML=`<div class="empty">누적 데이터를 불러오는 중…</div>`; try{ S.catalog = await getJSON("data/catalog.json"); }catch(e){ $("#view").innerHTML=`<div class="panel empty">누적 데이터가 아직 없습니다.</div>`; return; } }
   const q=S.q.trim().toLowerCase(), terms=q.split(/\s+/).filter(Boolean);
-  const hay = c => [c.t,c.a,c.j,c.doi,c.o,(c.tg||[]).join(" "),(c.tm||[]).join(" ")].join(" ").toLowerCase();
+  const hay = c => [c.t,c.a,c.j,c.doi,c.o,(c.tg||[]).join(" "),(c.tm||[]).join(" "),(c.cn||[]).join(" ")].join(" ").toLowerCase();
   let res = S.catalog.filter(c => (S.cat==="all" || (S.cat==="focus"? c.f : S.cat==="프리프린트"? c.x : (c.c===S.cat && !c.x))) && terms.every(t=>hay(c).includes(t)));
   res.sort((a,b)=> (b.f||0)-(a.f||0) || b.e.localeCompare(a.e));
   const total=res.length; res=res.slice(0,300);
@@ -358,6 +455,7 @@ async function renderSearch(){
       <div style="font-weight:700;margin-top:4px">${hl(c.t)}</div>
       <div class="bib">${c.a?hl(c.a)+" · ":""}<span class="jr">${hl(c.j)}</span>${c.doi?` · <a href="https://doi.org/${esc(c.doi)}" target="_blank" rel="noopener" style="color:var(--accent)">DOI ${esc(c.doi)}</a>`:c.u?` · <a href="${esc(c.u)}" target="_blank" rel="noopener" style="color:var(--accent)">원문</a>`:""}</div>
       ${c.o?`<div style="font-size:14px;color:var(--ink-2);margin-top:2px">💬 ${hl(c.o)}</div>`:""}
+      ${(c.doi||c.u)?`<div class="links">${saveBtn({id:c.i||c.doi||c.u,title:c.t,authors:c.a?[c.a.replace(/ 외$/,"")]:[],journal:c.j,pubDate:c.e,doi:c.doi,doiUrl:c.u,n:c.n,summary:{oneLiner:c.o},tags:c.tg,focus:!!c.f},c.d)}</div>`:""}
     </div>`).join("") : `<div class="empty">검색 결과가 없습니다.</div>`}</div>`;
   document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{ S.cat=b.dataset.cat; renderSearch(); });
 }
@@ -367,6 +465,8 @@ async function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   let m;
   if(h==="trends"){ setView("trends"); await renderTrends(); }
+  else if(h==="glossary"){ setView("glossary"); await renderGlossary(); }
+  else if(h==="library"){ setView("library"); renderLibrary(); }
   else if(h.startsWith("search")){ setView("search"); const q=h.split("?q=")[1]; if(q!==undefined){ S.q=q; $("#q").value=q; } await renderSearch(); }
   else { setView("daily"); m=h.match(/^(\d{4}-\d{2}-\d{2})(?:\/n(\d+))?/);
     const dates=(S.index?.dates||[]).map(x=>x.date);
@@ -379,7 +479,8 @@ async function route(){
 }
 document.addEventListener("click", e=>{
   const db=e.target.closest("[data-date]"); if(db){ location.hash=db.dataset.date; return; }
-  const vb=e.target.closest(".seg button"); if(vb){ location.hash = vb.dataset.v==="daily"? (S.date||"") : vb.dataset.v==="trends"? "trends" : "search?q="+encodeURIComponent(S.q); return; }
+  const vb=e.target.closest(".seg button"); if(vb){ location.hash = vb.dataset.v==="daily"? (S.date||"") : vb.dataset.v==="search"? "search?q="+encodeURIComponent(S.q) : vb.dataset.v; return; }
+  const sb=e.target.closest("[data-save]"); if(sb){ const id=sb.dataset.save, it=REG[id]; if(LIB[id]){ delete LIB[id]; toast("서재에서 뺐습니다"); } else if(it){ LIB[id]=libRec(it, it.__d||S.date); toast("내 서재에 담았습니다 (L 키로 열기)"); } saveLib(); document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b=>{ const on=!!LIB[id]; b.classList.toggle("on",on); b.textContent=on?"★ 서재에 있음":"☆ 서재에 담기"; }); return; }
   const qb=e.target.closest("[data-q]"); if(qb){ S.q=qb.dataset.q; $("#q").value=S.q; S.cat="all"; location.hash="search?q="+encodeURIComponent(S.q); return; }
   const cb=e.target.closest("[data-copy]"); if(cb){ navigator.clipboard?.writeText(cb.dataset.copy).then(()=>toast("인용 정보를 복사했습니다")).catch(()=>toast("복사 실패")); }
 });
@@ -388,10 +489,13 @@ document.addEventListener("keydown", e=>{
   if(e.target.matches("input,select,textarea")){ if(e.key==="Escape") e.target.blur(); return; }
   if(e.key==="/"){ e.preventDefault(); $("#q").focus(); }
   else if(e.key==="t"||e.key==="T") location.hash="trends";
+  else if(e.key==="g"||e.key==="G") location.hash="glossary";
+  else if(e.key==="l"||e.key==="L") location.hash="library";
   else if(e.key==="d"||e.key==="D") location.hash=S.date||"";
   else if((e.key==="ArrowLeft"||e.key==="ArrowRight") && S.view==="daily"){ const ds=(S.index?.dates||[]).map(x=>x.date); const i=ds.indexOf(S.date); const j=e.key==="ArrowLeft"? i+1 : i-1; if(ds[j]) location.hash=ds[j]; }
 });
 window.addEventListener("hashchange", route);
+updLibCount();
 (async()=>{ try{ S.index = await getJSON("data/index.json"); }catch(e){ S.index={dates:[],weekly:[],monthly:[]}; } route(); })();
 </script>
 </body>
