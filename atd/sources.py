@@ -61,6 +61,7 @@ def normalize_openalex(w, issn_to_journal):
         "journal_weight": journal.get("weight", 0.5) if journal else 0.3,
         "jif": journal.get("jif") if journal else None,
         "strict": journal.get("strict", False) if journal else True,
+        "focus_only": journal.get("focus_only", False) if journal else False,
         "pub_date": w.get("publication_date"),
         "created": w.get("created_date"),
         "type": w.get("type"),
@@ -182,16 +183,24 @@ def fetch_crossref(journals, settings, today=None, until=None, lookback=None, qu
     for j in journals["journals"]:
         params = {
             "filter": ",".join(f"issn:{x}" for x in j["issn"]) + rng + ",type:journal-article",
-            "rows": 200, "sort": "created", "order": "desc",
+            "rows": 200, "sort": "created", "order": "desc", "cursor": "*",
             "select": "DOI,title,author,abstract,published-online,published-print,issued,created,URL,subject",
         }
         if c.get("mailto"):
             params["mailto"] = c["mailto"]
-        try:
-            items = _get(CROSSREF, params).json()["message"]["items"]
+        items = []
+        try:  # 대형 학술지(하루 수십 편)도 빠짐없이: cursor 페이지 넘김 (max_pages 상한)
+            for _ in range(c.get("max_pages", 15)):
+                msg = _get(CROSSREF, params).json()["message"]
+                items += msg["items"]
+                if len(msg["items"]) < params["rows"] or not msg.get("next-cursor"):
+                    break
+                params["cursor"] = msg["next-cursor"]
+                time.sleep(0.3)
         except Exception as e:
             print(f"  [crossref] {j['abbr']} failed: {e}")
-            continue
+            if not items:
+                continue
         for it in items:
             doi = it["DOI"].lower()
             out.append({
@@ -202,7 +211,7 @@ def fetch_crossref(journals, settings, today=None, until=None, lookback=None, qu
                             for a in it.get("author", [])],
                 "journal": j["name"], "journal_abbr": j["abbr"], "publisher": j.get("publisher", ""),
                 "journal_weight": j.get("weight", 0.5), "jif": j.get("jif"),
-                "strict": j.get("strict", False),
+                "strict": j.get("strict", False), "focus_only": j.get("focus_only", False),
                 "pub_date": _cr_date(it), "type": "article",
                 "created": ((it.get("created") or {}).get("date-time") or "")[:10] or None,
                 "is_oa": bool(j.get("oa")), "oa_url": None, "keywords": it.get("subject", []),

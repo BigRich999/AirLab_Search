@@ -57,6 +57,8 @@ def classify(papers, keywords, min_total=2.0):
         # 'low-carbon', 'net-zero' 같은 약한 용어만으로는 연구 초점으로 보지 않음 (기술 용어 anchor 또는 점수 4 이상)
         is_focus = "focus" in tracks and fo >= tracks["focus"]["min"] and (fo_anchor or fo >= 4)
         air = a + fo  # 저감·탄소 용어도 대기 관련성으로 인정
+        if p.get("focus_only") and not is_focus:
+            continue  # 화학공학·촉매·에너지 학술지: 배가스·탈질·탈황·VOC 처리·CO2 포집 등 연구 초점 논문만
         if p.get("strict"):
             is_a = air >= strict.get("atmos_min", 3) and (
                 sc["atmos"][2] or fo_anchor or not strict.get("require_anchor"))

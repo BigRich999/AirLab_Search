@@ -85,6 +85,11 @@ def fetch_all(journals, settings, day, args, until=None, lookback=None):
             used.append(f"arXiv({len(ax)})")
         except Exception as e:  # noqa: BLE001
             print(f"[collect] arxiv failed: {e}")
+    # 새로 추가한 학술지는 추가일(since) 이후 등록분만 — 첫 수집 때 지난 2주치가 한꺼번에 몰리지 않도록
+    since = {j["abbr"]: str(j["since"]) for j in journals["journals"] if j.get("since")}
+    if since:
+        got = [p for p in got if not (p.get("journal_abbr") in since and
+                                      (p.get("created") or p.get("pub_date") or "9999") < since[p["journal_abbr"]])]
     return got, used
 
 

@@ -23,7 +23,8 @@
 
 1. `python3 -m atd.cli fulltext --date D` → `.cache/fulltext/D/<id>.txt` + `_status.json`(논문별 성공 여부·경로)
    - Elsevier(10.1016/): Elsevier Article Retrieval API. 환경 변수 `ELSEVIER_API_KEY`(dev.elsevier.com, 전남대 이메일로 발급)와 캠퍼스 밖 인증용 `ELSEVIER_INSTTOKEN`(전남대 도서관 발급)이 있어야 하며, 구독 권한이 있는 논문만 전문이 옵니다.
-   - arXiv·Copernicus(ACP/AMT)·Springer Nature OA 등 무료 공개본: PDF/HTML을 받아 텍스트로 변환.
+   - Elsevier 키는 이 예약 작업의 프롬프트로 주어질 때만 씁니다: 셸에서 `export ELSEVIER_API_KEY=…`(토큰도 같으면 `ELSEVIER_INSTTOKEN`) 후 실행하고, 그 값을 파일·커밋·출력·알림 어디에도 남기지 않습니다. 주어지지 않았으면 Elsevier는 건너뜁니다(GitHub Secrets의 키는 22:07 수집 단계의 필터용 초록 보강에만 쓰임).
+   - arXiv·Copernicus(ACP/AMT)·Springer Nature OA 등 무료 공개본: PDF/HTML을 받아 텍스트로 변환(Copernicus·Nature는 DOI로 PDF 주소를 만듦).
    - 이 단계는 실행 환경의 네트워크 허용 도메인에 api.elsevier.com, arxiv.org, *.copernicus.org, nature.com, link.springer.com 이 있어야 동작합니다. 막혀 있으면 0편이어도 정상 — 다음 단계로 진행합니다.
 2. 1단계에서 못 받은 **무료 공개(🔓) 논문**은 WebFetch로 전문을 읽습니다: `_status.json`의 `pdf_url` → `oa_landing` → `doi_url` 순(Copernicus는 DOI 주소가 전문 HTML). arXiv는 `https://arxiv.org/abs/<id>` 의 HTML 전문 링크. 한 편당 한 번씩, 실패하면 넘어갑니다.
 3. 전문을 못 구한 논문: `python3 -m atd.cli abstracts --date D`(초록) → 초록도 없으면 WebSearch로 제목(따옴표) 검색, **검색 결과에 나온 주소만** WebFetch(최대 10편).

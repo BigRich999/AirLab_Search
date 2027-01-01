@@ -5,6 +5,7 @@
 # - oa: 완전 오픈액세스 학술지 (기관 구독 링크 생략, 무료 열람 표기)
 # - strict: 범위가 넓은 학술지 → 엄격 필터 (keywords.yaml의 strict 참조)
 # - note: 예외 사유 등 메모
+# - focus_only: 화학공학·촉매·에너지 학술지 → 🎯 연구 초점(배가스·탈질·탈황·VOC·CO2 포집·전환) 논문만 수신
 # 모든 학술지는 "키워드 필터 후 수신" 원칙 적용
 
 journals:
@@ -13,9 +14,9 @@ journals:
     strict: true
     publisher: ACS
     issn: [0013-936X, 1520-5851]
-    jif: 12.2
+    jif: 11.3
     weight: 0.6
-    note: JIF는 2차 출처 값, JCR 확인 필요
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF (기존 12.2는 2차 출처 값)"
 
   - name: npj Climate and Atmospheric Science
     abbr: npj CAS
@@ -115,6 +116,344 @@ journals:
     jif: 3.8
     weight: 0.3
     note: 국내 학회 연계 예외
+
+  # ── 2027-01 추가: 전남대 도서관 구독 목록(ScienceDirect·ACS 등) 전수 검토 ─────────────
+  # jif 는 출처가 확실한 값(ACS 목록 파일의 2024 IF)만 기재. 나머지는 note 의 근사값 → JCR 확인 후 jif 에 기입
+  # A. 대기·환경 핵심지 (범위가 넓으면 strict)
+  - name: Science of the Total Environment
+    abbr: STOTEN
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [0048-9697, 1879-1026]
+    weight: 0.5
+    note: "2024 JIF 약 8 — JCR 확인 필요"
+
+  - name: Environment International
+    abbr: Environ. Int.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    publisher: Elsevier
+    issn: [0160-4120, 1873-6750]
+    weight: 0.5
+    note: "완전 OA. 2024 JIF 약 10 — JCR 확인 필요"
+
+  - name: Environmental Research
+    abbr: Environ. Res.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [0013-9351, 1096-0953]
+    weight: 0.4
+    note: "2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Journal of Environmental Sciences
+    abbr: J. Environ. Sci.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [1001-0742, 1878-7320]
+    weight: 0.5
+    note: "2024 JIF 약 6 — JCR 확인 필요"
+
+  - name: Chemosphere
+    abbr: Chemosphere
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [0045-6535, 1879-1298]
+    weight: 0.3
+    note: "2024 JIF 약 8 — JCR 확인 필요"
+
+  - name: Journal of Environmental Management
+    abbr: J. Environ. Manage.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [0301-4797, 1095-8630]
+    weight: 0.3
+    note: "2024 JIF 약 8 — JCR 확인 필요"
+
+  - name: Atmospheric Pollution Research
+    abbr: Atmos. Pollut. Res.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    publisher: Elsevier
+    issn: [1309-1042]
+    weight: 0.8
+    note: "대기오염 전문지. 2024 JIF 약 4 — JCR 확인 필요"
+
+  - name: Journal of Aerosol Science
+    abbr: J. Aerosol Sci.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    publisher: Elsevier
+    issn: [0021-8502, 1879-1964]
+    weight: 0.8
+    note: "2024 JIF 약 4 — JCR 확인 필요"
+
+  - name: Urban Climate
+    abbr: Urban Clim.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [2212-0955]
+    weight: 0.5
+    note: "2024 JIF 약 6 — JCR 확인 필요"
+
+  - name: Remote Sensing of Environment
+    abbr: RSE
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: Elsevier
+    issn: [0034-4257, 1879-0704]
+    weight: 0.5
+    note: "위성 대기관측. 2024 JIF 약 11 — JCR 확인 필요"
+
+  - name: Environmental Science & Technology Letters
+    abbr: ES&T Lett.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    publisher: ACS
+    issn: [2328-8930]
+    jif: 8.8
+    weight: 0.6
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
+
+  - name: ACS ES&T Air
+    abbr: ES&T Air
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    publisher: ACS
+    issn: [2837-1402]
+    weight: 1.0
+    note: "2024 창간 대기 전문지 — IF 미부여, 분야 핵심 예외. 전남대 ACS 구독 목록(56종)에는 없음"
+
+  - name: Environmental Research Letters
+    abbr: ERL
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    publisher: IOP Publishing
+    issn: [1748-9326]
+    weight: 0.5
+    note: "완전 OA(구독 목록 밖이어도 열람 가능). 2024 JIF 약 5 — JCR 확인 필요"
+
+  - name: Environmental Science and Ecotechnology
+    abbr: ESE
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    publisher: Elsevier
+    issn: [2666-4984]
+    weight: 0.4
+    note: "완전 OA. 2024 JIF 약 14 — JCR 확인 필요"
+
+  - name: ACS Environmental Au
+    abbr: ACS Environ. Au
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    publisher: ACS
+    issn: [2694-2518]
+    jif: 7.7
+    weight: 0.4
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
+
+  # B. 연구 초점 전용 (focus_only): 화학공학·촉매·에너지 학술지 — 배가스·탈질·탈황·VOC 처리·CO2 포집·전환 논문만 수신
+  - name: Chemical Engineering Journal
+    abbr: Chem. Eng. J.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [1385-8947, 1873-3212]
+    weight: 0.6
+    note: "2024 JIF 약 13 — JCR 확인 필요"
+
+  - name: "Applied Catalysis B: Environment and Energy"
+    abbr: Appl. Catal. B
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0926-3373, 1873-3883]
+    weight: 0.6
+    note: "2024 JIF 약 20 — JCR 확인 필요"
+
+  - name: Separation and Purification Technology
+    abbr: Sep. Purif. Technol.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [1383-5866, 1873-3794]
+    weight: 0.6
+    note: "2024 JIF 약 9 — JCR 확인 필요"
+
+  - name: Journal of CO2 Utilization
+    abbr: J. CO2 Util.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [2212-9820, 2212-9839]
+    weight: 0.6
+    note: "2024 JIF 약 8 — JCR 확인 필요"
+
+  - name: International Journal of Greenhouse Gas Control
+    abbr: IJGGC
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [1750-5836, 1878-0148]
+    weight: 0.6
+    note: "2024 JIF 약 5 — JCR 확인 필요"
+
+  - name: Carbon Capture Science & Technology
+    abbr: CCST
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    oa: true
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [2772-6568]
+    weight: 0.6
+    note: "완전 OA. 2024 JIF 약 10 이상 — JCR 확인 필요"
+
+  - name: Fuel
+    abbr: Fuel
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0016-2361, 1873-7153]
+    weight: 0.4
+    note: "2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Fuel Processing Technology
+    abbr: Fuel Process. Technol.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0378-3820, 1873-7188]
+    weight: 0.4
+    note: "2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Journal of Environmental Chemical Engineering
+    abbr: JECE
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [2213-3437, 2213-2929]
+    weight: 0.4
+    note: "2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Process Safety and Environmental Protection
+    abbr: PSEP
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0957-5820, 1744-3598]
+    weight: 0.4
+    note: "2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Waste Management
+    abbr: Waste Manag.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0956-053X, 1879-2456]
+    weight: 0.3
+    note: "소각·매립가스. 2024 JIF 약 7 — JCR 확인 필요"
+
+  - name: Journal of Catalysis
+    abbr: J. Catal.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0021-9517, 1090-2694]
+    weight: 0.4
+    note: "2024 JIF 약 6 — JCR 확인 필요"
+
+  - name: Catalysis Today
+    abbr: Catal. Today
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0920-5861, 1873-4308]
+    weight: 0.4
+    note: "2024 JIF 약 5 — JCR 확인 필요"
+
+  - name: Combustion and Flame
+    abbr: Combust. Flame
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [0010-2180, 1556-2921]
+    weight: 0.3
+    note: "연소 배출 저감. 2024 JIF 약 6 — JCR 확인 필요"
+
+  - name: Journal of the Energy Institute
+    abbr: J. Energy Inst.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: Elsevier
+    issn: [1743-9671, 1746-0220]
+    weight: 0.3
+    note: "2024 JIF 약 6 — JCR 확인 필요"
+
+  - name: ACS Catalysis
+    abbr: ACS Catal.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: ACS
+    issn: [2155-5435]
+    jif: 13.1
+    weight: 0.5
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
+
+  - name: Energy & Fuels
+    abbr: Energy Fuels
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: ACS
+    issn: [0887-0624, 1520-5029]
+    jif: 5.3
+    weight: 0.4
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
+
+  - name: Industrial & Engineering Chemistry Research
+    abbr: Ind. Eng. Chem. Res.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: ACS
+    issn: [0888-5885, 1520-5045]
+    jif: 3.9
+    weight: 0.4
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
+
+  - name: ACS Sustainable Chemistry & Engineering
+    abbr: ACS Sustain. Chem. Eng.
+    since: "2027-01-01"    # 추가일 — 이전 등록분은 수집하지 않음
+    strict: true
+    focus_only: true
+    publisher: ACS
+    issn: [2168-0485]
+    jif: 7.3
+    weight: 0.4
+    note: "jif = 전남대 ACS 구독 목록의 2024 IF"
 
 # 프리프린트 (IF 조건 미적용, 동향 파악용 — 다이제스트에 별도 섹션으로 표시)
 preprints:

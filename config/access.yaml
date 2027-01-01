@@ -38,9 +38,15 @@ subscriptions:
     enabled: true
     label: "🏛️ ScienceDirect (전남대 계정)"
     doi_prefixes: ["10.1016/"]
-    journals: [J. Clean. Prod., Atmos. Environ., Environ. Pollut., Atmos. Res., J. Hazard. Mater., ACCR]
+    journals: [전남대 ScienceDirect 구독 전체 — 10.1016/ 접두어 논문]
     url: "https://doi.org/{doi}"      # DOI → ScienceDirect 논문 페이지 (로그인 상태면 원문·PDF 열람)
     howto: "sciencedirect.com 우측 상단 Sign in → 전남대 이메일 계정으로 로그인 후 링크를 여세요"
+  - name: acs
+    enabled: true
+    label: "🏛️ ACS (전남대 구독)"
+    doi_prefixes: ["10.1021/"]
+    url: "https://doi.org/{doi}"
+    howto: "교내망에서 열거나, 전남대 도서관 원격접속(로그인) 후 링크를 여세요 — 전남대 ACS 구독 56종"
 
 # 3) 출판사 공식 API (기관 구독 + 개발자 키 발급 필요) — 추후 키 발급 후 활성화
 publishers:
