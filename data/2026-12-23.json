@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "window": "2026-12-22 06:38 ~ 2026-12-23 04:53 (KST, 신규 등록 기준)",
  "source": "Crossref + arXiv",
- "generatedAt": "2027-01-01T14:15+09:00",
+ "generatedAt": "2027-01-02T02:39+09:00",
  "headline": "MethaneSAT 운영 XCH4 산출과 TROPOMI 중위도 대류권 오존 확장 등 위성 관측이 두드러지고, 파리 도시 플룸의 2차 갈색탄소 생성이 정량화됨",
  "trends": [
   "🎯 연구 초점: Mn·Ce·Co 복합산화물/Al2O3 촉매 오존산화(catalytic ozonation)로 양돈 폐수의 잔류 항생제 제거와 유기질소 전환을 동시에 노린 연구 [1] — 초록 미확보, 대상은 폐가스가 아닌 폐수",
@@ -23,7 +23,8 @@
    "대기환경": 9,
    "AI×환경(벤치마킹)": 3
   },
-  "focus": 1
+  "focus": 1,
+  "fulltext": 0
  },
  "access": {
   "unpaywall": false,

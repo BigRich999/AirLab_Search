@@ -17,12 +17,19 @@
 - `raw/D.json`이 **없으면** 발간을 중단하고 `raw/_state.json`의 `lastRunAt`과 함께 원인을 알림으로 보냅니다(사실을 지어내지 않음). 수동 재수집: GitHub → Actions → "논문 수집" → Run workflow.
 - `items`가 **비어 있으면**(주말 등) 짧은 헤드라인("오늘은 필터를 통과한 신규 논문이 없습니다")으로 발간하고 메일도 보냅니다.
 
-## 2. 초록 확보
-- `python3 -m atd.cli abstracts --date D` → `.cache/abstracts/D.json`(`{id: 초록}`, Git 제외).
-- 초록은 공개 저장소에 저장·게시하지 않습니다(출판사 저작물). 요약의 근거로만 씁니다.
-- ScienceDirect(Elsevier) 원문은 사람(연구자)이 전남대 계정으로 로그인해야 열 수 있습니다. 예약 작업은 로그인하지 않습니다(계정·비밀번호 사용 금지).
-- 초록이 빈 논문(주로 Elsevier, 약 절반)은 WebSearch로 제목(따옴표)을 검색해 공개 초록을 찾습니다. **검색 결과에 나온 주소만** WebFetch 합니다(최대 10편, 실패해도 진행).
-  - 찾으면 `basis: "web"`, 못 찾으면 `basis: "title"`.
+## 2. 원문(전문) 확보 — 가능한 모든 논문은 전문을 읽고 분석
+요약·핵심 개념·연구 공백·토론 질문은 **논문 전문을 읽고** 씁니다. 전문을 못 구한 논문만 초록 → 제목 순으로 내려갑니다.
+전문·초록은 공개 저장소에 저장·게시하지 않습니다(출판사 저작물). `.cache/`(Git 제외)에만 두고 요약의 근거로만 씁니다.
+
+1. `python3 -m atd.cli fulltext --date D` → `.cache/fulltext/D/<id>.txt` + `_status.json`(논문별 성공 여부·경로)
+   - Elsevier(10.1016/): Elsevier Article Retrieval API. 환경 변수 `ELSEVIER_API_KEY`(dev.elsevier.com, 전남대 이메일로 발급)와 캠퍼스 밖 인증용 `ELSEVIER_INSTTOKEN`(전남대 도서관 발급)이 있어야 하며, 구독 권한이 있는 논문만 전문이 옵니다.
+   - arXiv·Copernicus(ACP/AMT)·Springer Nature OA 등 무료 공개본: PDF/HTML을 받아 텍스트로 변환.
+   - 이 단계는 실행 환경의 네트워크 허용 도메인에 api.elsevier.com, arxiv.org, *.copernicus.org, nature.com, link.springer.com 이 있어야 동작합니다. 막혀 있으면 0편이어도 정상 — 다음 단계로 진행합니다.
+2. 1단계에서 못 받은 **무료 공개(🔓) 논문**은 WebFetch로 전문을 읽습니다: `_status.json`의 `pdf_url` → `oa_landing` → `doi_url` 순(Copernicus는 DOI 주소가 전문 HTML). arXiv는 `https://arxiv.org/abs/<id>` 의 HTML 전문 링크. 한 편당 한 번씩, 실패하면 넘어갑니다.
+3. 전문을 못 구한 논문: `python3 -m atd.cli abstracts --date D`(초록) → 초록도 없으면 WebSearch로 제목(따옴표) 검색, **검색 결과에 나온 주소만** WebFetch(최대 10편).
+4. `basis`: 전문을 읽었으면 `"fulltext"`, 초록이면 `"abstract"`, 웹 공개 초록이면 `"web"`, 아무것도 없으면 `"title"`.
+
+금지: ScienceDirect·ACS 등 구독 사이트에 아이디·비밀번호로 로그인하거나 페이지를 자동으로 긁지 않습니다(보안, 출판사 약관·대학 구독 계약 위반 시 학교 전체 접속 차단 위험). 구독 논문의 전문은 출판사 공식 API(기관 토큰)로만 받습니다. ACS 논문은 공식 경로가 없어 초록·제목 기반입니다.
 
 ## 3. 선정·순위
 - 학술지 논문은 **전편 상세 요약**합니다(상한 `config/settings.yaml`의 `publish.max_detailed` = 30편). 30편을 넘으면 점수(`score`)와 관련도 순으로 30편만 요약하고 나머지는 notes에 넣지 않습니다(자동으로 '서지만' 수록).
@@ -50,7 +57,7 @@
       "aiMethod": "AI/ML 기법과 역할 (없으면 '해당 없음')",
       "benchmark": "벤치마킹 포인트: 대기환경 논문은 내 연구에 줄 시사점, AI 논문은 따라 해 볼 데이터 구성·모델·검증 설계",
       "tags": ["영어 소문자 3~6개 (예: pm2.5, source apportionment, lstm)"],
-      "basis": "abstract | web | title",
+      "basis": "fulltext | abstract | web | title",
       "concepts": [{"term": "영어 용어", "ko": "한국어 용어", "def": "교과서 수준 정의 1~2문장 (220자 이내)", "why": "이 논문에서 그 개념이 하는 역할 (선택)"}],
       "gap": "근거에서 드러나는 연구 공백·후속 연구 질문 1~2문장 (선택)",
       "discuss": ["랩미팅·저널클럽에서 던져 볼 토론 질문 1~2개 (선택)"]
@@ -59,6 +66,7 @@
 }
 ```
 작성 원칙
+- `basis: "fulltext"`이면 본문(방법·결과·토의·결론)을 근거로 씁니다: `dataMethod`에 자료 기간·지점·모델 설정·실험 조건, `findings`에 본문 표·그림에서 확인한 핵심 수치, `limitations`에 저자가 토의에서 밝힌 한계, `gap`에 저자가 제시한 후속 과제를 씁니다. 본문 문장을 옮기지 않고 새로 씁니다.
 - 한국어로 쓰고, 전문용어는 처음 나올 때 `한국어(영어)`로 병기합니다. 예: 2차 유기 에어로졸(SOA).
 - **근거에 있는 사실·수치만** 씁니다. 초록 문장을 그대로 옮기지 않고 새로 씁니다.
 - `basis: "title"`이면 결과를 지어내지 않습니다: `findings: ["초록 미제공 — 결과는 원문 확인 필요"]`, `question`·`dataMethod`는 제목에서 드러나는 범위만 "제목상 ~로 보임"처럼 씁니다.

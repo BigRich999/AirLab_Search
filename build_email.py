@@ -110,7 +110,9 @@ def build(date):
         s = it["summary"]
         finds = "".join(f'<li style="margin:3px 0">{e(f)}</li>' for f in s["findings"][:3])
         basis = (f'<div style="font-size:12px;color:{INK3};margin-top:8px">⚠️ 초록 미제공 — 제목·공개 정보 기반 요약</div>'
-                 if s.get("basis") == "title" else "")
+                 if s.get("basis") == "title" else
+                 f'<div style="font-size:12px;color:{MINT};margin-top:8px">📄 논문 전문을 읽고 작성한 요약</div>'
+                 if s.get("basis") == "fulltext" else "")
         feat_html += f'''
 <tr><td style="padding:0 0 14px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{PAPER};border:1px solid {RULE};border-radius:18px;border-collapse:separate">
@@ -218,7 +220,7 @@ def build(date):
 {block("📝 프리프린트 (동료심사 전)", pre)}
 {tonly_html}
 <tr><td style="font-size:12px;line-height:1.7;color:{INK3};padding:4px 6px 20px">
-  이 메일은 자동 발간되었으며 웹과 같은 데이터로 만들어집니다. 요약은 초록·공개 정보 기반 AI 생성 결과이므로 인용 전 원문을 확인하세요.<br>
+  이 메일은 자동 발간되었으며 웹과 같은 데이터로 만들어집니다. 요약은 전문·초록·공개 정보 기반 AI 생성 결과이므로 인용 전 원문을 확인하세요.<br>
   매일 밤 11시경 발간 · 🔓 무료 공개본 · 🏛️ ScienceDirect: sciencedirect.com에서 전남대 계정으로 로그인한 뒤 링크를 열면 원문 열람 · 🔒 구독 필요
 </td></tr>
 </table></td></tr></table></body></html>'''

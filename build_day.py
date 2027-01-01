@@ -12,7 +12,7 @@ import sys
 import yaml
 
 CATS = ["AI×대기환경", "대기환경", "AI×환경(벤치마킹)"]
-BASIS = {"abstract", "title", "web"}
+BASIS = {"fulltext", "abstract", "title", "web"}
 REQ_DETAIL = ["oneLiner", "question", "dataMethod", "findings", "benchmark"]
 KST = datetime.timezone(datetime.timedelta(hours=9))
 
@@ -67,7 +67,7 @@ def main(day):
         if not isinstance(n["findings"], list) or not 1 <= len(n["findings"]) <= 4:
             fail(f"{pid}: findings 는 1~4개 목록")
         if n.get("basis", "abstract") not in BASIS:
-            fail(f"{pid}: basis 는 abstract|title|web")
+            fail(f"{pid}: basis 는 fulltext|abstract|web|title")
         if "rank" in n:
             ranks.append(n["rank"])
         check_extras(pid, n)
@@ -136,6 +136,7 @@ def main(day):
             "fetchedNew": raw.get("counts", {}).get("fetchedNew"),
             "byCategory": {c: sum(1 for x in items if x["category"] == c and not x["preprint"]) for c in CATS},
             "focus": sum(1 for x in items if x["focus"]),
+            "fulltext": sum(1 for x in detailed if x["summary"].get("basis") == "fulltext"),
         },
         "access": raw.get("access", {}),
         "items": items,

@@ -209,6 +209,90 @@ def run_abstracts(args):
     print(f"[done] {path} — 초록 확보 {ok}/{len(res)}편 (나머지는 제목 기반 또는 웹 검색 보강)")
 
 
+def run_fulltext(args):
+    """raw/D.json 논문의 전문(본문 텍스트)을 .cache/fulltext/D/ 에 저장 (Git 제외, 요약 근거 전용·게시 금지).
+
+    경로: ① Elsevier Article Retrieval API(ELSEVIER_API_KEY + 캠퍼스 밖이면 ELSEVIER_INSTTOKEN, 기관 구독 권한)
+          ② 무료 공개본 PDF(pdf_url, arXiv) → pdftotext   ③ 무료 공개 랜딩 HTML(oa_landing) → 태그 제거
+    비밀번호 로그인·사이트 스크래핑은 하지 않는다. 실패한 논문은 _status.json 에 남겨 WebFetch 보강 대상으로 쓴다.
+    """
+    import html as _html
+    import re
+    import subprocess
+    import tempfile
+    import time
+    import requests
+    from . import ROOT
+    day = args.date or now_kst().date().isoformat()
+    raw = json.load(open(RAW / f"{day}.json", encoding="utf-8"))
+    out_dir = ROOT / ".cache" / "fulltext" / day
+    out_dir.mkdir(parents=True, exist_ok=True)
+    MIN = 6000  # 이보다 짧으면 초록·메타데이터만 온 것으로 본다
+
+    def pdf_text(url):
+        r = requests.get(url, headers=sources.UA, timeout=90)
+        if r.status_code != 200 or not r.content[:5] == b"%PDF-":
+            return ""
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+            f.write(r.content)
+            f.flush()
+            return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True,
+                                  timeout=120).stdout
+
+    def html_text(url):
+        r = requests.get(url, headers=sources.UA, timeout=60)
+        if r.status_code != 200:
+            return ""
+        t = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", r.text)
+        return _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)))
+
+    def elsevier(doi):
+        key = os.getenv("ELSEVIER_API_KEY")
+        if not key:
+            return ""
+        h = {"X-ELS-APIKey": key, "Accept": "text/plain", **sources.UA}
+        if os.getenv("ELSEVIER_INSTTOKEN"):
+            h["X-ELS-Insttoken"] = os.environ["ELSEVIER_INSTTOKEN"]
+        r = requests.get(f"https://api.elsevier.com/content/article/doi/{doi}", headers=h, timeout=60)
+        return r.text if r.status_code == 200 else ""
+
+    status = {}
+    for p in raw["items"]:
+        pid, doi, txt, via, err = p["id"], p.get("doi") or "", "", "", ""
+        tries = []
+        if doi.startswith("10.1016/"):
+            tries.append(("elsevier-api", lambda: elsevier(doi)))
+        if pid.startswith("arXiv:"):
+            tries.append(("arxiv-pdf", lambda: pdf_text(f"https://arxiv.org/pdf/{pid.split(':', 1)[1]}")))
+        if p.get("pdf_url"):
+            tries.append(("oa-pdf", lambda: pdf_text(p["pdf_url"])))
+        if p.get("oa_landing"):
+            tries.append(("oa-html", lambda: html_text(p["oa_landing"])))
+        for name, fn in tries:
+            try:
+                t = fn() or ""
+            except Exception as e:  # noqa: BLE001
+                t, err = "", f"{name}: {type(e).__name__}"
+            if len(t) >= MIN:
+                txt, via = t, name
+                break
+        safe = re.sub(r"[^A-Za-z0-9._-]+", "_", pid)
+        if txt:
+            (out_dir / f"{safe}.txt").write_text(txt, encoding="utf-8")
+        oa = bool(p.get("pdf_url") or p.get("oa_landing") or p.get("is_oa"))
+        status[pid] = {"ok": bool(txt), "via": via, "chars": len(txt), "file": f"{safe}.txt" if txt else None,
+                       "oa": oa, "publisher": p.get("publisher"), "doi_url": p.get("doi_url"),
+                       "pdf_url": p.get("pdf_url"), "oa_landing": p.get("oa_landing"), "error": err}
+        time.sleep(0.3)
+    json.dump(status, open(out_dir / "_status.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    ok = sum(v["ok"] for v in status.values())
+    miss = [k for k, v in status.items() if not v["ok"]]
+    print(f"[done] {out_dir} — 전문 확보 {ok}/{len(status)}편")
+    for k in miss:
+        v = status[k]
+        print(f"  [미확보] {k} ({v['publisher']}, {'무료 공개' if v['oa'] else '구독'}) {v['error']}")
+
+
 def run_download(args):
     acc = access.load_access()
     if args.doi:
@@ -239,11 +323,13 @@ def main(argv=None):
     b.add_argument("--no-arxiv", action="store_true", default=True)
     a = sub.add_parser("abstracts")
     a.add_argument("--date")
+    ft = sub.add_parser("fulltext")
+    ft.add_argument("--date")
     d = sub.add_parser("download")
     d.add_argument("--doi", nargs="+")
     d.add_argument("--date")
     args = ap.parse_args(argv)
-    {"collect": run_collect, "backfill": run_backfill, "abstracts": run_abstracts, "download": run_download}[args.cmd](args)
+    {"collect": run_collect, "backfill": run_backfill, "abstracts": run_abstracts, "fulltext": run_fulltext, "download": run_download}[args.cmd](args)
 
 
 if __name__ == "__main__":
