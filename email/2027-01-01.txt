@@ -1,0 +1,58 @@
+[AirLab Daily] 1월 1일 (금)
+다성분 VOC 산화·NOx-염소계 VOC 동시 제거 촉매, 배출 지식 LLM 에이전트, 대체연료 오존생성잠재력 등 15편
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2027-01-01
+
+- 🎯 연구 초점(폐가스 촉매 처리): Pr 도핑 MnOx 계면으로 다성분 VOC 완전산화 [1], Mn-산소빈자리-Ce 중심으로 NOx와 o-디클로로벤젠 동시 제거 [2] — raw상 focus 표시는 없으나 내용상 배가스 저감 연구(두 편 모두 초록 미확보)
+- 배출 정보의 자동화: 1만여 건 문서 지식베이스 기반 LLM 에이전트로 배출계수 추천·인벤토리 분석 [3]
+- 탄소저감 연료·신기술의 대기오염 부작용 점검: 메탄올 혼합·e-가솔린의 오존생성잠재력 비교 [5], 배터리 열폭주 소화약제의 성능-환경영향 상충 [6], PM2.5 산도에서 유기산의 몫 [4](초록 미확보)
+- 해석형 ML과 AI 기반 독성·위해성 평가: 녹조 임계값 탐색 [7], 분류학 정보로 PAH 종간 독성 예측 [8], AI 구조 예측으로 AOP 분자개시사건 탐색 [9], 환경 디지털트윈 개념 틀 [10]
+- AI 기상·기후 프리프린트: 기후모델 에뮬레이터 [11], 이류 물리를 강제한 운량 나우캐스팅 [12], 경량 루프 신경망 예보 [13], 생성형 상세화 [14], 해양 에뮬레이터 오차 분해 [15]
+
+■ 정독 추천
+#1 Mn-O-Pr interfaces in Pr-modified MnOx enable efficient deep oxidation of multi-component VOCs
+  Zhongxian Song, Zebing Li, Hongpan Liu 외 7명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144644
+  요약: Pr 도핑 MnOx의 Mn-O-Pr 계면으로 다성분 VOC 완전산화 촉진(초록 미확보)
+
+#2 Interfacial oxygen circulation over Mn-Ov-Ce centers enables the synergistic removal of NOx and o-dichlorobenzene
+  Fan Yao, Yaqi Peng, Ang Cao 외 4명 / Journal of Hazardous Materials (Elsevier)
+  DOI: https://doi.org/10.1016/j.jhazmat.2026.144682
+  요약: Mn-산소빈자리-Ce 중심의 계면 산소 순환으로 NOx와 o-디클로로벤젠 동시 제거(초록 미확보)
+
+#3 Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis
+  Jiashu Ye, Tong Wu, Weiwen Chen 외 11명 / Environmental Science & Technology (ACS)
+  DOI: https://doi.org/10.1021/acs.est.6c10278
+  요약: 배출 지식 검색·배출계수 추천·인벤토리 분석을 자연어로 수행하는 LLM 에이전트 Emission-GPT
+
+#4 Potential contribution of water-soluble organic acids to the acid–base balance of PM2.5 in the North China Plain
+  Jia Li, Lihua Tong, Kun Zou 외 5명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122594
+  요약: 화북평원 PM2.5의 산-염기 균형에 수용성 유기산이 얼마나 기여하는지 평가(초록 미확보)
+
+#5 Comparison of the ozone formation potential of methanol–gasoline blends and Fischer–Tropsch e-gasolines in a Euro 5 flex-fuel vehicle according to US Environmental Protection Agency driving cycles and phases
+  Sanguk Lee, Youngkyo Seo, Jongchul Lee 외 7명 / Atmospheric Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.atmosenv.2026.122593
+  요약: 메탄올 혼합 휘발유와 피셔-트롭시 e-가솔린의 오존생성잠재력을 Euro 5 차량 시험으로 비교(초록 미확보)
+
+■ 오늘의 핵심 개념
+- 촉매 산화 (catalytic oxidation): 촉매 표면에서 VOC 같은 유기물을 열소각보다 낮은 온도(대개 150~400 ℃)에서 산소와 반응시켜 CO2와 H2O로 전환하는 배가스 처리 기술. 전이금속 산화물·귀금속 촉매가 주로 쓰인다. [#1]
+- 마스-반 크레벨렌 메커니즘 (Mars-van Krevelen mechanism): 반응물이 촉매의 격자산소와 반응해 산화되고, 생긴 산소 빈자리를 기상 O2가 다시 채우는 산화물 촉매의 산화환원 반응 경로. 격자산소의 이동성이 활성을 좌우한다. [#1]
+- 선택적 촉매 환원 (SCR): NH3 등 환원제를 배가스에 주입해 촉매 위에서 NOx를 N2와 H2O로 선택적으로 환원하는 탈질 기술. 발전소·소각로의 대표적 NOx 저감 설비이며, 작동 온도 창과 황·알칼리 피독 내성이 핵심 성능이다. [#2]
+- 산소 빈자리 (oxygen vacancy): 금속산화물 결정 격자에서 산소 원자가 빠진 결함 자리. 기상 산소를 흡착·활성화하고 격자산소 이동을 도와 산화 촉매의 활성을 높이는 것으로 알려져 있다. [#2]
+- 염소계 휘발성유기화합물 (CVOCs): 분자에 염소를 포함한 VOC(클로로벤젠·디클로로메탄 등). 산화 시 HCl·Cl2와 폴리염화 부산물이 생기고 촉매를 피독시킬 수 있어 일반 VOC보다 처리가 까다롭다. [#2]
+- 배출 인벤토리 (emission inventory): 특정 지역·기간에 배출원별로 대기오염물질 배출량을 활동도×배출계수 방식 등으로 산정해 정리한 목록. 대기질 모델 입력과 저감 정책 평가의 기초 자료다. [#3]
+- 배출계수 (emission factor): 단위 활동량(연료 사용량·생산량·주행거리 등)당 배출되는 오염물질 양. 공정·연료·방지시설 조건에 따라 달라지며 측정 또는 문헌값으로 정한다. [#3]
+- 검색 증강 생성(RAG) (retrieval-augmented generation): LLM이 답을 만들기 전에 외부 문서 저장소에서 관련 문서를 검색해 맥락으로 넣어 주는 방식. 최신·전문 지식을 반영하고 근거 없는 답변을 줄이는 데 쓰인다. [#3]
+
+■ 함께 볼 논문 · 프리프린트
+#6 Trade-offs between fire suppression performance and environmental impacts of aerosol extinguishing agents in lithium-ion battery thermal runaway — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.150313
+#7 Identifying bloom-associated indicators and candidate response thresholds in Taihu Lake using interpretable machine learning and temporal dependence analysis — J. Hazard. Mater. https://doi.org/10.1016/j.jhazmat.2026.144685
+#8 Taxonomy-Informed Machine Learning for Cross-Species polycyclic aromatic hydrocarbons Toxicity — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129837
+#9 AI-assisted comparative modelling of propranolol interactions with fish β2-adrenergic receptors: implications for candidate molecular initiating events and adverse outcome pathway development — Environ. Pollut. https://doi.org/10.1016/j.envpol.2026.129836
+#10 PREDICT – A conceptual AI-driven environmental digital twin framework for environmental risk assessment in chemical and process industries: A systematic scoping review with a U.S. regulatory focus — J. Clean. Prod. https://doi.org/10.1016/j.jclepro.2026.149672
+#11 An AI Emulator of State-of-the-Art Climate Models with Increased Agilities — arXiv https://arxiv.org/abs/2612.48496
+#12 HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting — arXiv https://arxiv.org/abs/2612.48250
+#13 Loocas: a skillful small looped neural network for global weather forecasting — arXiv https://arxiv.org/abs/2612.49145
+#14 Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling — arXiv https://arxiv.org/abs/2612.48169
+#15 Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition — arXiv https://arxiv.org/abs/2612.47530

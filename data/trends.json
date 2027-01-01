@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T14:16+09:00",
+ "updated": "2027-01-01T23:02+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 177,
+ "recentN": 187,
  "baseN": 755,
  "weekly": [
   {
@@ -98,26 +98,26 @@
   {
    "week": "2026-W53",
    "AI×대기환경": 0,
-   "대기환경": 6,
-   "AI×환경(벤치마킹)": 2
+   "대기환경": 12,
+   "AI×환경(벤치마킹)": 6
   }
  ],
  "topTerms": [
   {
    "term": "aerosol",
-   "n": 55
+   "n": 56
   },
   {
    "term": "pm2.5",
-   "n": 26
+   "n": 27
   },
   {
    "term": "machine learning",
-   "n": 22
+   "n": 24
   },
   {
    "term": "ozone",
-   "n": 18
+   "n": 19
   },
   {
    "term": "volatile organic compound",
@@ -125,7 +125,11 @@
   },
   {
    "term": "air quality",
-   "n": 13
+   "n": 14
+  },
+  {
+   "term": "no2",
+   "n": 10
   },
   {
    "term": "black carbon",
@@ -140,11 +144,11 @@
    "n": 10
   },
   {
-   "term": "source apportionment",
+   "term": "artificial intelligence",
    "n": 9
   },
   {
-   "term": "no2",
+   "term": "source apportionment",
    "n": 9
   },
   {
@@ -152,16 +156,12 @@
    "n": 9
   },
   {
-   "term": "tree ensemble (rf/gbm)",
+   "term": "greenhouse gas",
    "n": 8
   },
   {
    "term": "interpretable",
-   "n": 7
-  },
-  {
-   "term": "new particle formation",
-   "n": 7
+   "n": 8
   }
  ],
  "emerging": [
@@ -169,109 +169,109 @@
    "term": "carbon capture",
    "recent": 4,
    "base": 0,
-   "ratio": 21.24
+   "ratio": 20.11
   },
   {
    "term": "ammonia",
    "recent": 9,
    "base": 11,
-   "ratio": 3.54
+   "ratio": 3.35
   },
   {
    "term": "atmospheric oxidation",
    "recent": 4,
    "base": 5,
-   "ratio": 3.54
+   "ratio": 3.35
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "recent": 8,
    "base": 13,
-   "ratio": 2.73
+   "ratio": 2.59
   },
   {
    "term": "geos-chem",
    "recent": 4,
    "base": 7,
-   "ratio": 2.65
+   "ratio": 2.51
+  },
+  {
+   "term": "emission inventory",
+   "recent": 3,
+   "base": 6,
+   "ratio": 2.3
   },
   {
    "term": "satellite retrieval",
    "recent": 3,
    "base": 6,
-   "ratio": 2.43
+   "ratio": 2.3
   },
   {
    "term": "health impact",
    "recent": 3,
    "base": 7,
-   "ratio": 2.12
+   "ratio": 2.01
   },
   {
    "term": "black carbon",
    "recent": 10,
    "base": 23,
-   "ratio": 1.95
+   "ratio": 1.84
+  },
+  {
+   "term": "greenhouse gas",
+   "recent": 8,
+   "base": 19,
+   "ratio": 1.81
   },
   {
    "term": "new particle formation",
    "recent": 7,
    "base": 17,
-   "ratio": 1.89
+   "ratio": 1.79
   },
   {
    "term": "haze",
    "recent": 6,
    "base": 15,
-   "ratio": 1.86
+   "ratio": 1.76
   },
   {
    "term": "atmospheric chemistry",
    "recent": 5,
    "base": 13,
-   "ratio": 1.82
+   "ratio": 1.72
   },
   {
-   "term": "greenhouse gas",
-   "recent": 7,
-   "base": 19,
-   "ratio": 1.7
+   "term": "vocs",
+   "recent": 4,
+   "base": 11,
+   "ratio": 1.68
   },
   {
    "term": "ultrafine particle",
    "recent": 3,
    "base": 9,
-   "ratio": 1.7
-  },
-  {
-   "term": "so2",
-   "recent": 3,
-   "base": 10,
-   "ratio": 1.54
-  },
-  {
-   "term": "vocs",
-   "recent": 3,
-   "base": 11,
-   "ratio": 1.42
+   "ratio": 1.61
   }
  ],
  "aiMethods": [
   {
    "term": "machine learning",
-   "n": 22
+   "n": 24
+  },
+  {
+   "term": "artificial intelligence",
+   "n": 9
+  },
+  {
+   "term": "interpretable",
+   "n": 8
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "n": 8
-  },
-  {
-   "term": "interpretable",
-   "n": 7
-  },
-  {
-   "term": "artificial intelligence",
-   "n": 7
   },
   {
    "term": "deep learning",
@@ -294,15 +294,15 @@
    "n": 2
   },
   {
+   "term": "generative",
+   "n": 1
+  },
+  {
+   "term": "large language model",
+   "n": 1
+  },
+  {
    "term": "llm",
-   "n": 1
-  },
-  {
-   "term": "attention mechanism",
-   "n": 1
-  },
-  {
-   "term": "hybrid model",
    "n": 1
   }
  ],
@@ -313,19 +313,23 @@
   },
   {
    "j": "ES&T",
-   "n": 35
+   "n": 36
   },
   {
    "j": "Environ. Pollut.",
-   "n": 22
+   "n": 24
   },
   {
    "j": "Atmos. Environ.",
-   "n": 21
+   "n": 23
   },
   {
    "j": "J. Hazard. Mater.",
-   "n": 15
+   "n": 18
+  },
+  {
+   "j": "J. Clean. Prod.",
+   "n": 13
   },
   {
    "j": "AMT",
@@ -336,18 +340,14 @@
    "n": 12
   },
   {
-   "j": "J. Clean. Prod.",
-   "n": 11
-  },
-  {
    "j": "Atmos. Res.",
    "n": 10
   }
  ],
  "categories": {
   "AI×대기환경": 9,
-  "대기환경": 140,
-  "AI×환경(벤치마킹)": 28
+  "대기환경": 146,
+  "AI×환경(벤치마킹)": 32
  },
  "focusN": 14,
  "focusTerms": [

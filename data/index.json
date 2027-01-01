@@ -1,11 +1,33 @@
 {
- "updated": "2027-01-01T14:16+09:00",
+ "updated": "2027-01-01T23:02+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2027-01-01",
+   "headline": "다성분 VOC 산화·NOx-염소계 VOC 동시 제거 촉매, 배출 지식 LLM 에이전트, 대체연료 오존생성잠재력 등 15편",
+   "counts": {
+    "journals": 10,
+    "preprints": 5,
+    "detailed": 15,
+    "titleOnly": 0,
+    "fetchedNew": 47,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 6,
+     "AI×환경(벤치마킹)": 4
+    },
+    "focus": 0
+   },
+   "top": [
+    "Mn-O-Pr interfaces in Pr-modified MnOx enable efficient deep oxidation of multi-component VOCs",
+    "Interfacial oxygen circulation over Mn-Ov-Ce centers enables the synergistic removal of NOx and o-dichlorobenzene",
+    "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis"
+   ]
+  },
   {
    "date": "2026-12-31",
    "headline": "파키스탄 펀자브 XCO2 변동 모델링·예측, 오존수 세정기의 실내 오존 배출, 농업 수계 PFAS 해석형 머신러닝 등 4편(모두 초록 미확보)",
@@ -572,10 +594,19 @@
    "ideas": 0
   }
  ],
- "monthly": [],
+ "monthly": [
+  {
+   "id": "2026-12",
+   "period": "month",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "summary": "12월에는 발간을 시작한 12/7부터 31일까지 24일간 215편(학술지 165·프리프린트 50)이 수록됐고, 그중 82편은 초록 또는 공개 웹 초록을 근거로 요약했습니다. 🎯 연구 초점 논문은 13편으로, 질소함유 VOC·CO 산화 촉매, 배가스 수은 흡착제, 암모니아 엔진의 실린더 내 NOx 저감, 직접공기포집(DAC)·하이드레이트 CO2 포집 등 폐가스 처리와 탄소 포집이 고르게 나왔으나 절반 이상은 초록을 확보하지 못했습니다. 대기환경 쪽에서는 위성 역산으로 CO2·메탄·블랙카본 배출량을 다시 따지는 연구와, 오존·2차 에어로졸 생성을 '농도'보다 '반응성·기상 상태'로 해석하는 연구가 두드러졌습니다. 성탄·연말 연휴가 겹친 후반(12/26~31)에는 하루 0~7편으로 줄었습니다.",
+   "ideas": 3
+  }
+ ],
  "totals": {
-  "published": 215,
-  "catalog": 982,
-  "days": 25
+  "published": 230,
+  "catalog": 997,
+  "days": 26
  }
 }
