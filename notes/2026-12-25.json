@@ -20,8 +20,32 @@
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "집진·탈진 설비 평가 시 질량 기준 제거율만이 아니라 나노 크기 자성 입자의 통과·배출 여부를 별도 지표로 볼 필요가 있는지 검토할 근거가 될 수 있음. 원문에서 설비 유형별 배출 특성, 자성 분리 등 저감 수단 제안 여부를 확인할 것",
-      "tags": ["magnetite", "nanoparticles", "emission control", "power plant", "steel industry"],
-      "basis": "title"
+      "tags": [
+        "magnetite",
+        "nanoparticles",
+        "emission control",
+        "power plant",
+        "steel industry"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "magnetite nanoparticles",
+          "ko": "자철석 나노입자",
+          "def": "자철석(Fe3O4)은 자성을 띠는 철 산화물로, 고온 연소·제련 공정에서 나노 크기 입자로 생성될 수 있다. 산화환원 활성이 있어 입자 독성 논의에서 주목되며 자성으로 다른 입자와 구분할 수 있다.",
+          "why": "발전소·제철소 배출 입자 중 자철석 나노입자의 중요성을 배출 저감 전략 관점에서 다룬 것으로 보임"
+        },
+        {
+          "term": "ultrafine particles",
+          "ko": "초미세입자(UFP)",
+          "def": "공기역학적 직경이 약 100 nm 미만인 입자로, 질량은 작지만 입자 개수의 대부분을 차지한다. 연소 배출과 신입자 생성에서 주로 생기며, 폐 깊숙이 침착하고 표면적이 커서 독성 관점에서 주목된다.",
+          "why": "나노 크기 자철석 입자가 질량 기준 관리로는 잘 드러나지 않는 입자군이라는 점에서 관련 개념인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "전기집진기·백필터 같은 기존 집진 설비는 수십~수백 nm 입자에서 포집 효율이 낮아지는데, 자철석 나노입자 저감을 위해 어떤 설비 개선을 검토할 수 있을까?",
+        "질량 기준 배출 규제를 지켜도 자철석 나노입자 개수는 많을 수 있다면, 배출 관리 지표를 입자 개수나 성분 기준으로 보완할 필요가 있을까?"
+      ]
     },
     "10.1016/j.jhazmat.2026.144622": {
       "rank": 2,
@@ -34,8 +58,32 @@
       "limitations": "초록 미확보로 판단 불가. 수치해석 연구이므로 실측 검증 범위를 원문에서 확인할 필요",
       "aiMethod": "해당 없음",
       "benchmark": "CO 완전연소(공기 과잉)와 NOx 억제(공기 제한)의 상충 관계를 공기 다단 분배로 푸는 설계 사례로, 폐기물 소각·제련 배가스의 1차 저감(연소 제어) 조건 최적화에 참고할 수 있음. 원문에서 최적 공기비·분배 위치와 후단 SCR 부하 감소 효과를 확인할 것",
-      "tags": ["nox", "carbon monoxide", "secondary combustion", "cfd", "e-waste smelting"],
-      "basis": "title"
+      "tags": [
+        "nox",
+        "carbon monoxide",
+        "secondary combustion",
+        "cfd",
+        "e-waste smelting"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "computational fluid dynamics",
+          "ko": "전산유체역학(CFD)",
+          "def": "유동·열전달·화학반응의 지배 방정식을 격자로 나눠 수치적으로 풀어 장치 내부 속도·온도·농도 분포를 예측하는 방법이다. 난류·연소 모델 선택과 실측 검증이 결과 신뢰도를 좌우한다.",
+          "why": "2차 연소실 공기 분배 조건에 따른 CO·NOx 생성을 모사하는 도구인 것으로 보임"
+        },
+        {
+          "term": "air staging",
+          "ko": "공기 다단 공급",
+          "def": "연소 공기를 여러 단계로 나눠 주입해 초기에는 연료 과잉(환원 분위기), 후단에서 완전 연소가 되도록 해 NOx 생성을 줄이는 연소 제어 기술이다. 분배가 부적절하면 CO·미연분이 늘 수 있다.",
+          "why": "CO와 NOx를 동시에 제어하기 위한 공기 분배 방식 검토의 배경 개념인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "CO를 줄이려면 산소·온도를 높여야 하고 NOx를 줄이려면 반대 조건이 유리한데, 2차 연소실에서 이 상충을 어떤 운전 지표로 관리해야 할까?",
+        "폐PCB 제련 배가스에는 브롬계 난연제 유래 할로겐·다이옥신 전구물질도 있을 텐데, 연소실 최적화와 후단 배가스 처리(SNCR·SCR·활성탄 등)를 어떻게 함께 설계해야 할까?"
+      ]
     },
     "10.1016/j.atmosres.2026.109519": {
       "rank": 3,
@@ -48,8 +96,33 @@
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "국내 측정소 자료로 금속 성분 추세와 기원(국외 수송 vs 국내 배출)을 분리하는 분석 틀로, 석탄 연소 지표인 비소 등 배출원 관리 우선순위 설정에 참고할 수 있음",
-      "tags": ["pm2.5", "toxic metals", "arsenic", "long-range transport", "health risk", "south korea"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "toxic metals",
+        "arsenic",
+        "long-range transport",
+        "health risk",
+        "south korea"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "backward trajectory",
+          "ko": "역궤적 분석",
+          "def": "기상장을 이용해 관측 지점의 공기괴를 시간을 거슬러 추적해 과거 이동 경로를 구하는 방법이다. HYSPLIT 등이 널리 쓰이며, 기상 자료 해상도와 난류 확산 무시에 따른 불확도가 있다.",
+          "why": "비소 증가와 연관된 장거리 수송 경로 변화를 파악하는 데 쓰였을 것으로 보임"
+        },
+        {
+          "term": "health risk assessment",
+          "ko": "건강위해성 평가",
+          "def": "노출 농도·노출 기간·독성값을 결합해 발암 위해도(초과 발암 확률)와 비발암 위해지수(HQ·HI)를 산정하는 절차다. 흔히 미국 EPA의 흡입 노출 산정식과 독성 참조값을 사용한다.",
+          "why": "PM2.5 결합 독성 금속의 흡입 건강위해를 산정하는 틀인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "PM2.5 총량은 줄어도 비소 같은 특정 독성 성분이 늘 수 있다면, 성분 기반 관리 지표가 필요하다는 근거로 충분할까?",
+        "비소 증가를 수송 경로 변화로 설명할 때, 석탄 연소·제련 등 배출원 지역의 배출 변화 가능성은 어떻게 구분할 수 있을까?"
+      ]
     },
     "10.1021/acs.est.6c15897": {
       "rank": 4,
@@ -62,8 +135,32 @@
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "PM2.5 총량이 아니라 성분 혼합물 단위로 건강 영향을 보는 설계는 배출원별 저감 우선순위를 건강 편익과 연결할 때 참고할 수 있음",
-      "tags": ["pm2.5", "thyroid", "maternal health", "mixture analysis", "metabolomics"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "thyroid",
+        "maternal health",
+        "mixture analysis",
+        "metabolomics"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "critical exposure window",
+          "ko": "민감 노출 시기",
+          "def": "같은 노출이라도 특정 생애 시기(임신 전·임신 초기 등)에 더 큰 건강 영향을 주는 기간을 말한다. 시기별 노출을 나눠 분석하거나 분포 지연 모델로 추정한다.",
+          "why": "임신 전 PM2.5 노출 중 어느 시기가 갑상선 기능 이상과 더 관련되는지가 분석 대상인 것으로 보임"
+        },
+        {
+          "term": "metabolomics",
+          "ko": "대사체학",
+          "def": "생물 시료 속 저분자 대사물질 전체를 질량분석·NMR 등으로 측정해 생리 상태나 외부 노출에 따른 변화를 파악하는 분석 분야다. 표적·비표적 분석으로 나뉜다.",
+          "why": "PM2.5 노출과 갑상선 기능 이상을 잇는 생물학적 패턴을 찾는 데 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "PM2.5 성분들이 서로 강하게 상관돼 있을 때, 혼합물 분석에서 특정 성분이 '주된 기여'로 나온 결과를 얼마나 신뢰할 수 있을까?",
+        "두 코호트 간 노출 수준·인구 특성이 다를 때, 결과가 일치하거나 어긋나는 것을 각각 어떻게 해석해야 할까?"
+      ]
     },
     "10.1016/j.envpol.2026.129807": {
       "rank": 5,
@@ -76,8 +173,31 @@
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "대기 입자의 생물학적 위해를 화학 성분 단위로 분해하는 접근으로, 특정 성분(예: 금속·유기물) 저감의 부수 편익을 설명하는 근거로 활용 가능한지 원문 확인",
-      "tags": ["pm2.5", "antibiotic resistance genes", "conjugative transfer", "chemical composition"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "antibiotic resistance genes",
+        "conjugative transfer",
+        "chemical composition"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "antibiotic resistance genes",
+          "ko": "항생제 내성 유전자(ARG)",
+          "def": "세균이 항생제에 견디게 하는 유전자로, 플라스미드·트랜스포존 같은 이동성 유전 요소에 실려 세균 사이로 퍼질 수 있다. 대기 입자에 실린 ARG도 확산 경로로 주목된다.",
+          "why": "PM2.5 성분이 ARG 전달을 얼마나 촉진하는지가 연구 대상인 것으로 보임"
+        },
+        {
+          "term": "horizontal gene transfer",
+          "ko": "수평 유전자 전달",
+          "def": "부모-자손이 아닌 세균 사이에서 유전 물질이 전달되는 현상으로, 접합(conjugation)·형질전환·형질도입이 있다. 산화 스트레스나 세포막 손상이 접합 빈도를 높일 수 있다.",
+          "why": "PM2.5 성분별로 비교한 접합 전달이 이 과정의 한 형태인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "실험실 노출 농도가 실제 대기 중 세균이 겪는 PM2.5 성분 농도보다 높다면, 결과를 대기 중 ARG 확산으로 연결할 때 어떤 주의가 필요할까?",
+        "ARG 전달을 크게 촉진하는 PM2.5 성분이 특정 배출원과 연결된다면, 이를 배출원 관리의 새 근거로 쓸 수 있을까?"
+      ]
     },
     "10.1016/j.envpol.2026.129806": {
       "rank": 6,
@@ -90,8 +210,31 @@
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "성분별 건강 영향 차이를 정량화하면 배출원별 저감 정책의 건강 편익 평가에 쓸 수 있음. 원문에서 영향이 큰 성분을 확인할 것",
-      "tags": ["pm2.5", "chemical constituents", "cardiometabolic disease", "cohort study"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "chemical constituents",
+        "cardiometabolic disease",
+        "cohort study"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "prospective cohort study",
+          "ko": "전향적 코호트 연구",
+          "def": "질병이 없는 대상자를 모집해 노출을 먼저 평가한 뒤 시간이 지나며 질병 발생을 추적하는 관찰 연구 설계다. 노출-결과의 시간 순서가 분명하지만 교란 요인과 추적 탈락에 주의해야 한다.",
+          "why": "장기 PM2.5 성분 노출과 심혈관대사 다중질환 발생·진행을 추적한 설계인 것으로 보임"
+        },
+        {
+          "term": "multistate model",
+          "ko": "다중 상태 모델",
+          "def": "건강 상태를 여러 단계(건강→단일 질환→다중질환→사망 등)로 정의하고 상태 간 전이 위험을 각각 추정하는 생존분석 방법이다. 질병 발생뿐 아니라 진행 경로별 위험 요인을 구분할 수 있다.",
+          "why": "다중질환의 '발생'과 '진행'을 나눠 분석했다는 제목상 이런 전이 분석을 썼을 가능성이 있는 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "격자 기반으로 추정한 PM2.5 성분 노출의 오차가 성분별로 다르다면, 성분 간 건강 영향 크기 비교가 어떻게 왜곡될 수 있을까?",
+        "질병 '진행' 단계에서 PM2.5 성분 영향이 더 크다면, 고위험군 대상 노출 저감 정책을 어떻게 설계할 수 있을까?"
+      ]
     },
     "arXiv:2612.38227": {
       "rank": 7,
@@ -104,8 +247,31 @@
       "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
       "aiMethod": "확산 기반 생성 모델(diffusion model)로 자료동화 가속(제목 기준)",
       "benchmark": "대기질 모델에 지상·위성 관측을 융합하는 자료동화의 계산 부담을 줄이는 대안으로 참고할 수 있음. 원문에서 정확도·속도 비교 지표를 확인할 것",
-      "tags": ["data assimilation", "diffusion model", "generative ai", "numerical weather prediction"],
-      "basis": "title"
+      "tags": [
+        "data assimilation",
+        "diffusion model",
+        "generative ai",
+        "numerical weather prediction"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "data assimilation",
+          "ko": "자료동화",
+          "def": "관측과 모델 예측(배경장)을 각각의 오차 통계를 고려해 통계적으로 결합해 대기 상태의 최적 추정값(분석장)을 만드는 기법이다. 변분법(3D/4D-Var)과 앙상블 칼만 필터가 대표적이다.",
+          "why": "확산 모델로 계산을 가속하려는 대상 과정인 것으로 보임"
+        },
+        {
+          "term": "diffusion model",
+          "ko": "확산 모델",
+          "def": "자료에 잡음을 점진적으로 더하는 과정을 역으로 학습해 잡음에서 표본을 생성하는 생성형 모델이다. 조건부 생성이 가능해 확률적 예측·다운스케일링·자료 복원에 쓰인다.",
+          "why": "자료동화 분석장이나 앙상블을 빠르게 생성하는 데 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "생성형 모델이 만든 분석장이 관측과는 잘 맞아도 물리적 균형(예: 지균 균형)을 깨뜨릴 수 있는데, 어떤 지표로 이를 점검해야 할까?",
+        "같은 접근을 화학 자료동화(위성 NO2·AOD 동화로 배출량 역산 등)에 적용하면 계산 비용 외에 어떤 이점과 위험이 있을까?"
+      ]
     },
     "arXiv:2612.38912": {
       "rank": 8,
@@ -118,8 +284,31 @@
       "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
       "aiMethod": "다중 규모 입력을 쓰는 고해상도 지역 AI 기상 예측(제목 기준)",
       "benchmark": "전구 배경장과 지역 고해상도 정보를 함께 넣는 입력 설계는 지역 고농도 오염 사례(정체·역전층) 예측 모델의 입력 구성에 응용해 볼 만함",
-      "tags": ["ai weather prediction", "multiscale", "high-impact weather", "regional forecasting"],
-      "basis": "title"
+      "tags": [
+        "ai weather prediction",
+        "multiscale",
+        "high-impact weather",
+        "regional forecasting"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "machine learning weather prediction",
+          "ko": "기계학습 기상 예측",
+          "def": "재분석 자료 등으로 학습한 신경망이 현재 대기 상태에서 미래 상태를 직접 예측하는 방식으로, GraphCast·Pangu-Weather·FourCastNet 등이 대표적이다. 수치예보보다 추론이 훨씬 빠르다.",
+          "why": "지역 고영향 기상을 고해상도로 예측하는 모델 유형인 것으로 보임"
+        },
+        {
+          "term": "scale interaction",
+          "ko": "규모 간 상호작용",
+          "def": "종관 규모 흐름이 중규모·대류 규모 현상을 일으키거나 조절하고, 작은 규모 현상이 다시 큰 규모에 되먹임하는 관계를 말한다. 지역 모델에서는 측면 경계로 큰 규모 정보를 받는다.",
+          "why": "여러 규모의 대기 정보를 함께 입력하면 지역 예측이 나아진다는 가설의 근거 개념인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "다중 규모 입력이 예측을 개선했다면, 그 개선이 실제 물리적 규모 상호작용을 학습한 결과인지 단순히 입력 정보량이 늘어난 결과인지 어떻게 구분할까?",
+        "고농도 대기오염 사례도 종관·국지 기상이 함께 만드는데, 같은 다중 규모 입력 설계를 대기질 AI 예측에 적용한다면 어떤 변수를 넣어야 할까?"
+      ]
     },
     "arXiv:2612.37961": {
       "rank": 9,
@@ -132,8 +321,31 @@
       "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
       "aiMethod": "생성형 모델 + 데이터 기반 기상 앙상블 결합(제목 기준)",
       "benchmark": "AI 기상 앙상블을 하위 모델의 입력으로 연결하는 구조는 대기질 확률 예보(앙상블 기상 → 농도 예측)에 벤치마킹할 수 있음",
-      "tags": ["sea ice", "generative model", "ensemble forecasting", "data-driven weather"],
-      "basis": "title"
+      "tags": [
+        "sea ice",
+        "generative model",
+        "ensemble forecasting",
+        "data-driven weather"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "ensemble forecast",
+          "ko": "앙상블 예보",
+          "def": "초기 조건·모델 물리를 조금씩 달리한 여러 예측을 함께 수행해 예측 불확실성을 확률 분포로 나타내는 방법이다. 앙상블 평균과 퍼짐(spread)이 함께 평가된다.",
+          "why": "데이터 기반 기상 앙상블을 해빙 예측의 강제력으로 쓴 것으로 보임"
+        },
+        {
+          "term": "generative model",
+          "ko": "생성형 모델",
+          "def": "자료의 확률 분포를 학습해 새로운 표본을 만들어 내는 모델로, GAN·VAE·확산 모델 등이 있다. 예측에서는 단일 값 대신 가능한 미래 상태들의 분포를 제공한다.",
+          "why": "해빙 상태를 확률적으로 예측하는 모델 유형인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "AI 기상 앙상블의 퍼짐이 실제 불확실성보다 작거나 크면, 이를 강제력으로 받는 해빙 예측의 확률 보정(calibration)은 어떻게 영향을 받을까?",
+        "AI 기상 앙상블을 강제력으로 하는 생성형 예측 구조를, 대기질 확률 예보(고농도 발생 확률)에 그대로 가져올 수 있을까?"
+      ]
     },
     "arXiv:2612.39547": {
       "rank": 10,
@@ -146,8 +358,30 @@
       "limitations": "초록 미확보로 판단 불가. 동료 심사 전 프리프린트",
       "aiMethod": "마스크 오토인코더(MAE) 자기지도 학습(제목 기준)",
       "benchmark": "결측이 많은 관측 자료를 마스킹 사전학습으로 다루는 방식은 결측이 잦은 대기질 측정망·위성 자료의 보간·예측에 응용해 볼 만함",
-      "tags": ["masked autoencoder", "self-supervised learning", "ocean biogeochemistry"],
-      "basis": "title"
+      "tags": [
+        "masked autoencoder",
+        "self-supervised learning",
+        "ocean biogeochemistry"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "masked autoencoder",
+          "ko": "마스크 오토인코더(MAE)",
+          "def": "입력의 일부를 가리고 나머지로 가린 부분을 복원하도록 학습하는 자기지도 학습 모델이다. 사전학습한 인코더를 다른 예측 과제에 미세조정해 쓰며, 결측이 많은 자료에 적합하다.",
+          "why": "해양 자료에서 생지화학 변수를 예측하는 OcMAE의 기본 구조인 것으로 보임"
+        },
+        {
+          "term": "self-supervised learning",
+          "ko": "자기지도 학습",
+          "def": "사람이 붙인 정답 없이 자료 자체에서 만든 과제(가린 부분 복원, 순서 예측 등)로 표현을 학습하는 방법이다. 라벨이 적은 분야에서 사전학습에 쓰인다.",
+          "why": "관측이 드문 생지화학 변수 예측을 위해 사전학습 단계에 쓰였을 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "관측이 희소한 생지화학 변수를 마스크 복원으로 예측할 때, 관측 위치의 편향(항로·연안 집중)이 결과를 어떻게 왜곡할 수 있을까?",
+        "대기 성분 관측망(PM2.5 성분·VOC)처럼 결측이 많은 자료에 마스크 오토인코더를 써서 공백을 메우는 것은 타당할까?"
+      ]
     }
   }
 }

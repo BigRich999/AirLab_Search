@@ -23,32 +23,121 @@
       "limitations": "겨울철 한 시즌에 한정되며, 근거는 토론(discussion) 단계 초록으로 최종본 수치와 다를 수 있음",
       "aiMethod": "해당 없음",
       "benchmark": "탄소저감 관점: 감축 정책의 실제 효과를 배출목록이 아닌 관측으로 점검하는 틀. 국내 적용 시 OCO-2/3·GOSAT 자료와 도시 관측소 검증을 묶은 '역산 + 독립 검증' 설계를 참고할 만함",
-      "tags": ["co2 emissions", "oco-2/3", "inverse modeling", "enkf", "meic"],
-      "basis": "web"
+      "tags": [
+        "co2 emissions",
+        "oco-2/3",
+        "inverse modeling",
+        "enkf",
+        "meic"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "XCO2",
+          "ko": "기둥 평균 CO2 건조공기 몰분율(XCO2)",
+          "def": "지표부터 대기 상단까지 기둥 전체의 CO2를 건조 공기 대비 평균 몰분율로 나타낸 값으로, OCO-2/3·GOSAT 등 위성이 산출한다.",
+          "why": "OCO-2/3 XCO2를 동화해 중국 겨울철 인위적 CO2 배출을 지역 단위로 제약하는 관측 자료다."
+        },
+        {
+          "term": "ensemble Kalman filter",
+          "ko": "앙상블 칼만 필터(EnKF)",
+          "def": "모델 앙상블로 배경 오차 공분산을 추정하고 칼만 이득으로 관측을 반영해 상태나 모수를 갱신하는 순차적 자료동화 기법이다.",
+          "why": "RegGCAS에서 OCO-2/3 XCO2를 동화해 사전 배출 오차를 68.0% 줄인 방법이다."
+        },
+        {
+          "term": "inverse modeling",
+          "ko": "역모델링",
+          "def": "관측된 농도와 수송 모델을 이용해 그 농도를 만든 배출량·흡수량 같은 원인 변수를 거꾸로 추정하는 방법이다.",
+          "why": "MEIC 사전 배출을 출발점으로 전국·지역 배출을 수정 추정(전국 16.1% 증가)하는 틀이다."
+        }
+      ],
+      "discuss": [
+        "역산 배출이 MEIC보다 16.1% 높게 나온 것은 인벤토리 과소평가 때문인가, 수송 모델 오차가 배출로 전가된 결과인가를 어떻게 구분할 수 있는가?",
+        "징진지·장강삼각주처럼 지역별 수정 방향이 다를 때, 이 결과를 지역 탄소저감 정책 점검에 쓰려면 어떤 추가 검증이 필요한가?"
+      ],
+      "gap": "겨울철 한 시즌에 한정되어, 생물권 플럭스가 큰 계절을 포함한 연중 역산과 수송 모델 오차 민감도 분석이 필요하다."
     },
     "10.1038/s41612-026-01588-1": {
       "rank": 2,
       "oneLiner": "동네 단위 PM2.5 핫스팟을 찾고 배출원별 저감 경로를 제시하는 연구(초록 미제공)",
       "question": "제목상, 동네(neighbourhood) 규모에서 PM2.5 고농도 지점의 불평등한 분포를 밝히고 배출원과 연계된 저감 경로를 찾으려는 연구로 보임",
       "dataMethod": "제목상 고해상도 PM2.5 공간 분석과 배출원 기여 분석을 결합한 것으로 보임 (구체적 자료·모델은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "오염물질 저감 관점: 도시 평균이 아닌 동네 단위 핫스팟별로 저감 대상 배출원을 정하는 접근은 국내 지자체 미세먼지 대책 설계에 참고 가능(원문 확인 후)",
-      "tags": ["pm2.5", "hotspots", "environmental justice", "source attribution", "mitigation"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "hotspots",
+        "environmental justice",
+        "source attribution",
+        "mitigation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "PM2.5",
+          "ko": "초미세먼지(PM2.5)",
+          "def": "공기역학적 지름 2.5 µm 이하의 입자상 물질로, 폐 깊숙이 침투해 건강 영향이 크며 1차 배출과 2차 생성으로 구성된다.",
+          "why": "동네 규모 PM2.5 고농도 지점의 불평등한 분포를 밝히는 대상 물질로 보임."
+        },
+        {
+          "term": "source apportionment",
+          "ko": "배출원 기여도 분석",
+          "def": "측정·모델 결과를 바탕으로 대기오염물질 농도에 대한 배출원별 기여도를 정량적으로 분리·추정하는 분석 방법의 총칭이다.",
+          "why": "핫스팟별 주요 배출원을 연결해 저감 경로를 도출하는 분석 단계로 보임."
+        },
+        {
+          "term": "environmental justice",
+          "ko": "환경 정의",
+          "def": "환경 오염의 부담과 환경 편익이 소득·인종·지역 등 사회 집단 간에 공정하게 분배되어야 한다는 원칙과 이를 다루는 연구 분야다.",
+          "why": "제목의 'unequal skies'처럼 동네 간 PM2.5 노출 불평등을 해석하는 관점으로 보임."
+        }
+      ],
+      "discuss": [
+        "동네 규모 핫스팟 지도가 저비용 센서·모델 추정에 기반한다면, 그 불확실성이 '불평등' 결론에 어떤 영향을 줄 수 있는가?",
+        "배출원별 저감 경로를 제시할 때, 전체 평균 농도 저감과 핫스팟 노출 격차 해소 중 어떤 목표를 우선해야 하는가?"
+      ]
     },
     "10.1021/acs.est.6c10872": {
       "rank": 3,
       "oneLiner": "2007~2017년 중국 PM2.5에서 국외 기원 몫(발자국)의 변화를 추적한 연구(초록 미제공)",
       "question": "제목상, 중국 PM2.5 노출 중 국외 요인(국외 배출 또는 국외 소비)에 기인한 몫이 2007~2017년 사이 어떻게 변했는지 정량화하려는 연구로 보임",
       "dataMethod": "제목상 기간별 PM2.5 발자국(footprint) 산정으로 보임 (수송 모델·무역 연계 여부는 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 '국외'의 정의(월경 수송인지 무역 체화 배출인지)와 방법을 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "국내 PM2.5의 국외 기여 논의와 직결되는 주제로, 기여도 산정 방식과 기간별 변화 해석을 원문에서 확인해 볼 가치가 있음",
-      "tags": ["pm2.5", "transboundary", "footprint", "china", "emission trends"],
-      "basis": "title"
+      "tags": [
+        "pm2.5",
+        "transboundary",
+        "footprint",
+        "china",
+        "emission trends"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "transboundary air pollution",
+          "ko": "월경성 대기오염",
+          "def": "한 국가·지역에서 배출된 오염물질이 대기 수송을 통해 국경을 넘어 다른 지역의 농도와 피해에 영향을 주는 현상이다.",
+          "why": "'국외 PM2.5 발자국'이 국외 배출의 월경 수송을 뜻한다면 그 기여를 정량화하는 개념으로 보임."
+        },
+        {
+          "term": "multi-regional input-output analysis",
+          "ko": "다지역 산업연관분석(MRIO)",
+          "def": "국가·산업 간 거래 관계를 표로 연결해, 최종 소비가 공급망을 따라 어느 지역의 생산과 배출을 유발하는지 추적하는 분석 방법이다.",
+          "why": "'국외'가 국외 소비에 따른 무역 체화 배출을 뜻한다면 발자국 산정에 쓰였을 방법으로 보임."
+        }
+      ],
+      "discuss": [
+        "'국외 발자국'을 월경 수송 기여로 정의할 때와 무역 체화 배출로 정의할 때, 정책적 책임 소재에 대한 함의는 어떻게 달라지는가?",
+        "2007~2017년 중국의 배출 저감 정책 변화가 국외 기여 몫의 변화로 어떻게 나타날 수 있으며, 그 해석의 함정은 무엇인가?"
+      ]
     },
     "10.5194/acp-26-17571-2026": {
       "rank": 4,
@@ -63,44 +152,159 @@
       "limitations": "두 지점·6개월 관측에 한정되며, 근거는 토론(discussion) 단계 초록으로 최종본과 다를 수 있음",
       "aiMethod": "해당 없음",
       "benchmark": "오존·2차 생성 저감 대책에서 지표 측정만으로는 놓치는 상층 HONO 층·전구물질 경로를 고려해야 함을 보여줌. 국내 MAX-DOAS 자료로 같은 고도별 P(OH) 분해를 해 볼 만함",
-      "tags": ["oh radical", "hono", "hcho", "oxidizing capacity", "max-doas"],
-      "basis": "web"
+      "tags": [
+        "oh radical",
+        "hono",
+        "hcho",
+        "oxidizing capacity",
+        "max-doas"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "atmospheric oxidizing capacity",
+          "ko": "대기 산화능(AOC)",
+          "def": "대기가 오염물질과 미량기체를 산화·제거하는 능력으로, 주로 OH·O3·NO3 등 산화제와 그 반응 속도의 합으로 표현된다.",
+          "why": "도시·농촌에서 AOC의 연직 구조와 계절 변화, 그리고 에어로졸 부하와의 높은 상관을 분석하는 중심 지표다."
+        },
+        {
+          "term": "hydroxyl radical",
+          "ko": "OH 라디칼",
+          "def": "대류권의 주된 산화제로, 주로 O3 광분해로 생긴 들뜬 산소 원자와 수증기의 반응, HONO·HCHO 광분해 등으로 생성되며 대부분의 VOC·CO·CH4를 산화시킨다.",
+          "why": "HONO·HCHO·O3 광분해별 OH 생성 기여를 고도별로 정량화하는 것이 연구의 핵심이다."
+        },
+        {
+          "term": "nitrous acid",
+          "ko": "아질산(HONO)",
+          "def": "대기 중 기체상 HNO2로, 아침에 광분해되어 OH와 NO를 생성하므로 도시 대기의 중요한 OH 공급원이다.",
+          "why": "도시 하층 산화를 주도하고 여름 약 2.4 km 고도 HONO 층이 최대 30.6% 기여하는 OH 생성 경로다."
+        }
+      ],
+      "discuss": [
+        "상층 약 2.4 km의 HONO 층은 현장 생성인지 지표로부터의 수송인지 어떻게 구분할 수 있으며, 알려진 HONO 생성원으로 설명 가능한가?",
+        "산화능과 에어로졸 부하의 높은 상관은 산화가 2차 에어로졸을 만든 결과인가, 공통 기상 조건에 따른 동시 변동인가?"
+      ],
+      "gap": "두 지점·6개월 관측에 한정되어, 겨울철을 포함한 연중 관측과 다른 지역에서 연직 OH 생성 구조가 재현되는지 확인이 필요하다."
     },
     "10.1016/j.atmosenv.2026.122568": {
       "rank": 5,
       "oneLiner": "다중 위성 자료를 4DEnVar 동화와 데이터 기반 오차 보정으로 융합해 황사를 추정하는 연구(초록 미제공)",
       "question": "제목상, 여러 위성 관측을 4차원 앙상블-변분 동화(4DEnVar)로 융합하고 데이터 기반 오차 보정을 더해 황사 모사를 개선하려는 연구로 보임",
       "dataMethod": "제목상 다중 위성 자료 + 4DEnVar 동화 + 데이터 기반(ML 추정) 오차 보정 결합으로 보임 (구체적 위성·모델은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "제목상 데이터 기반 오차 보정(data-driven error correction)으로 동화 결과의 계통 오차를 줄이는 역할로 보임",
       "benchmark": "동화 시스템 뒤에 ML 오차 보정을 붙이는 구조는 국내 황사·PM10 예보 개선에 그대로 응용 가능한 설계(원문에서 검증 방식 확인 필요)",
-      "tags": ["dust storm", "data assimilation", "4denvar", "satellite fusion", "error correction"],
-      "basis": "title"
+      "tags": [
+        "dust storm",
+        "data assimilation",
+        "4denvar",
+        "satellite fusion",
+        "error correction"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "4DEnVar",
+          "ko": "4차원 앙상블-변분 자료동화(4DEnVar)",
+          "def": "앙상블로 추정한 흐름 의존 배경오차 공분산을 사용해, 일정 시간 창 안의 관측을 변분법으로 동화하며 수반(adjoint) 모델 없이 4차원 분석을 얻는 기법이다.",
+          "why": "여러 위성 관측을 시간 창 안에서 융합해 황사 분포를 추정하는 중심 동화 기법으로 보임."
+        },
+        {
+          "term": "data assimilation",
+          "ko": "자료 동화",
+          "def": "관측값과 수치모델의 예측값을 각각의 오차 통계에 따라 최적으로 결합해 대기 상태나 배출량 같은 모델 입력을 추정하는 기법이다.",
+          "why": "다중 위성 자료와 황사 모델을 결합하고 데이터 기반 오차 보정을 덧붙이는 전체 틀로 보임."
+        }
+      ],
+      "discuss": [
+        "데이터 기반 오차 보정이 동화 전 모델 편향을 줄이는 것인지, 동화 후 분석장을 사후 보정하는 것인지에 따라 해석은 어떻게 달라지는가?",
+        "위성 AOD 같은 컬럼 관측만 쓸 경우 황사의 연직 분포 오차는 어떻게 제약할 수 있는가?"
+      ]
     },
     "10.1016/j.envpol.2026.129696": {
       "rank": 6,
       "oneLiner": "2012~2024년 다카 대기오염의 급격한 국면 전환을 베이지안 변화점 분석으로 찾은 연구(초록 미제공)",
       "question": "제목상, 다카(방글라데시)의 대기오염 시계열에서 급격한 국면 변화(regime shift)가 언제 일어났는지 찾으려는 연구로 보임",
       "dataMethod": "제목상 2012~2024년 관측 자료에 베이지안 변화점(change-point) 분석 적용으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 대상 오염물질·변화 시점을 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "정책 시행 전후 효과를 시계열 변화점으로 진단하는 방법은 국내 계절관리제 등 저감 정책 효과 평가에 응용 가능",
-      "tags": ["change-point", "bayesian", "dhaka", "air quality trends", "regime shift"],
-      "basis": "title"
+      "tags": [
+        "change-point",
+        "bayesian",
+        "dhaka",
+        "air quality trends",
+        "regime shift"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "change-point analysis",
+          "ko": "변화점 분석",
+          "def": "시계열의 평균·분산·추세 등 통계적 성질이 갑자기 바뀌는 시점을 찾아내는 분석 방법이다.",
+          "why": "다카 대기오염 시계열에서 급격한 국면 전환 시점을 찾는 핵심 방법으로 보임."
+        },
+        {
+          "term": "Bayesian inference",
+          "ko": "베이지안 추론",
+          "def": "사전분포와 자료의 가능도를 베이즈 정리로 결합해 모수의 사후분포를 얻는 통계 추론 방식으로, 추정 불확실성을 확률분포로 표현한다.",
+          "why": "변화점의 위치와 개수를 사후확률로 추정해 불확실성을 함께 제시하는 틀로 보임."
+        }
+      ],
+      "discuss": [
+        "탐지된 변화점이 실제 배출·정책 변화인지, 관측 장비 교체·관측소 이전 같은 자료 비균질성 때문인지 어떻게 구분할 수 있는가?",
+        "변화점과 정책 시행 시점이 일치한다는 것만으로 정책 효과를 주장할 수 있는가, 기상 보정은 어떻게 해야 하는가?"
+      ]
     },
     "10.1016/j.jhazmat.2026.144478": {
       "rank": 7,
       "oneLiner": "임신 중 초미세입자 노출과 미취학 아동 운동 발달 저하, 태반 대사체 매개를 탐색한 연구(초록 미제공)",
       "question": "제목상, 태아기 초미세입자(UFP) 노출이 미취학 아동의 운동 발달 이상과 관련되는지, 태반 대사체·대사 경로가 이를 매개하는지 보려는 연구로 보임",
       "dataMethod": "제목상 출생 코호트 기반 노출 평가와 태반 대사체 분석, 매개 분석으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 노출 평가 방법과 효과 크기를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "PM2.5 질량 기준이 아닌 입자 수(UFP) 기준 관리 필요성의 건강 근거로 참고 가능",
-      "tags": ["ultrafine particles", "prenatal exposure", "metabolomics", "child development", "mediation"],
-      "basis": "title"
+      "tags": [
+        "ultrafine particles",
+        "prenatal exposure",
+        "metabolomics",
+        "child development",
+        "mediation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "ultrafine particles",
+          "ko": "초미세입자(UFP)",
+          "def": "지름 100 nm 이하의 초미세입자로, 질량은 작지만 수농도가 매우 높고 폐 깊숙이 침착하며 일부는 혈류로 이동할 수 있다.",
+          "why": "태아기 UFP 노출이 미취학 아동의 운동 발달 이상과 관련되는지 보는 노출 변수로 보임."
+        },
+        {
+          "term": "mediation analysis",
+          "ko": "매개 분석",
+          "def": "노출이 결과에 미치는 총효과를 중간 변수(매개변수)를 거치는 간접효과와 그렇지 않은 직접효과로 분해하는 통계적 방법이다.",
+          "why": "태반 대사체·대사 경로가 UFP 노출과 운동 발달 사이를 매개하는지 검정하는 방법으로 보임."
+        },
+        {
+          "term": "metabolomics",
+          "ko": "대사체학",
+          "def": "생체 시료 속 저분자 대사물질 전체를 질량분석 등으로 포괄적으로 측정해 생리·병리 상태를 파악하는 오믹스 분야다.",
+          "why": "태반 대사체와 대사 경로를 측정해 매개 후보를 찾는 자료원으로 보임."
+        }
+      ],
+      "discuss": [
+        "UFP는 PM2.5·NO2 같은 교통 관련 오염물질과 상관이 높은데, 독립적인 UFP 효과를 어떻게 분리할 수 있는가?",
+        "수많은 대사체를 후보 매개변수로 탐색할 때 다중 비교와 인과 순서(노출→대사체→결과) 가정의 문제는 어떻게 다뤄야 하는가?"
+      ]
     },
     "10.5194/acp-26-17547-2026": {
       "rank": 8,
@@ -115,32 +319,119 @@
       "limitations": "근거는 토론(discussion) 단계 초록으로 최종본과 수치가 다를 수 있음",
       "aiMethod": "해당 없음",
       "benchmark": "라이다비·소산계수로 에어로졸 '노화'를 구분하는 지표 설계는 국내 라이다 네트워크의 장거리 수송 에어로졸 분류에 참고 가능",
-      "tags": ["stratospheric aerosol", "hunga tonga", "aeolus", "lidar", "sulfate"],
-      "basis": "web"
+      "tags": [
+        "stratospheric aerosol",
+        "hunga tonga",
+        "aeolus",
+        "lidar",
+        "sulfate"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "Aeolus",
+          "ko": "Aeolus 위성",
+          "def": "ESA가 2018~2023년 운용한 355 nm 자외선 도플러 바람 라이다 위성으로, 바람 프로파일과 함께 에어로졸·구름의 광학 특성도 산출했다.",
+          "why": "Hunga 성층권 황산염 플룸의 고도별 광학 특성과 분리·침강을 추적한 관측 플랫폼이다."
+        },
+        {
+          "term": "lidar ratio",
+          "ko": "라이다비",
+          "def": "에어로졸의 소산계수와 후방산란계수의 비(단위 sr)로, 입자 크기·조성·형상에 따라 달라져 에어로졸 유형 판별에 쓰인다.",
+          "why": "라이다비 100 sr 초과 값이 Hunga 황산염 패치의 광학 특성을 보여주는 지표다."
+        },
+        {
+          "term": "high spectral resolution lidar",
+          "ko": "고분광분해 라이다(HSRL)",
+          "def": "분자 산란과 입자 산란의 스펙트럼 폭 차이를 분리해, 가정 없이 소산계수와 후방산란계수를 독립적으로 구하는 라이다 기법이다.",
+          "why": "Aeolus의 HSRL 기능으로 소산계수(최대 350 Mm⁻¹)와 라이다비를 직접 산출한다."
+        }
+      ],
+      "discuss": [
+        "남북 두 갈래로 분리된 플룸의 고도 차이는 성층권 순환 수송 때문인가, 입자 크기 차이에 따른 침강 속도 차이 때문인가?",
+        "Hunga 같은 자연 황산염 주입 사례에서 얻은 분산·침강 정보가 성층권 에어로졸 주입(SAI) 시나리오 평가에 어떻게 쓰일 수 있는가?"
+      ]
     },
     "10.1016/j.atmosenv.2026.122566": {
       "rank": 9,
       "oneLiner": "남극해 원격 해양 에어로졸 속 아미노산의 분포를 다룬 연구(초록 미제공)",
       "question": "제목상, 남극해 상공 원격 해양 에어로졸의 아미노산 농도·조성과 기원을 밝히려는 연구로 보임",
       "dataMethod": "제목상 선상 에어로졸 시료 채취와 화학 분석으로 보임 (항해 경로·분석법은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "인위 영향이 거의 없는 배경 대기의 유기질소 기준값으로 활용 가능",
-      "tags": ["amino acids", "marine aerosol", "southern ocean", "organic nitrogen"],
-      "basis": "title"
+      "tags": [
+        "amino acids",
+        "marine aerosol",
+        "southern ocean",
+        "organic nitrogen"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "sea spray aerosol",
+          "ko": "해양 비말 에어로졸",
+          "def": "파도 쇄파와 기포 터짐으로 해수면에서 직접 방출되는 1차 에어로졸로, 해염과 함께 해양 표층의 유기물질을 포함한다.",
+          "why": "남극해 에어로졸 속 아미노산의 해양 기원을 따질 때 주요 후보 경로로 보임."
+        },
+        {
+          "term": "organic nitrogen",
+          "ko": "유기질소",
+          "def": "아미노산·아민·요소 등 탄소와 결합한 형태의 질소 화합물로, 대기 에어로졸과 강수 속 질소의 상당 부분을 차지할 수 있다.",
+          "why": "아미노산이 원격 해양 에어로졸 유기질소의 대표 성분으로 다뤄지는 것으로 보임."
+        }
+      ],
+      "discuss": [
+        "선상 시료에서 측정된 아미노산이 해양 기원인지, 선박 배출이나 장거리 수송의 영향인지 어떻게 구분할 수 있는가?",
+        "원격 해양 배경 에어로졸의 유기질소 정보는 인위 영향 지역의 질소 침적·에어로졸 기준선 설정에 어떻게 활용될 수 있는가?"
+      ]
     },
     "10.1016/j.atmosres.2026.109484": {
       "rank": 10,
       "oneLiner": "Himawari-8과 ERA5로 구름 특성을 함께 산출하는 물리 지도 이중 제약 학습 연구(초록 미제공)",
       "question": "제목상, 정지궤도 위성(Himawari-8)과 재분석(ERA5)을 결합해 여러 구름 특성을 동시에 산출하는 스케일 인지형 물리 지도 학습을 제안한 것으로 보임",
       "dataMethod": "제목상 Himawari-8 관측 + ERA5 입력, 물리 제약 두 가지를 손실함수에 넣은 딥러닝으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 성능 수치·검증 자료를 확인하지 못함",
       "aiMethod": "제목상 물리 지도(physics-guided) 이중 제약 학습, 스케일 인지형 구조",
       "benchmark": "GK-2A 위성 + 재분석으로 에어로졸·구름 변수를 산출할 때 물리 제약을 손실에 넣는 설계를 따라 해 볼 만함",
-      "tags": ["cloud retrieval", "himawari-8", "era5", "physics-guided ml", "deep learning"],
-      "basis": "title"
+      "tags": [
+        "cloud retrieval",
+        "himawari-8",
+        "era5",
+        "physics-guided ml",
+        "deep learning"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "physics-guided machine learning",
+          "ko": "물리 지도 머신러닝",
+          "def": "물리 법칙·보존 조건·물리 모델 출력을 입력, 구조, 손실함수 등에 반영해 데이터 기반 모델의 물리적 일관성과 일반화를 높이는 머신러닝 접근이다.",
+          "why": "두 가지 물리 제약을 학습에 넣어 여러 구름 특성을 동시에 일관되게 산출하는 접근으로 보임."
+        },
+        {
+          "term": "reanalysis",
+          "ko": "재분석 자료",
+          "def": "재분석은 고정된 최신 자료동화 체계와 예보모델로 과거 관측을 일관되게 재처리해 만든 장기 격자형 대기 상태 자료이며, ERA5가 대표적이다.",
+          "why": "ERA5 대기 상태 변수를 Himawari-8 관측과 함께 입력해 구름 특성 산출을 돕는 보조 자료로 보임."
+        },
+        {
+          "term": "Himawari-8",
+          "ko": "Himawari-8 정지궤도 위성",
+          "def": "일본 기상청의 정지궤도 기상위성으로, 16개 채널 AHI 센서로 동아시아·서태평양을 10분 간격(전구 영상)으로 관측한다.",
+          "why": "구름 특성 산출의 주 관측 입력으로 보임."
+        }
+      ],
+      "discuss": [
+        "ERA5를 입력으로 쓰면 산출된 구름 특성이 위성 관측보다 재분석 정보에 의존하게 될 위험은 없는가?",
+        "물리 제약을 손실함수에 넣는 방식이 제약을 만족하는 대신 정확도를 얼마나 희생하는지 어떻게 평가해야 하는가?"
+      ]
     },
     "10.5194/acp-26-17531-2026": {
       "rank": 11,
@@ -155,8 +446,33 @@
       "limitations": "야간·맑은 날 관측에 한정되며, 근거는 토론(discussion) 단계 초록",
       "aiMethod": "해당 없음",
       "benchmark": "장기 라이다 연직 자료로 기후 추세를 내는 사례로, 국내 라이다 장기 자료의 품질관리·추세 분석 설계에 참고 가능",
-      "tags": ["raman lidar", "relative humidity", "free troposphere", "climatology", "warming trend"],
-      "basis": "web"
+      "tags": [
+        "raman lidar",
+        "relative humidity",
+        "free troposphere",
+        "climatology",
+        "warming trend"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "Raman lidar",
+          "ko": "라만 라이다",
+          "def": "레이저 빛이 분자에 비탄성 산란될 때 생기는 라만 신호를 측정해 수증기 혼합비·온도 등의 연직 분포를 구하는 라이다 기법이다.",
+          "why": "RALMO 라만 라이다의 15년 야간 관측이 온도·상대습도 기후값과 추세 분석의 자료원이다."
+        },
+        {
+          "term": "free troposphere",
+          "ko": "자유대류권",
+          "def": "대기 경계층 위로 지표 마찰·일변화의 직접 영향을 덜 받는 대류권 부분으로, 장거리 수송과 대규모 순환의 영향을 주로 받는다.",
+          "why": "3~10 km 자유대류권이 10년당 약 1~3 K 온난화되면서도 상대습도는 거의 일정했다는 결과의 대상 고도다."
+        }
+      ],
+      "discuss": [
+        "야간·맑은 날만 표본으로 쓰는 관측에서 얻은 추세가 전체 날씨 조건의 기후 추세를 대표한다고 볼 수 있는가?",
+        "상대습도가 일정하게 유지된다는 결과는 온난화에 따른 수증기 증가(클라우지우스-클라페이롱 관계)와 어떻게 연결해 해석할 수 있는가?"
+      ],
+      "gap": "야간·맑은 날 관측 표본 편향이 추세에 주는 영향을 라디오존데·재분석과 비교해 정량화하는 작업이 필요하다."
     },
     "10.5194/amt-19-8253-2026": {
       "rank": 12,
@@ -170,116 +486,377 @@
       "limitations": "수평 균질성 가정이 성립하는 조건이 필요함",
       "aiMethod": "해당 없음",
       "benchmark": "도플러 라이다를 에어로졸 후방산란 관측에 함께 쓰려면 이 보정이 전제 — 국내 운영 중인 도플러 라이다의 정량 활용 절차로 참고",
-      "tags": ["doppler lidar", "calibration", "attenuated backscatter", "focus function"],
-      "basis": "web"
+      "tags": [
+        "doppler lidar",
+        "calibration",
+        "attenuated backscatter",
+        "focus function"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "coherent Doppler lidar",
+          "ko": "코히어런트 도플러 라이다",
+          "def": "후방산란광과 기준 레이저를 헤테로다인 검출해 도플러 주파수 변이로 시선 방향 풍속을 측정하는 라이다로, 경계층 바람·난류 관측에 쓰인다.",
+          "why": "같은 곳에 설치된 도플러 라이다 8대의 초점함수를 도출·비교하는 대상 장비다."
+        },
+        {
+          "term": "attenuated backscatter",
+          "ko": "감쇠 후방산란",
+          "def": "라이다가 받은 후방산란 신호를 거리 보정한 값으로, 관측 경로 중 소산에 의한 감쇠가 포함된 상태의 후방산란계수다.",
+          "why": "신호대잡음비를 감쇠 후방산란으로 변환하려면 망원경 초점함수가 필요하다는 것이 연구의 출발점이다."
+        }
+      ],
+      "discuss": [
+        "수평 균질성 가정이 깨지는 조건(도시 경계층, 연기 플룸 등)에서 초점함수 추정 오차는 어떻게 검출·배제할 수 있는가?",
+        "도플러 라이다의 감쇠 후방산란을 정량화하면 배출원 주변 에어로졸 플룸 감시에 어떻게 활용할 수 있는가?"
+      ],
+      "gap": "수평 균질성 가정에 의존하므로, 가정이 약해지는 복잡 지형·도시 환경에서 방법의 적용 한계를 평가할 필요가 있다."
     },
     "10.1016/j.atmosres.2026.109490": {
       "rank": 13,
       "oneLiner": "XGBoost로 강한 토네이도와 대형 우박 환경을 구분하는 새 지수를 만든 연구(초록 미제공)",
       "question": "제목상, 강한(significant) 토네이도 환경과 대형 우박 환경을 구분하는 환경 지수를 XGBoost로 도출하려는 연구로 보임",
       "dataMethod": "제목상 대류 환경 변수를 입력으로 XGBoost 분류 모델을 학습하고 이를 하나의 지수로 정리한 것으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 성능·자료 기간을 확인하지 못함",
       "aiMethod": "XGBoost(제목상), 예측 결과를 운영용 지수로 변환",
       "benchmark": "ML 모델 출력을 예보관이 쓰는 단일 지수로 바꾸는 방식은 고농도 오염 사례 판별 지수 개발에 응용할 만함",
-      "tags": ["xgboost", "tornado", "hail", "severe weather", "index"],
-      "basis": "title"
+      "tags": [
+        "xgboost",
+        "tornado",
+        "hail",
+        "severe weather",
+        "index"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "XGBoost",
+          "ko": "XGBoost",
+          "def": "그래디언트 부스팅 결정트리를 정규화·병렬화해 효율적으로 구현한 앙상블 학습 알고리즘으로, 표 형식 자료의 분류·회귀에 널리 쓰인다.",
+          "why": "대류 환경 변수로 강한 토네이도와 대형 우박 환경을 분류하는 모델로 보임."
+        },
+        {
+          "term": "significant tornado parameter",
+          "ko": "유의 토네이도 지수(STP)",
+          "def": "CAPE, 상승응결고도, 하층 폭풍상대 헬리시티, 연직 바람 시어 등을 곱해 강한 토네이도 발생 가능 환경을 나타내는 복합 지수다.",
+          "why": "XGBoost 기반 새 지수가 비교·개선하려는 기존 운영용 복합 지수로 보임."
+        }
+      ],
+      "discuss": [
+        "ML 기반 지수가 기존 STP보다 분류 성능이 높더라도, 예보관이 해석할 수 있는 물리적 의미를 유지하는지는 어떻게 확인해야 하는가?",
+        "토네이도와 우박 사례 보고 자료의 지역·인구 밀도 편향이 학습된 지수에 어떤 영향을 줄 수 있는가?"
+      ]
     },
     "arXiv:2612.10370": {
       "rank": 14,
       "oneLiner": "선형 잠재 임베딩과 부분 관측으로 입자 단위 에어로졸 집단을 생성하는 연구(초록 미확보)",
       "question": "제목상, 선형 잠재 임베딩과 일부 관측만으로 입자 분해(particle-resolved) 에어로졸 집단을 재구성·생성하려는 연구로 보임",
       "dataMethod": "제목상 입자 분해 모델 자료의 선형 잠재 표현 + 부분 관측 조건부 생성으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "제목상 선형 잠재 임베딩 기반 생성 모델",
       "benchmark": "제한된 측정(크기분포 등)으로 혼합상태 전체를 복원하는 문제 설정은 국내 관측 자료 활용에 참고 가능",
-      "tags": ["aerosol mixing state", "particle-resolved", "latent embedding", "generative model"],
-      "basis": "title"
+      "tags": [
+        "aerosol mixing state",
+        "particle-resolved",
+        "latent embedding",
+        "generative model"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "aerosol mixing state",
+          "ko": "에어로졸 혼합상태",
+          "def": "에어로졸 입자 집단 안에서 화학 성분이 입자별로 어떻게 분포하는지(내부·외부 혼합 등)를 나타내는 특성으로, 흡습성·CCN 활성·광학 특성을 좌우한다.",
+          "why": "선형 잠재 임베딩으로 입자 집단의 혼합상태를 압축·재생성하는 것이 목표로 보임."
+        },
+        {
+          "term": "particle-resolved aerosol model",
+          "ko": "입자 분해 에어로졸 모델",
+          "def": "PartMC-MOSAIC처럼 수많은 개별 입자의 크기와 조성을 확률적으로 추적해 혼합상태를 직접 모의하는 고비용 에어로졸 모델이다.",
+          "why": "학습용 입자 집단 자료를 제공하고, 생성 결과를 비교하는 기준으로 보임."
+        }
+      ],
+      "discuss": [
+        "부분 관측(예: 크기분포만)으로 입자별 조성을 생성할 때, 관측이 제약하지 못하는 정보는 어디까지 모델 사전정보에 의존하게 되는가?",
+        "선형 잠재 임베딩은 비선형 오토인코더에 비해 해석성과 표현력 사이에서 어떤 장단점을 가질까?"
+      ]
     },
     "arXiv:2612.11187": {
       "rank": 15,
       "oneLiner": "LLM으로 AI 기상모델의 가중치를 물리 지도 방식으로 편집해 역학 불일치를 고치는 연구(초록 미확보)",
       "question": "제목상, AI 기상모델의 역학적 불일치를 LLM을 이용한 기계적(mechanistic) 가중치 편집으로 해결하려는 연구로 보임",
       "dataMethod": "제목상 사전학습된 AI 기상모델에 물리 지도 가중치 편집 적용",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "제목상 LLM 기반 기계적 해석·가중치 편집",
       "benchmark": "재학습 없이 모델 내부를 수정해 물리 일관성을 높이는 아이디어로, 원문 확인 후 대기질 AI 모델 진단에 응용 여부 검토",
-      "tags": ["ai weather model", "llm", "mechanistic interpretability", "model editing"],
-      "basis": "title"
+      "tags": [
+        "ai weather model",
+        "llm",
+        "mechanistic interpretability",
+        "model editing"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "mechanistic interpretability",
+          "ko": "기계적 해석 가능성",
+          "def": "신경망 내부의 가중치·뉴런·회로가 어떤 계산을 수행하는지 역공학으로 밝혀 모델 동작을 설명하려는 연구 분야다.",
+          "why": "AI 기상모델 내부에서 역학 불일치를 일으키는 부분을 찾아 가중치를 편집하는 근거로 보임."
+        },
+        {
+          "term": "large language model",
+          "ko": "대규모 언어모델(LLM)",
+          "def": "대규모 텍스트로 사전학습된 트랜스포머 기반 언어 모델로, 자연어 이해·생성과 도구 호출 등 다양한 작업을 수행한다.",
+          "why": "가중치 편집 대상 탐색이나 편집 방안 생성을 돕는 도구로 쓰인 것으로 보임."
+        }
+      ],
+      "discuss": [
+        "가중치 편집으로 특정 역학 불일치를 고칠 때 다른 변수·기간의 예측 성능이 나빠지는 부작용은 어떻게 점검해야 하는가?",
+        "LLM이 제안한 편집이 물리적으로 타당한지 판단하는 책임은 누구에게 있으며, 어떤 검증 절차가 필요한가?"
+      ]
     },
     "arXiv:2612.08463": {
       "rank": 16,
       "oneLiner": "재분석으로 학습한 딥러닝 기상모델이 아쿠아플래닛 OOD 시험에서 전이 가능한 역학을 보였다는 연구(초록 미확보)",
       "question": "제목상, 재분석 자료로 학습한 딥러닝 기상예측 모델이 학습 분포 밖(아쿠아플래닛) 조건에서도 역학을 재현하는지 시험한 연구로 보임",
       "dataMethod": "제목상 재분석 학습 모델을 아쿠아플래닛 설정에 적용한 분포 밖(OOD) 시험",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "제목상 딥러닝 기상예측(DLWP) 모델의 OOD 일반화 검증",
       "benchmark": "AI 모델이 '물리를 배웠는지'를 이상화 실험으로 검증하는 설계는 대기질 AI 모델 검증에도 응용 가능",
-      "tags": ["dlwp", "out-of-distribution", "aquaplanet", "generalization"],
-      "basis": "title"
+      "tags": [
+        "dlwp",
+        "out-of-distribution",
+        "aquaplanet",
+        "generalization"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "aquaplanet",
+          "ko": "아쿠아플래닛",
+          "def": "지표 전체를 바다로 단순화한 이상화 행성 설정으로, 지형·육지 효과를 제거해 대기 역학의 기본 거동을 시험하는 데 쓰인다.",
+          "why": "재분석으로 학습한 모델의 역학 전이 가능성을 시험하는 분포 밖 조건으로 보임."
+        },
+        {
+          "term": "out-of-distribution generalization",
+          "ko": "분포 밖(OOD) 일반화",
+          "def": "학습 자료의 분포와 다른 조건(새 지역·기후·센서 등)의 입력에서도 모델이 성능을 유지하는 능력으로, 보류(held-out) 자료로 평가한다.",
+          "why": "아쿠아플래닛 시험 결과를 학습 분포 밖 일반화의 증거로 해석하는 틀로 보임."
+        },
+        {
+          "term": "reanalysis",
+          "ko": "재분석 자료",
+          "def": "재분석은 고정된 최신 자료동화 체계와 예보모델로 과거 관측을 일관되게 재처리해 만든 장기 격자형 대기 상태 자료이며, ERA5가 대표적이다.",
+          "why": "딥러닝 기상모델의 학습 자료로 보임."
+        }
+      ],
+      "discuss": [
+        "아쿠아플래닛에서 역학을 재현했다는 것이 기후 변화 같은 다른 종류의 분포 밖 조건에서도 일반화된다는 근거가 될 수 있는가?",
+        "'전이 가능한 역학'을 판단하는 기준(파동 구조, 에너지 스펙트럼 등)은 무엇이어야 하는가?"
+      ]
     },
     "arXiv:2612.09432": {
       "rank": 17,
       "oneLiner": "학습 분포 밖 '회색 백조' 극한 사례로 AI 모델을 테스트 시점에 조향하는 연구(초록 미확보)",
       "question": "제목상, 학습 자료에 드문 극한(gray-swan) 사례를 AI 모델이 예측하도록 추론 단계에서 조향하는 방법을 제안한 것으로 보임",
       "dataMethod": "제목상 테스트 시점(test-time) 조향 기법",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "제목상 테스트 시점 조향(test-time steering)",
       "benchmark": "드문 고농도 오염 사례 예측에서 AI 모델의 과소예측 문제를 다루는 참고 사례가 될 수 있음",
-      "tags": ["extremes", "gray swan", "test-time steering", "ai weather model"],
-      "basis": "title"
+      "tags": [
+        "extremes",
+        "gray swan",
+        "test-time steering",
+        "ai weather model"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "gray swan event",
+          "ko": "회색 백조 사건",
+          "def": "학습 자료나 관측 기록에는 거의 없지만 물리적으로는 가능한 극한 사건으로, 발생 가능성을 어느 정도 예견할 수 있다는 점에서 '검은 백조'와 구별된다.",
+          "why": "AI 모델이 학습 자료에 드문 극한을 예측하도록 추론 단계에서 조향하려는 대상으로 보임."
+        },
+        {
+          "term": "out-of-distribution generalization",
+          "ko": "분포 밖(OOD) 일반화",
+          "def": "학습 자료의 분포와 다른 조건(새 지역·기후·센서 등)의 입력에서도 모델이 성능을 유지하는 능력으로, 보류(held-out) 자료로 평가한다.",
+          "why": "재학습 없이 테스트 시점 조향으로 분포 밖 극한에 대응하려는 문제 설정으로 보임."
+        }
+      ],
+      "discuss": [
+        "테스트 시점 조향이 실제 극한을 '예측'하는 것인지, 극한처럼 보이는 출력을 '유도'하는 것인지 어떻게 구분해 평가할 수 있는가?",
+        "고농도 대기오염 사례처럼 드문 극한을 AI 예보가 과소예측하는 문제에 이 접근을 적용할 수 있을까?"
+      ]
     },
     "arXiv:2612.08729": {
       "rank": 18,
       "oneLiner": "랜덤포레스트로 사하라 이남 아프리카 수평면 일사량(GHI) 편향을 보정·검증한 연구(초록 미확보)",
       "question": "제목상, 위성·모델 기반 수평면 전일사량(GHI)의 편향을 랜덤포레스트로 보정하고 지역별 성능을 검증한 연구로 보임",
       "dataMethod": "제목상 사하라 이남 아프리카 지상 관측 대비 랜덤포레스트 편향 보정",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "랜덤포레스트(제목상) 편향 보정",
       "benchmark": "관측망이 성긴 지역에서 지점 간 교차검증으로 보정 모델의 공간 전이성을 평가하는 설계를 참고할 만함",
-      "tags": ["random forest", "bias correction", "solar radiation", "africa"],
-      "basis": "title"
+      "tags": [
+        "random forest",
+        "bias correction",
+        "solar radiation",
+        "africa"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "global horizontal irradiance",
+          "ko": "수평면 전일사량(GHI)",
+          "def": "수평면에 입사하는 직달 일사와 산란 일사를 합한 전체 태양 복사량으로, 태양광 발전량 평가의 기본 변수다.",
+          "why": "사하라 이남 아프리카에서 위성·모델 기반 GHI의 편향을 보정하는 대상 변수로 보임."
+        },
+        {
+          "term": "random forest",
+          "ko": "랜덤 포레스트",
+          "def": "부트스트랩 표본과 무작위 변수 선택으로 만든 여러 결정트리의 예측을 평균·투표로 결합하는 앙상블 학습 알고리즘이다.",
+          "why": "지상 관측 대비 GHI 편향을 보정하는 ML 모델로 보임."
+        },
+        {
+          "term": "bias correction",
+          "ko": "편향 보정",
+          "def": "모델·위성 산출값이 관측 대비 보이는 계통 오차를 통계적·기계학습 방법으로 추정해 제거하는 후처리 과정이다.",
+          "why": "연구의 핵심 과제로 보임."
+        }
+      ],
+      "discuss": [
+        "지상 관측소가 드문 지역에서 랜덤 포레스트 보정이 관측소 밖으로 얼마나 잘 일반화되는지 어떻게 검증해야 하는가?",
+        "에어로졸(사하라 먼지, 바이오매스 연소)이 GHI 편향의 주요 원인이라면, 에어로졸 정보를 입력으로 넣는 것이 어떤 개선을 가져올까?"
+      ]
     },
     "arXiv:2612.11637": {
       "rank": 19,
       "oneLiner": "1년 안에 처음부터 만든 미분 가능한 물리 기반 계절예측 지구시스템 모델(초록 미확보)",
       "question": "제목상, 미분 가능한(differentiable) 물리 기반 계절예측 지구시스템 모델을 단기간에 새로 구축한 경험을 보고한 것으로 보임",
       "dataMethod": "제목상 미분 가능 프로그래밍 기반 물리 모델 개발",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "제목상 미분 가능 물리 모델(기울기 기반 보정·학습과 결합 가능)",
       "benchmark": "미분 가능 모델은 매개변수 보정·자료동화에 바로 쓰일 수 있어, 대기화학 모듈의 미분 가능 구현 가능성을 검토할 근거",
-      "tags": ["differentiable model", "seasonal forecast", "earth system model"],
-      "basis": "title"
+      "tags": [
+        "differentiable model",
+        "seasonal forecast",
+        "earth system model"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "differentiable programming",
+          "ko": "미분 가능 프로그래밍",
+          "def": "프로그램 전체를 자동미분이 가능하게 작성해, 모델 출력의 입력·모수에 대한 기울기를 계산하고 기울기 기반 최적화·학습에 활용하는 방식이다.",
+          "why": "계절예측 지구시스템 모델을 미분 가능하게 구축해 보정·학습과 결합할 수 있게 한 것으로 보임."
+        },
+        {
+          "term": "seasonal forecasting",
+          "ko": "계절 예측",
+          "def": "해양·지면·해빙 등 느린 구성요소의 기억을 이용해 수 주~수 개월 앞의 기후 상태를 확률적으로 예측하는 것이다.",
+          "why": "새로 구축한 지구시스템 모델의 목표 응용으로 보임."
+        }
+      ],
+      "discuss": [
+        "미분 가능한 물리 모델로 모수를 자동 보정할 때, 관측에 과적합되어 물리적 의미가 없는 모수 조합이 나올 위험은 어떻게 막을 수 있는가?",
+        "1년 안에 새 모델을 구축하는 접근은 기존 수십 년간 검증된 모델과 비교해 어떤 검증 부담을 지게 되는가?"
+      ]
     },
     "arXiv:2612.11057": {
       "rank": 20,
       "oneLiner": "두 정지궤도 위성으로 3차원 구름 특성을 조건부 확산모델로 산출하는 DaYu-3DCloudRet(초록 미확보)",
       "question": "제목상, 두 정지궤도 위성 관측으로 3차원 구름 구조를 산출하는 조건부 확산모델을 제안한 것으로 보임",
       "dataMethod": "제목상 이중 정지궤도 위성 입력 + 조건부 확산모델",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "조건부 확산모델(제목상)",
       "benchmark": "2차원 위성 관측에서 연직 구조를 생성하는 접근은 에어로졸 연직 분포 추정에도 응용 가능",
-      "tags": ["diffusion model", "3d cloud", "geostationary satellite", "retrieval"],
-      "basis": "title"
+      "tags": [
+        "diffusion model",
+        "3d cloud",
+        "geostationary satellite",
+        "retrieval"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "diffusion model",
+          "ko": "확산모델",
+          "def": "데이터에 점진적으로 잡음을 더하는 과정을 거꾸로 되돌리도록 학습해, 잡음에서 시작해 표본을 생성하는 생성모델이다.",
+          "why": "두 정지궤도 위성 관측을 조건으로 3차원 구름 구조를 생성·산출하는 방법으로 보임."
+        },
+        {
+          "term": "geostationary satellite",
+          "ko": "정지궤도 위성",
+          "def": "적도 상공 약 35,786 km에서 지구 자전과 같은 주기로 돌아 같은 지역을 고빈도로 연속 관측하는 위성이다.",
+          "why": "서로 다른 위치의 두 정지궤도 위성 시야를 결합해 구름 연직 정보를 얻는 입력 자료로 보임."
+        }
+      ],
+      "discuss": [
+        "수동 영상 관측에서 3차원 구름 구조를 생성할 때, 관측이 거의 제약하지 못하는 구름 내부 구조는 어떻게 검증해야 하는가?",
+        "확산모델의 표본 다양성을 산출 불확실성으로 해석하는 것이 통계적으로 타당한가?"
+      ]
     },
     "arXiv:2612.08761": {
       "rank": 21,
       "oneLiner": "성층권 고체 에어로졸 주입 감시용 태양 엄폐 전용 위성 설계(초록 미확보)",
       "question": "제목상, 성층권 고체 에어로졸 주입(지구공학)을 감시하기 위한 태양 엄폐(solar occultation) 전용 위성을 설계한 연구로 보임",
       "dataMethod": "제목상 위성 관측 시스템 설계",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록을 확보하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "성층권 에어로졸 감시 요구사항 정리 사례로 참고",
-      "tags": ["stratospheric aerosol injection", "solar occultation", "satellite design", "geoengineering"],
-      "basis": "title"
+      "tags": [
+        "stratospheric aerosol injection",
+        "solar occultation",
+        "satellite design",
+        "geoengineering"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "solar occultation",
+          "ko": "태양 엄폐 관측",
+          "def": "위성이 지구 대기 가장자리 너머로 뜨고 지는 태양을 바라보며 대기 통과 전후의 빛 감쇠를 측정해 기체·에어로졸 연직 분포를 구하는 관측 방식이다.",
+          "why": "성층권 에어로졸 감시를 위한 전용 위성 관측 방식으로 보임."
+        },
+        {
+          "term": "stratospheric aerosol injection",
+          "ko": "성층권 에어로졸 주입(SAI)",
+          "def": "성층권에 황산염 전구물질이나 고체 입자를 주입해 햇빛 반사를 늘림으로써 지표를 냉각시키려는 태양복사 조절(지구공학) 방안이다.",
+          "why": "고체 입자를 쓰는 SAI를 감시 대상으로 하는 것으로 보임."
+        }
+      ],
+      "discuss": [
+        "태양 엄폐 관측은 하루 관측 횟수와 공간 범위가 제한적인데, 주입 플룸의 빠른 확산을 감시하기에 충분할까?",
+        "SAI 감시 체계를 실제 배치 이전에 구축하는 것은 과학적 기준선 확보와 기술 정당화 중 어느 쪽에 더 가깝다고 볼 수 있는가?"
+      ]
     }
   }
 }

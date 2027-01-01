@@ -15,12 +15,38 @@
       "oneLiner": "습도 활성·암모니아 증폭형 불균일 반응으로 겨울철 HONO 수지의 빈틈을 메우려는 연구(초록 미확보)",
       "question": "제목상 겨울철 관측 HONO 농도를 기존 생성 경로로 설명하지 못하는 '누락 생성원' 문제를, 습도에 따라 활성화되고 암모니아가 증폭하는 불균일(heterogeneous) 생성 경로로 해소하려는 것으로 보임",
       "dataMethod": "제목상 겨울철 관측과 HONO 수지(budget) 분석에 불균일 생성 메커니즘(습도·NH3 의존)을 결합한 것으로 보임. 구체 자료·모델은 원문 확인 필요",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "HONO는 OH 라디칼의 주요 공급원이라 겨울 연무(haze) 시 2차 에어로졸 생성 속도를 좌우함. 암모니아가 HONO 생성을 키운다면 농축산·SCR 암모니아 슬립(ammonia slip) 저감이 산화능 억제로 이어지는 간접 효과가 있으므로, 원문에서 NH3 농도·상대습도별 생성 계수와 수지 기여율을 확인해 국내 겨울 고농도 사례 분석과 암모니아 관리 효과 평가에 활용할 것",
-      "tags": ["hono", "heterogeneous chemistry", "ammonia", "winter haze", "atmospheric oxidation"],
-      "basis": "title"
+      "tags": [
+        "hono",
+        "heterogeneous chemistry",
+        "ammonia",
+        "winter haze",
+        "atmospheric oxidation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "nitrous acid",
+          "ko": "아질산(HONO)",
+          "def": "HONO는 광분해로 OH 라디칼과 NO를 만들어 특히 이른 아침·겨울철 대기 산화력의 주요 원천이 된다. 기상 반응 외에 표면에서의 NO2 불균일 반응, 토양 배출 등 여러 생성원이 제시돼 왔다.",
+          "why": "겨울철 관측 HONO를 기존 경로로 설명하지 못하는 수지 불일치를 해소하는 것이 연구 대상인 것으로 보임"
+        },
+        {
+          "term": "heterogeneous reaction",
+          "ko": "불균일 반응",
+          "def": "기체와 입자·지표면처럼 서로 다른 상의 경계에서 일어나는 반응이다. 표면적, 표면 수분(습도), 표면 조성에 따라 속도가 크게 달라지며 흔히 흡수 계수(uptake coefficient)로 모수화한다.",
+          "why": "습도로 활성화되고 암모니아로 증폭되는 표면 반응이 누락된 HONO 생성원으로 제시된 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "관측과 모델의 HONO 수지 차이를 새 생성 경로로 메울 때, 측정 간섭(예: 다른 질소 화합물의 간섭)이나 수직 혼합 가정 같은 대안 설명을 어떻게 배제할 수 있을까?",
+        "암모니아가 HONO 생성을 증폭한다면, 농업 NH3 저감이나 SCR 공정의 암모니아 슬립 관리가 겨울철 산화력·2차 오염에 어떤 간접 효과를 가질까?"
+      ]
     },
     "10.5194/acp-26-18143-2026": {
       "rank": 2,
@@ -35,20 +61,77 @@
       "limitations": "단일 지점 1년 자료 기반이며 초록에 한계 언급은 없음. 근거는 EGUsphere 토론(discussion) 단계 초록으로, 최종 게재본과 수치가 다를 수 있음",
       "aiMethod": "해당 없음",
       "benchmark": "요일별 농도 차이를 곧바로 배출(교통·산업 가동) 효과로 해석하면 종관 기상 교란이 섞일 수 있음을 보여 줌. 배출 저감 정책·주말 효과를 평가할 때 수송 상태(정체/환기)를 층화하거나 3~10일 성분을 분리한 뒤 비교하는 설계를 국내 BC·PM2.5 자료에 적용해 볼 만함",
-      "tags": ["black carbon", "synoptic meteorology", "weekly cycle", "boundary layer", "eastern china"],
-      "basis": "web"
+      "tags": [
+        "black carbon",
+        "synoptic meteorology",
+        "weekly cycle",
+        "boundary layer",
+        "eastern china"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "black carbon",
+          "ko": "블랙카본(BC)",
+          "def": "불완전 연소로 생기는 그을음 성분으로 가시광 전 파장을 강하게 흡수하는 탄소 입자다. 화학적으로 안정해 대기 중 변화가 적어 연소 배출과 수송의 추적자로도 쓰인다.",
+          "why": "지역배경 지점의 시간별 BC 농도 변동을 종관 수송·환기 상태로 설명하는 분석 대상"
+        },
+        {
+          "term": "backward trajectory",
+          "ko": "역궤적 분석",
+          "def": "기상장을 이용해 관측 지점의 공기괴를 시간을 거슬러 추적해 과거 이동 경로를 구하는 방법이다. HYSPLIT 등이 널리 쓰이며, 기상 자료 해상도와 난류 확산 무시에 따른 불확도가 있다.",
+          "why": "BC 변동을 지역·완속 흐름과 북동·해안 흐름 같은 수송 상태로 분류하는 데 쓰임"
+        },
+        {
+          "term": "spectral analysis",
+          "ko": "시간-주파수 분석",
+          "def": "시계열을 주파수 성분으로 분해해 어떤 주기의 변동이 언제 강한지 보는 방법으로, 웨이블릿 변환이 대표적이다. 정상성이 없는 신호에서 간헐적 주기 성분을 찾는 데 적합하다.",
+          "why": "BC의 1주 부근 변동이 지속적 주간 주기가 아니라 간헐적으로 나타남을 보이는 데 쓰임"
+        }
+      ],
+      "discuss": [
+        "오염물질의 '주간(weekly) 주기'를 배출 요일 효과로 해석해 온 기존 연구들이, 종관 축적·환기의 반복으로 생긴 신호를 혼동했을 가능성은 얼마나 될까?",
+        "기상에 따른 BC 변동이 크다면, 배출 저감 정책의 효과를 평가할 때 기상 영향을 어떤 방법으로 분리해야 할까?"
+      ],
+      "gap": "단일 지점 1년 자료에 기반하므로, 여러 지점·여러 해로 확장해 수송 상태와 BC 다일 변동의 관계가 일관되게 나타나는지 확인할 필요가 있음."
     },
     "10.1038/s41612-026-01631-1": {
       "rank": 3,
       "oneLiner": "베이징 대도시권 여름 대류권 오존 극값에 성층권-대류권 교환이 미치는 영향(초록 미확보)",
       "question": "제목상 베이징 대도시권의 여름철 오존 고농도 극값이 광화학 생성뿐 아니라 성층권-대류권 교환(STE)에 의해 조절되는지 밝히려는 것으로 보임",
       "dataMethod": "제목상 오존 관측과 STE 진단(모델·재분석 등)을 결합한 분석으로 보임. 구체 방법은 원문 확인 필요",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "오존 저감 대책(NOx·VOC 감축)의 효과를 평가할 때 성층권 유입 같은 비통제 배경 기여를 분리하지 않으면 감축 효과가 과소·과대 평가될 수 있음. 원문에서 STE 기여율과 극값 사례 판별 기준을 확인해 국내 여름 오존 고농도 사례의 배경 기여 분리에 참고할 것",
-      "tags": ["ozone", "stratosphere-troposphere exchange", "ozone extremes", "beijing", "summer"],
-      "basis": "title"
+      "tags": [
+        "ozone",
+        "stratosphere-troposphere exchange",
+        "ozone extremes",
+        "beijing",
+        "summer"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "stratosphere-troposphere exchange",
+          "ko": "성층권-대류권 교환(STE)",
+          "def": "대류권계면을 가로질러 공기와 화학성분이 오가는 과정으로, 권계면 접힘·절리저기압 등에서 오존이 풍부한 성층권 공기가 대류권으로 유입된다. 대류권 오존의 자연적 배경 원천 중 하나다.",
+          "why": "베이징 여름철 오존 극값에 광화학 생성 외에 성층권 유입이 기여하는지가 핵심 질문인 것으로 보임"
+        },
+        {
+          "term": "tropospheric ozone",
+          "ko": "대류권 오존",
+          "def": "대류권 오존은 주로 NOx와 VOC가 햇빛 아래 광화학 반응해 생성되는 2차 오염물질이며, 성층권 유입도 일부 기여한다. 지표 농도는 생성·수송·침적의 균형으로 결정된다.",
+          "why": "여름철 고농도 극값의 원인을 광화학 생성과 STE로 구분하는 것이 연구 대상인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "지표 오존 극값에서 성층권 기여를 정량화할 때, 성층권 기원 추적자나 모델 태그 방식에 따라 결과가 얼마나 달라질 수 있을까?",
+        "오존 극값의 일부가 성층권 유입 때문이라면, NOx·VOC 저감 효과를 평가하거나 규제 초과일을 판정할 때 이를 어떻게 반영해야 할까?"
+      ]
     },
     "10.5194/amt-19-8519-2026": {
       "rank": 4,
@@ -63,68 +146,228 @@
       "limitations": "초록에 명시된 한계는 없음. 근거는 EGUsphere 토론 단계 초록이며, 공개 심사 의견에서 국지 배출원·섬 지형 효과와의 구분, 약한 강수 관측 한계 등이 지적됨",
       "aiMethod": "해당 없음",
       "benchmark": "배출원 표지(급증 탐지+역궤적)로 '자연 실험' 사례를 골라 기상 교란을 줄이는 설계는, 항만·선박 배출 규제(저황유·스크러버) 전후의 지상 관측 비교나 특정 굴뚝 플룸 영향 사례 선별에 그대로 응용 가능함",
-      "tags": ["ship emissions", "aerosol-cloud interactions", "ccn", "back trajectory", "arm"],
-      "basis": "web"
+      "tags": [
+        "ship emissions",
+        "aerosol-cloud interactions",
+        "ccn",
+        "back trajectory",
+        "arm"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "aerosol-cloud interaction",
+          "ko": "에어로졸-구름 상호작용",
+          "def": "에어로졸이 구름응결핵으로 작용해 구름 방울 수·크기를 바꾸고(트우미 효과), 이어 강수 효율·구름 수명·운량이 달라지는 과정을 통칭한다. 기상 변동과 얽혀 있어 인과 귀속이 어렵다.",
+          "why": "선박 배출 플룸이 층적운의 운량·액체수경로·강수 시점을 바꾸는 사례로 에어로졸 효과를 귀속하려는 연구 대상"
+        },
+        {
+          "term": "cloud condensation nuclei",
+          "ko": "구름응결핵(CCN)",
+          "def": "주어진 과포화도에서 구름 방울로 활성화될 수 있는 입자로, 크기와 흡습성에 따라 활성화 여부가 정해진다. CCN 계수기로 특정 과포화도에서의 수농도(NCCN)를 측정한다.",
+          "why": "NCCN의 국지적 급증이 선박 영향 사례를 탐지하는 1차 신호로 쓰임"
+        },
+        {
+          "term": "ship track",
+          "ko": "선박 항적운",
+          "def": "선박 배기 입자가 해양 층적운에 유입돼 구름 방울이 작고 많아지면서 위성에서 밝은 선으로 보이는 현상이다. 에어로졸 효과를 관찰할 수 있는 자연 실험 사례로 활용된다.",
+          "why": "ARM 지상 관측과 역궤적을 결합해 선박 배출 영향 사례를 체계적으로 찾는 방법론의 기반 개념"
+        }
+      ],
+      "discuss": [
+        "역궤적이 선박 항로와 교차했다는 것만으로 NCCN 급증을 선박 배출로 귀속할 때, 섬 지형이나 국지 배출원 같은 대안 설명은 어떻게 배제할 수 있을까?",
+        "IMO 연료 황 함량 규제처럼 선박 배출이 줄면 이런 '자연 실험' 신호가 약해지는데, 이는 해운 배출 저감의 기후 측면 평가에 어떤 함의를 가질까?"
+      ],
+      "gap": "공개 심사에서 국지 배출원·섬 지형 효과와의 구분과 약한 강수 관측의 한계가 지적돼, 사례 선별 기준의 견고성 검증과 다른 관측지(MAGIC 등) 적용 확대가 후속 과제로 남음."
     },
     "10.1016/j.atmosres.2026.109516": {
       "rank": 5,
       "oneLiner": "동남아 생물성 연소 에어로졸이 복사 에너지 재분배·강수·기후 모드에 주는 영향(초록 미확보)",
       "question": "제목상 동남아시아 생물성 연소(biomass burning) 에어로졸이 복사 에너지 분배를 바꾸고 강수 반응과 기후 모드(climate mode)를 조절하는 과정을 밝히려는 것으로 보임",
       "dataMethod": "제목상 기후·에어로졸 모델 실험 또는 관측-모델 결합 분석으로 보임. 구체 방법은 원문 확인 필요",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "해당 없음",
       "benchmark": "봄철 동남아 연소 에어로졸은 동아시아로 장거리 수송되므로, 원문에서 복사 강제력 크기와 강수·순환 반응의 계절·지역 범위를 확인해 국내 봄철 배경 농도·기상 영향 해석에 참고할 것",
-      "tags": ["biomass burning", "aerosol radiative effects", "precipitation", "southeast asia", "climate modes"],
-      "basis": "title"
+      "tags": [
+        "biomass burning",
+        "aerosol radiative effects",
+        "precipitation",
+        "southeast asia",
+        "climate modes"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "biomass burning aerosol",
+          "ko": "생물성 연소 에어로졸",
+          "def": "산불·농업 잔재물 소각 등 식물체 연소로 배출되는 입자로, 유기탄소와 블랙카본 비중이 높다. 빛을 산란·흡수해 복사 수지를 바꾸고 구름응결핵으로 작용해 구름·강수에 영향을 준다.",
+          "why": "동남아시아 생물성 연소 에어로졸이 복사 에너지 분배와 강수를 바꾸는 주체로 다뤄진 것으로 보임"
+        },
+        {
+          "term": "aerosol-radiation interaction",
+          "ko": "에어로졸-복사 상호작용",
+          "def": "에어로졸이 태양·지구 복사를 직접 산란·흡수하는 효과와, 흡수로 대기층이 가열돼 안정도·구름이 달라지는 반직접 효과를 말한다. 지표는 냉각되고 대기층은 가열되는 식의 에너지 재분배가 생긴다.",
+          "why": "지표와 대기 사이 복사 에너지 재분배가 강수 반응으로 이어지는 경로가 분석된 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "흡수성 에어로졸에 의한 대기 가열과 지표 냉각이 강수를 줄이는지 늘리는지는 모델 구름 모수화에 민감할 텐데, 결론의 모델 의존성을 어떻게 점검할 수 있을까?",
+        "엘니뇨 같은 기후 모드와 에어로졸 효과가 서로 얽혀 있을 때, 인과 방향(기후 모드→화재→에어로졸 vs 에어로졸→기후 모드)을 어떻게 구분할까?"
+      ]
     },
     "10.1016/j.jclepro.2026.150132": {
       "rank": 6,
       "oneLiner": "기계학습과 대사체학을 결합해 약용식물 삽주(Atractylodes)의 서식 적합성과 품질을 해석(초록 미확보)",
       "question": "제목상 기계학습 모델로 약용식물 Atractylodes의 서식 적합지를 예측하고, 대사체(metabolomics) 분석으로 산지별 품질 차이를 연결하려는 것으로 보임",
       "dataMethod": "제목상 종 분포 예측용 기계학습 모델과 대사체 분석을 통합한 것으로 보임. 구체 모델·변수는 원문 확인 필요",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "제목상 기계학습 기반 서식 적합성 모델(종 분포 모델 계열로 보임)",
       "benchmark": "환경 변수→공간 적합도 예측 모델과 별도 측정 지표(대사체)를 연결하는 구조는, 기상·배출 변수로 고농도 취약 지역을 예측하고 측정 성분 자료로 검증하는 대기질 공간 모델 설계에 참고할 수 있음. 원문에서 변수 선택·검증 방식을 확인할 것",
-      "tags": ["machine learning", "habitat suitability", "metabolomics", "species distribution", "medicinal plants"],
-      "basis": "title"
+      "tags": [
+        "machine learning",
+        "habitat suitability",
+        "metabolomics",
+        "species distribution",
+        "medicinal plants"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "species distribution model",
+          "ko": "종 분포 모델(SDM)",
+          "def": "종의 출현 기록과 기후·토양 등 환경 변수의 관계를 학습해 공간적 서식 적합도를 예측하는 모델이다. MaxEnt, 랜덤 포레스트 등이 쓰이며, 출현 자료 편향과 공간 자기상관이 주요 불확도 요인이다.",
+          "why": "약용식물 Atractylodes의 서식 적합지를 기계학습으로 예측하는 틀인 것으로 보임"
+        },
+        {
+          "term": "metabolomics",
+          "ko": "대사체학",
+          "def": "생물 시료 속 저분자 대사물질 전체를 질량분석·NMR 등으로 측정해 생리 상태나 외부 노출에 따른 변화를 파악하는 분석 분야다. 표적·비표적 분석으로 나뉜다.",
+          "why": "서식지 적합도와 약재 품질(대사물 조성)을 연결하는 근거 자료로 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "서식 적합도 예측이 높게 나온 곳과 대사체 품질이 좋은 곳이 일치하지 않는다면, 어떤 환경 요인이 이를 설명할 수 있을까?",
+        "환경 변수-생물 반응을 ML로 연결하는 이 방식을, 대기오염 노출과 식생·작물 피해 평가에 벤치마킹한다면 무엇을 바꿔야 할까?"
+      ]
     },
     "arXiv:2612.31133": {
       "rank": 7,
       "oneLiner": "AI 기후모델이 고온·건조 복합 극한을 얼마나 재현하는지 평가(초록 미확보)",
       "question": "제목상 AI 기반 기후모델이 고온과 건조가 동시에 나타나는 복합 극한(compound extremes)을 얼마나 잘 재현하는지 평가하려는 것으로 보임",
       "dataMethod": "제목상 AI 기후모델 출력을 관측·재분석 또는 물리 기반 모델과 비교하는 평가 연구로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "제목상 AI 기후모델(에뮬레이터 계열로 보임)의 극한 재현성 평가",
       "benchmark": "고온·건조·정체가 겹칠 때 오존·PM 고농도가 잦으므로, AI 대기질 모델 검증에도 단일 변수 오차가 아닌 복합 조건 재현성 지표를 넣어 볼 만함. 원문에서 복합 극한 정의와 평가 지표를 확인할 것",
-      "tags": ["ai climate models", "compound extremes", "heat", "drought", "model evaluation"],
-      "basis": "title"
+      "tags": [
+        "ai climate models",
+        "compound extremes",
+        "heat",
+        "drought",
+        "model evaluation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "compound extreme event",
+          "ko": "복합 극한 현상",
+          "def": "고온과 가뭄처럼 여러 기후 요인이 동시에 또는 연달아 나타나 단일 요인일 때보다 피해가 커지는 현상이다. 변수 간 의존 구조(결합 분포)를 함께 평가해야 한다.",
+          "why": "AI 기후모델이 고온·건조의 동시 발생을 얼마나 재현하는지가 평가 대상인 것으로 보임"
+        },
+        {
+          "term": "AI climate emulator",
+          "ko": "AI 기후 에뮬레이터",
+          "def": "물리 기반 기후모델이나 재분석 자료로 학습한 신경망이 장기 기후 상태를 빠르게 모의하는 모델이다. 계산 비용은 낮지만 학습 범위 밖 극한과 장기 안정성이 주요 검증 대상이다.",
+          "why": "고온·건조 복합 극한 재현성 평가의 대상 모델인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "평균 기후를 잘 맞추는 AI 기후모델도 변수 간 결합 극한은 틀릴 수 있는데, 어떤 평가 지표가 이를 드러내기에 적절할까?",
+        "고온·건조 복합 극한은 산불·오존 고농도와도 연결되는데, AI 기후모델을 대기질 전망에 쓰려면 어떤 추가 검증이 필요할까?"
+      ]
     },
     "arXiv:2612.30599": {
       "rank": 8,
       "oneLiner": "서로 다른 AI 기상모델의 내부 표현이 얼마나 비슷한지 비교(초록 미확보)",
       "question": "제목상 여러 AI 기상모델이 학습한 내부 표현(representation)이 서로 얼마나 유사한지 분석하려는 것으로 보임",
       "dataMethod": "제목상 표현 유사도(representational similarity) 분석 기법으로 모델 간 은닉층 표현을 비교한 것으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "제목상 AI 기상모델 은닉 표현의 유사도 분석(해석 가능성 연구)",
       "benchmark": "여러 대기질 예측 모델(LSTM·Transformer·GNN 등)이 같은 물리 신호를 학습하는지 확인하는 해석 틀로 응용 가능함. 원문에서 사용한 유사도 지표와 비교 대상 층을 확인할 것",
-      "tags": ["ai weather models", "representational similarity", "interpretability", "deep learning"],
-      "basis": "title"
+      "tags": [
+        "ai weather models",
+        "representational similarity",
+        "interpretability",
+        "deep learning"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "representational similarity analysis",
+          "ko": "표현 유사도 분석(RSA)",
+          "def": "같은 입력에 대한 두 모델(또는 층)의 내부 표현을 비교해 얼마나 비슷한 정보를 담는지 정량화하는 방법이다. 표현 간 거리 행렬 비교나 CKA(centered kernel alignment) 같은 지표를 쓴다.",
+          "why": "서로 다른 AI 기상모델의 은닉 표현을 비교하는 핵심 방법인 것으로 보임"
+        },
+        {
+          "term": "machine learning weather prediction",
+          "ko": "기계학습 기상 예측",
+          "def": "재분석 자료 등으로 학습한 신경망이 현재 대기 상태에서 미래 상태를 직접 예측하는 방식으로, GraphCast·Pangu-Weather·FourCastNet 등이 대표적이다. 수치예보보다 추론이 훨씬 빠르다.",
+          "why": "표현 유사도 분석의 비교 대상이 되는 모델군인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "구조가 다른 AI 기상모델들의 내부 표현이 비슷하다면, 이는 물리적으로 의미 있는 특징을 배웠다는 증거일까, 아니면 같은 재분석 자료를 학습한 결과일 뿐일까?",
+        "AI 기상모델의 내부 표현을 대기질 예측 모델의 입력 특징으로 재사용(전이학습)하는 것은 어떤 조건에서 타당할까?"
+      ]
     },
     "arXiv:2612.31163": {
       "rank": 9,
       "oneLiner": "생성형 초해상도로 스위스 편향보정 기후 전망을 km 해상도로 상세화(초록 미확보)",
       "question": "제목상 편향 보정된 기후 전망을 km급으로 상세화하는 초해상도(super-resolution) 방법 ALP-FINEv1.0을 스위스에서 검토하려는 것으로 보임",
       "dataMethod": "제목상 생성형·U-Net 계열 초해상도 모델로 기후 전망을 km 규모로 다운스케일링한 것으로 보임",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미확보로 판단 불가",
       "aiMethod": "제목·수집 키워드상 생성형 모델·U-Net 기반 초해상도 다운스케일링",
       "benchmark": "복잡지형에서의 km급 상세화는 국내 산악·분지 지역 대기질 모델 입력 기상장 상세화에도 쓸 수 있음. 원문에서 학습 자료 구성, 극값 보존 여부, 검증 지표를 확인할 것",
-      "tags": ["super-resolution", "downscaling", "generative model", "u-net", "climate projections"],
-      "basis": "title"
+      "tags": [
+        "super-resolution",
+        "downscaling",
+        "generative model",
+        "u-net",
+        "climate projections"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "super-resolution",
+          "ko": "초해상도",
+          "def": "저해상도 격자 자료로부터 고해상도 자료를 복원·생성하는 기법으로, 영상 처리에서 발전해 기상·기후 다운스케일링에 쓰인다. CNN·U-Net·GAN·확산 모델 등이 사용된다.",
+          "why": "편향 보정된 기후 전망을 km급으로 상세화하는 ALP-FINEv1.0의 핵심 방법인 것으로 보임"
+        },
+        {
+          "term": "bias correction",
+          "ko": "편향 보정",
+          "def": "모델 출력의 체계적 오차를 관측과 비교해 통계적으로 바로잡는 절차로, 분위수 매핑(quantile mapping)이 대표적이다. 보정 기간 밖으로 관계가 유지된다는 가정에 기대며 변수 간 일관성이 깨질 수 있다.",
+          "why": "초해상도 적용 대상이 편향 보정을 거친 기후 전망이라는 점에서 전처리 단계로 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "현재 기후로 학습한 초해상도 모델을 미래 기후 전망에 적용할 때, 학습 분포 밖의 기후에서도 상세화 관계가 유지된다고 볼 근거는 무엇일까?",
+        "같은 초해상도 접근을 화학수송모델의 PM2.5·오존 격자 출력 상세화에 쓴다면, 배출원 근처 급경사 같은 특성을 어떻게 보존해야 할까?"
+      ]
     }
   }
 }

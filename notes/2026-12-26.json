@@ -18,8 +18,38 @@
       "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
       "aiMethod": "제목상 해석 가능한 머신러닝(interpretable machine learning)으로 GDM을 예측한 것으로 보임. 구체적 알고리즘·설명 기법(예: 변수 기여도 해석)은 원문 확인 필요",
       "benchmark": "여러 화학물질 혼합노출 → 생체지표(대사체) 매개 → 건강결과 예측으로 이어지는 분석 틀은, PM2.5 성분·VOC 등 대기오염물질 혼합노출의 건강영향을 평가할 때 매개분석과 설명 가능한 ML을 함께 쓰는 설계로 참고할 만함",
-      "tags": ["phenols", "mixture exposure", "gestational diabetes", "metabolomics", "interpretable machine learning"],
-      "basis": "title"
+      "tags": [
+        "phenols",
+        "mixture exposure",
+        "gestational diabetes",
+        "metabolomics",
+        "interpretable machine learning"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "mediation analysis",
+          "ko": "매개분석",
+          "def": "노출이 결과에 미치는 총효과를 중간 변수(매개변수)를 거치는 간접효과와 나머지 직접효과로 나누는 통계 방법이다. 노출-매개변수-결과 사이 교란 요인이 없다는 강한 가정이 필요하다.",
+          "why": "환경 페놀 혼합노출과 임신성 당뇨의 관계를 혈장 대사체가 통계적으로 매개하는지 살피는 방법인 것으로 보임"
+        },
+        {
+          "term": "interpretable machine learning",
+          "ko": "해석 가능한 기계학습",
+          "def": "모델의 예측이 어떤 입력 변수에 의해 어떻게 만들어졌는지 사람이 이해할 수 있게 하는 방법과 모델을 말한다. SHAP·순열 중요도·부분 의존도 같은 사후 설명 기법이 대표적이다.",
+          "why": "임신성 당뇨 예측 모델에서 변수 기여를 해석하는 데 쓰인 것으로 보임"
+        },
+        {
+          "term": "exposure mixture analysis",
+          "ko": "혼합노출 분석",
+          "def": "서로 상관된 여러 화학물질 노출의 결합 효과와 개별 기여를 함께 추정하는 통계 방법이다. WQS 회귀, 분위수 g-계산, BKMR 등이 쓰인다.",
+          "why": "여러 환경 페놀의 동시 노출을 하나의 혼합물로 평가하는 데 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "대사체가 노출 이후·질환 이전에 측정됐는지가 매개분석 해석의 전제인데, 측정 시점이 겹치면 '매개'를 어떻게 달리 해석해야 할까?",
+        "예측 성능이 좋은 ML 모델의 변수 중요도를 원인 물질의 근거로 쓰는 것은 어디까지 허용될까?"
+      ]
     }
   }
 }

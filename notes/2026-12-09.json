@@ -15,24 +15,75 @@
       "oneLiner": "영국 산업 CCS에서 CO2 선박 수송과 파이프라인의 기술경제성·전환 물량을 비교(초록 미제공)",
       "question": "제목상, 영국 산업 클러스터의 탄소 포집·저장(CCS)에서 CO2를 선박과 파이프라인 중 어느 방식으로 수송하는 것이 경제적인지, 어느 물량에서 우열이 바뀌는지(crossover volume)를 따지는 연구로 보임",
       "dataMethod": "제목상 기술경제성 분석(techno-economic analysis)과 단계적 구축(phased deployment) 시나리오를 결합한 것으로 보임 (구체적 비용 가정·경로는 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "탄소저감 관점: 포집 이후 수송 단계 비용이 CCS 전체 경제성을 좌우하므로, 국내 산업단지(여수·울산 등) 포집 CO2의 해상 저장 연계 시 '초기엔 선박, 물량 증가 후 파이프라인' 식 단계 전환 기준을 잡는 데 참고 가능(원문의 전환 물량 수치 확인 필요)",
-      "tags": ["ccs", "co2 transport", "techno-economic analysis", "pipeline", "shipping"],
-      "basis": "title"
+      "tags": [
+        "ccs",
+        "co2 transport",
+        "techno-economic analysis",
+        "pipeline",
+        "shipping"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "carbon capture and storage",
+          "ko": "탄소 포집·저장(CCS)",
+          "def": "발전소·산업 공정에서 배출되는 CO2를 분리·포집해 압축·수송한 뒤 지하 지층 등에 장기 격리하는 기술 체계다.",
+          "why": "영국 산업 클러스터의 CO2를 저장지까지 옮기는 수송망 선택이 분석 대상인 것으로 보임"
+        },
+        {
+          "term": "techno-economic analysis",
+          "ko": "기술경제성 분석(TEA)",
+          "def": "공정·설비의 기술적 성능과 투자비·운전비·수명 등 비용 요소를 함께 모형화해 단위 비용이나 경제성을 비교하는 분석 방법이다.",
+          "why": "선박과 파이프라인의 비용을 물량별로 비교해 우열이 바뀌는 지점을 찾는 핵심 도구로 보임"
+        }
+      ],
+      "discuss": [
+        "선박 대 파이프라인의 crossover volume은 할인율·설비 이용률·수송 거리 가정에 얼마나 민감하며, 어떤 가정이 결론을 뒤집을 수 있을까?",
+        "우리 연구실의 폐가스 처리·CO2 포집 공정에서 나오는 CO2 순도와 불순물(SOx·NOx·수분)이 수송 방식 선택이나 비용에 어떤 제약을 줄까?"
+      ]
     },
     "10.1016/j.jhazmat.2026.144482": {
       "rank": 2,
       "oneLiner": "광촉매·항균 기능을 갖춘 바이오 기반 고분자 막으로 NO2를 저감(초록 미제공)",
       "question": "제목상, 바이오 기반 고분자 막에 광촉매 기능을 부여해 NO2를 분해·저감하면서 항균성까지 갖추게 하려는 연구로 보임",
       "dataMethod": "제목상 광촉매를 담지한 바이오 고분자 막을 제작해 NO2 저감과 항균 성능을 시험한 것으로 보임 (촉매 종류·조건은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "오염물질 저감 관점: 실내·도로변 수동형 NO2 저감 소재 후보. 원문에서 NO2 제거 효율, 광원 조건(가시광/UV), 반복 사용 내구성, 부산물(HONO·NO3-) 생성 여부를 확인할 것",
-      "tags": ["no2 abatement", "photocatalysis", "polymer membrane", "antimicrobial"],
-      "basis": "title"
+      "tags": [
+        "no2 abatement",
+        "photocatalysis",
+        "polymer membrane",
+        "antimicrobial"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "photocatalysis",
+          "ko": "광촉매 반응",
+          "def": "반도체 촉매가 밴드갭 이상의 빛을 흡수해 전자-정공 쌍을 만들고, 이들이 표면에서 산화·환원 반응이나 활성산소 생성을 일으키는 현상이다.",
+          "why": "바이오 고분자 막에 담지된 광촉매가 NO2를 분해하는 주 기작으로 보임"
+        },
+        {
+          "term": "reactive oxygen species",
+          "ko": "활성산소종(ROS)",
+          "def": "하이드록실 라디칼(·OH), 초과산화 음이온(O2·−), 과산화수소 등 반응성이 높은 산소 함유 화학종으로, 산화·살균 작용을 한다.",
+          "why": "NO2 산화와 항균 효과를 함께 설명하는 공통 매개로 작용할 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "광촉매 NO2 저감에서 생성되는 질산염이 표면에 쌓여 활성을 떨어뜨리거나 HONO 같은 부산물을 내는 문제는 어떻게 평가해야 할까?",
+        "실험실 NO2 농도·습도·광량 조건을 실제 실내외 환경이나 산업 배가스 조건으로 옮길 때 성능이 어떻게 달라질까?"
+      ]
     },
     "10.5194/acp-26-17631-2026": {
       "rank": 3,
@@ -47,20 +98,77 @@
       "limitations": "배출량과 습식 침적 모수화에 결과가 민감해 지역 배출계수·OA 침적 플럭스 관측 제약이 더 필요함(근거는 토론 단계 초록)",
       "aiMethod": "해당 없음",
       "benchmark": "저감 관점: 반휘발성·중휘발성 유기물(S/IVOC)을 빼면 SOA가 과소 추정된다는 점은 국내 배출목록·SOA 저감 정책 평가에도 그대로 적용됨. 노천 연소 비중 46%는 농업잔재 소각 관리의 SOA 저감 효과를 정량화할 근거로 활용 가능",
-      "tags": ["secondary organic aerosol", "ivoc", "geos-chem", "biomass burning", "global budget"],
-      "basis": "web"
+      "tags": [
+        "secondary organic aerosol",
+        "ivoc",
+        "geos-chem",
+        "biomass burning",
+        "global budget"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "secondary organic aerosol",
+          "ko": "2차 유기 에어로졸(SOA)",
+          "def": "기체상 유기 전구물질이 대기 중에서 산화되어 휘발성이 낮아진 생성물이 입자상으로 분배되면서 만들어지는 유기 에어로졸이다.",
+          "why": "GEOS-Chem으로 전 지구 SOA 생산량과 그 배출원 기여(노천 바이오매스 연소 등)를 추정한 핵심 대상이다"
+        },
+        {
+          "term": "intermediate-volatility organic compounds",
+          "ko": "중간 휘발성 유기화합물(IVOC)",
+          "def": "포화 증기농도가 대략 10^3~10^6 μg m-3 범위로 VOC보다 휘발성이 낮고 반휘발성 유기물보다 높은 유기화합물로, 주요 SOA 전구물질로 꼽힌다.",
+          "why": "전 휘발성 범위 유기 배출을 넣어 기존 모델에서 빠졌던 전구물질을 보충하는 부분에 해당한다"
+        },
+        {
+          "term": "GEOS-Chem",
+          "ko": "GEOS-Chem 전 지구 화학수송모델",
+          "def": "기상 재분석장을 입력으로 대기 화학종의 배출·화학·수송·침적을 계산하는 오픈소스 3차원 화학수송모델이다.",
+          "why": "수정된 유기 에어로졸 체계를 넣어 전 지구 POA·SOA 수지를 모의하고 관측으로 검증한 모델이다"
+        }
+      ],
+      "discuss": [
+        "SOA 생산의 46%가 노천 바이오매스 연소 기원이라는 결과는 배출계수와 습식 침적 모수화 불확실성을 감안하면 얼마나 견고하다고 볼 수 있을까?",
+        "전 휘발성 범위 관점에서 보면, 산업 배가스 처리에서 VOC만이 아니라 IVOC·SVOC까지 저감 대상으로 삼아야 할 근거가 생기는가?"
+      ],
+      "gap": "결과가 배출량과 습식 침적 모수화에 민감하므로, 지역별 전 휘발성 배출계수 측정과 OA 침적 플럭스 관측으로 모델을 제약하는 후속 연구가 필요하다."
     },
     "10.1016/j.atmosenv.2026.122570": {
       "rank": 4,
       "oneLiner": "기상 자료동화가 WRF-Chem의 NO2·O3 모의에 규모·순환별로 다르게 미치는 영향(초록 미제공)",
       "question": "제목상, 기상 자료동화(data assimilation)가 WRF-Chem 대기질 모의에 주는 효과가 공간 규모와 대기 순환 유형에 따라 어떻게 다르며, NO2와 O3에서 반응이 어떻게 갈리는지 보려는 연구로 보임",
       "dataMethod": "제목상 기상 자료동화 유무 실험을 WRF-Chem으로 비교하고 규모·순환 조건별로 NO2·O3 결과를 나눠 분석한 것으로 보임 (지역·기간은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "대기질 예보·저감 시나리오 모의에서 기상장 오차가 1차 오염물질(NO2)과 2차 오염물질(O3)에 다르게 전달된다는 점을 확인하는 틀. 국내 WRF-CMAQ 운영 시 자료동화 효과를 종관 패턴별로 나눠 평가하는 설계로 참고 가능",
-      "tags": ["wrf-chem", "data assimilation", "no2", "ozone", "synoptic circulation"],
-      "basis": "title"
+      "tags": [
+        "wrf-chem",
+        "data assimilation",
+        "no2",
+        "ozone",
+        "synoptic circulation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "WRF-Chem",
+          "ko": "WRF-Chem 기상-화학 결합 모델",
+          "def": "WRF 기상모델에 기체상·에어로졸 화학 모듈을 온라인으로 결합해 기상과 대기 화학을 동시에 계산하는 지역 규모 모델이다.",
+          "why": "기상 자료동화 유무에 따른 NO2·O3 모의 차이를 비교하는 플랫폼으로 보임"
+        },
+        {
+          "term": "data assimilation",
+          "ko": "자료동화",
+          "def": "관측과 수치모델 예측을 각각의 오차 특성에 따라 통계적으로 결합해 대기 상태의 최적 추정치(분석장)를 만드는 방법이다.",
+          "why": "기상장 개선이 대기질 모의로 어떻게 전파되는지가 연구 초점으로 보임"
+        }
+      ],
+      "discuss": [
+        "기상 자료동화로 바람·경계층이 개선되어도 NO2와 O3의 반응이 엇갈린다면, 배출 인벤토리나 화학 메커니즘 오차가 그 차이를 어떻게 가릴 수 있을까?",
+        "연안 휴스턴 같은 해륙풍 지역의 결과를 한반도 연안 산업단지 대기질 모의에 적용할 때 어떤 점을 점검해야 할까?"
+      ]
     },
     "10.5194/acp-26-17669-2026": {
       "rank": 5,
@@ -75,32 +183,113 @@
       "limitations": "초록상 언급 없음 (α-피넨+OH 단일 계에 한정)",
       "aiMethod": "해당 없음",
       "benchmark": "NOx 저감이 SOA에 미치는 비선형 효과를 이해하는 실험 근거. NOx를 줄이면 RO2+RO2 비중이 커져 SOA가 늘 수 있다는 점은 NOx·VOC 동시 저감 정책 평가 시 고려할 부분",
-      "tags": ["hom", "soa", "alpha-pinene", "ro2 chemistry", "chamber"],
-      "basis": "web"
+      "tags": [
+        "hom",
+        "soa",
+        "alpha-pinene",
+        "ro2 chemistry",
+        "chamber"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "highly oxygenated organic molecules",
+          "ko": "고산화 유기분자(HOM)",
+          "def": "유기 과산화 라디칼의 자동산화(autoxidation) 등으로 산소 원자가 많이 붙어 휘발성이 매우 낮아진 유기분자로, 신입자 생성과 SOA 성장에 기여한다.",
+          "why": "RO2 반응 상대를 바꾼 화학 체제에서 HOM 생성과 휘발성 변화를 분석한 핵심 대상이다"
+        },
+        {
+          "term": "peroxy radical",
+          "ko": "유기 과산화 라디칼(RO2)",
+          "def": "유기물이 OH 등으로 산화된 뒤 O2가 붙어 생기는 라디칼로, NO·HO2·다른 RO2와 반응하는 경로에 따라 생성물 분포가 달라진다.",
+          "why": "RO2+RO2·RO2+HO2·RO2+NO 비중을 조절해 SOA 생성 잠재력이 어떻게 바뀌는지 본 연구의 중심 변수다"
+        },
+        {
+          "term": "SAPHIR",
+          "ko": "SAPHIR 대기 시뮬레이션 챔버",
+          "def": "독일 율리히 연구소의 대형 야외 대기 시뮬레이션 챔버로, 자연광 아래 대기 수준 농도에서 광화학 반응을 실험할 수 있다.",
+          "why": "SAPHIR-STAR 챔버에서 α-피넨 광산화를 정상상태로 유지하며 HO2·NO 조건을 바꾼 실험 설비다"
+        }
+      ],
+      "discuss": [
+        "α-피넨+OH 단일 계에서 얻은 RO2 체제 의존성을 인위 VOC가 섞인 도시 대기나 다른 산화제(O3·NO3) 조건으로 일반화할 수 있을까?",
+        "NOx 저감이 RO2 체제를 바꾸어 SOA 생성을 오히려 늘릴 수 있다면, NOx·VOC 동시 저감 정책 설계에서 무엇을 고려해야 할까?"
+      ]
     },
     "10.1021/acs.est.6c15926": {
       "rank": 6,
       "oneLiner": "질환 모델 쥐를 이용해 도시 대기오염의 건강 영향 차이를 온라인 감지(초록 미제공)",
       "question": "제목상, 서로 다른 질환을 가진 쥐를 이용해 도시 대기오염이 건강 상태에 따라 다르게 미치는 영향을 실시간(온라인)으로 감지하려는 연구로 보임",
       "dataMethod": "제목상 여러 질환 모델 쥐를 도시 대기에 노출하며 생체 신호를 온라인으로 측정한 것으로 보임 (측정 지표·도시·기간은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "농도 기준이 아닌 '독성 기반' 대기질 감시라는 관점. 취약 집단(기저질환자)별 영향 차이를 반영한 저감 우선순위 설정에 참고 가능(원문 확인 후)",
-      "tags": ["air toxicity", "health effects", "animal model", "online sensing"],
-      "basis": "title"
+      "tags": [
+        "air toxicity",
+        "health effects",
+        "animal model",
+        "online sensing"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "susceptible population",
+          "ko": "취약 인구집단",
+          "def": "같은 오염 노출에도 기저 질환·연령·유전적 요인 때문에 건강 영향이 더 크게 나타나는 집단을 말한다.",
+          "why": "질환 모델 쥐를 이용해 건강 상태별 대기오염 영향 차이를 보려는 설계의 바탕 개념으로 보임"
+        },
+        {
+          "term": "real-world exposure",
+          "ko": "실대기 노출",
+          "def": "실험실 합성 오염물 대신 실제 도시 대기를 그대로 또는 농축해 생물체에 노출하는 방식으로, 복합 혼합물의 영향을 반영한다.",
+          "why": "도시 대기를 쥐에 노출하며 생체 반응을 온라인으로 감지하는 실험 방식으로 보임"
+        }
+      ],
+      "discuss": [
+        "쥐 질환 모델에서 관찰된 반응 차이를 사람의 취약 집단으로 외삽할 때 어떤 생리적·노출량 차이를 보정해야 할까?",
+        "실시간 생체 신호 변화를 특정 오염 성분(PM2.5·O3·NO2 등)에 귀속하려면 어떤 동시 측정과 분석 설계가 필요할까?"
+      ]
     },
     "10.1016/j.atmosenv.2026.122555": {
       "rank": 7,
       "oneLiner": "2024 KPEx·ASIA-AQ 캠페인 관측으로 남부 대만 CMAQ 오존 연직 분포를 평가(초록 미제공)",
       "question": "제목상, 2024년 KPEx와 NASA ASIA-AQ 캠페인 관측을 이용해 남부 대만에서 CMAQ가 오존 연직 분포를 얼마나 잘 재현하는지 평가하려는 연구로 보임",
       "dataMethod": "제목상 캠페인 연직 관측(항공·존데 등)과 CMAQ 모의 비교로 보임 (구체 자료는 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "ASIA-AQ는 한국에서도 함께 수행된 캠페인이므로, 같은 틀로 국내 CMAQ 오존 연직 오차를 점검하고 오존 저감 시나리오의 신뢰도를 따지는 데 직접 참고 가능",
-      "tags": ["cmaq", "ozone", "vertical profile", "asia-aq", "model evaluation"],
-      "basis": "title"
+      "tags": [
+        "cmaq",
+        "ozone",
+        "vertical profile",
+        "asia-aq",
+        "model evaluation"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "CMAQ",
+          "ko": "CMAQ 지역 대기질 모델",
+          "def": "미국 EPA가 개발한 3차원 오일러 격자 화학수송모델로, 오존·PM2.5 등 다중 오염물질의 생성과 수송을 기상 입력과 배출량으로 모의한다.",
+          "why": "캠페인 연직 관측과 비교해 오존 연직 분포 재현성을 평가받는 모델로 보임"
+        },
+        {
+          "term": "ozone vertical profile",
+          "ko": "오존 연직 분포",
+          "def": "고도에 따른 오존 농도 변화로, 경계층 내 광화학 생성, 잔류층, 자유대류권·성층권 유입의 영향을 함께 반영한다.",
+          "why": "지표 농도만으로는 보이지 않는 상층 수송·잔류층 오존을 모델이 잘 잡는지 판단하는 기준으로 보임"
+        }
+      ],
+      "discuss": [
+        "지상 오존은 잘 맞는데 연직 분포가 틀린다면, 경계층 모수화·측면 경계조건·배출 중 어느 쪽을 먼저 의심해야 할까?",
+        "ASIA-AQ 같은 항공 캠페인 자료를 국내 지역 모델 평가와 저감 시나리오 신뢰도 검증에 어떻게 활용할 수 있을까?"
+      ]
     },
     "10.5194/acp-26-17605-2026": {
       "rank": 8,
@@ -115,20 +304,76 @@
       "limitations": "초록상 언급 없음 (단일 사례 분석)",
       "aiMethod": "해당 없음",
       "benchmark": "국내로 유입되는 '오염된 황사'의 복사 효과·위성 산출 오차를 다룰 때 순수 광물 황사 굴절률을 쓰면 흡수를 과소평가할 수 있다는 근거로 활용 가능",
-      "tags": ["polluted dust", "refractive index", "black carbon", "himalaya", "aerosol optics"],
-      "basis": "web"
+      "tags": [
+        "polluted dust",
+        "refractive index",
+        "black carbon",
+        "himalaya",
+        "aerosol optics"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "complex refractive index",
+          "ko": "복소 굴절률",
+          "def": "입자의 빛 산란을 주로 좌우하는 실수부와 흡수를 나타내는 허수부로 이루어진 광학 상수로, 조성과 혼합 상태에 따라 달라진다.",
+          "why": "오염물이 섞인 황사의 광학 특성이 순수 광물 황사와 어떻게 다른지 나타내는 핵심 지표다"
+        },
+        {
+          "term": "single scattering albedo",
+          "ko": "단일 산란 알베도(SSA)",
+          "def": "입자에 의한 빛 소멸 중 산란이 차지하는 비율로, 값이 낮을수록 흡수성이 강하다.",
+          "why": "SSA와 옹스트롬 지수 변화를 근거로 황사 우세 속 인위 흡수체 혼합 상태를 해석했다"
+        },
+        {
+          "term": "black carbon",
+          "ko": "블랙카본(BC)",
+          "def": "불완전 연소로 생기는 흑색 탄소질 입자로, 가시광 전 파장을 강하게 흡수해 대기를 가열하는 주요 에어로졸 성분이다.",
+          "why": "오염 황사 사례에서 미세 입자와 함께 늘어나 흡수 증가에 기여한 성분이다"
+        }
+      ],
+      "discuss": [
+        "단일 사례에서 얻은 굴절률 변화를 위성 산출이나 기후모델의 황사 광학 모수로 일반화하려면 어떤 추가 관측이 필요할까?",
+        "광물 황사와 탄소질·2차 무기물의 내부 혼합이 흡수 증가를 일으킨다면, 연소 배출 저감이 황사철 복사 효과를 얼마나 줄일 수 있을까?"
+      ]
     },
     "10.1016/j.atmosenv.2026.122567": {
       "rank": 9,
       "oneLiner": "GTWR·랜덤 포레스트로 남아시아·티베트 고원 오염물질의 계절별 기상 요인을 분석(초록 미제공)",
       "question": "제목상, 남아시아와 티베트 고원의 대기오염물질 농도를 좌우하는 기상 요인이 우기와 건기에 어떻게 다른지 밝히려는 연구로 보임",
       "dataMethod": "제목상 지리·시간 가중 회귀(GTWR)와 랜덤 포레스트를 이용해 기상 변수와 오염물질의 관계를 시공간적으로 분석한 것으로 보임 (대상 물질·자료는 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "제목상 랜덤 포레스트(RF)로 기상 요인의 기여·중요도를 평가하고 GTWR로 공간·시간 이질성을 반영한 것으로 보임",
       "benchmark": "통계 회귀(GTWR)와 ML(RF)을 나란히 써서 '어디서·언제 어떤 기상 요인이 중요한가'를 보는 설계. 국내 PM2.5·O3의 계절별 기상 기여 분리에 같은 조합을 시험해 볼 만함",
-      "tags": ["gtwr", "random forest", "meteorological drivers", "south asia", "tibetan plateau"],
-      "basis": "title"
+      "tags": [
+        "gtwr",
+        "random forest",
+        "meteorological drivers",
+        "south asia",
+        "tibetan plateau"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "geographically and temporally weighted regression",
+          "ko": "지리·시간 가중 회귀(GTWR)",
+          "def": "관측 지점의 공간·시간 거리에 따라 가중치를 주어 지역·시점마다 다른 회귀계수를 추정하는 국지 회귀 기법이다.",
+          "why": "기상 요인과 오염물질 관계의 우기·건기·지역별 이질성을 포착하는 도구로 보임"
+        },
+        {
+          "term": "random forest",
+          "ko": "랜덤 포레스트(RF)",
+          "def": "부트스트랩 표본과 무작위 변수 선택으로 만든 다수의 결정나무 예측을 평균·투표로 합치는 앙상블 기계학습 기법이다.",
+          "why": "기상 변수의 상대적 중요도를 평가하는 데 쓰인 것으로 보임"
+        }
+      ],
+      "discuss": [
+        "랜덤 포레스트 변수 중요도가 기상 변수 간 상관(예: 온도와 경계층 고도) 때문에 왜곡될 가능성은 어떻게 점검해야 할까?",
+        "기상 요인의 영향을 분리해 내면, 남은 변동을 배출 저감 효과 평가(기상 보정 추세)에 어떻게 활용할 수 있을까?"
+      ]
     },
     "10.1038/s41612-026-01610-6": {
       "rank": 10,
@@ -143,20 +388,68 @@
       "limitations": "초록상 언급 없음 (근거는 심사 전 프리프린트 초록으로 수치 미제시)",
       "aiMethod": "다수의 AI 기상모델(stretched-grid) 체크포인트로 모델 불확실성을 표현하고, 분포 보정과 계층 모델로 앙상블 확률을 후처리",
       "benchmark": "AI 대기질 예보로 옮겨 보면: 초기조건 섭동 + 여러 학습 체크포인트를 섞는 저비용 앙상블로 고농도 사례의 확률 예보를 만들고 분포 보정으로 꼬리 확률을 맞추는 설계를 따라 해 볼 만함",
-      "tags": ["ai weather model", "ensemble forecasting", "extreme precipitation", "probabilistic forecast"],
-      "basis": "web"
+      "tags": [
+        "ai weather model",
+        "ensemble forecasting",
+        "extreme precipitation",
+        "probabilistic forecast"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "ensemble forecast",
+          "ko": "앙상블 예보",
+          "def": "초기조건·모델 물리를 달리한 여러 예보를 함께 수행해 예측 불확실성과 사건 발생 확률을 추정하는 예보 방식이다.",
+          "why": "AI 모델 체크포인트와 초기조건 섭동을 결합해 저비용 대규모 앙상블을 만든 것이 핵심이다"
+        },
+        {
+          "term": "machine learning weather prediction",
+          "ko": "AI 기상모델",
+          "def": "재분석 자료 등으로 학습한 신경망이 현재 대기 상태에서 미래 상태를 직접 예측하는 데이터 기반 수치예보 대체 모델이다.",
+          "why": "여러 stretched-grid AI 모델이 모델 불확실성을 표현하는 앙상블 구성원으로 쓰였다"
+        }
+      ],
+      "discuss": [
+        "AI 모델 체크포인트 차이가 물리적으로 의미 있는 모델 불확실성을 대표한다고 볼 수 있을까, 아니면 과소분산 문제를 분포 보정이 가리는 것일까?",
+        "이런 저비용 AI 앙상블을 고농도 대기오염 사건의 확률 예보에도 적용할 수 있을까?"
+      ]
     },
     "10.1016/j.atmosenv.2026.122569": {
       "rank": 11,
       "oneLiner": "이탈리아 다년 AERONET 태양광도계 관측으로 에어로졸 특성을 정리(초록 미제공)",
       "question": "제목상, 이탈리아 여러 지점의 다년 AERONET 관측으로 에어로졸 광학 특성과 유형을 정리하려는 연구로 보임",
       "dataMethod": "제목상 AERONET 태양광도계 장기 자료 분석으로 보임 (지점·기간은 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "지중해권 황사·도시 오염 혼합 지역의 장기 기후값 정리 방식은 국내 AERONET 지점 자료로 에어로졸 유형 변화를 추적하는 데 참고 가능",
-      "tags": ["aeronet", "aerosol optical depth", "aerosol typing", "italy"],
-      "basis": "title"
+      "tags": [
+        "aeronet",
+        "aerosol optical depth",
+        "aerosol typing",
+        "italy"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "AERONET",
+          "ko": "AERONET 태양광도계 관측망",
+          "def": "NASA 주도의 전 지구 지상 태양광도계 관측망으로, 에어로졸 광학두께와 입경분포·단일 산란 알베도 등 산출물을 표준화해 제공한다.",
+          "why": "이탈리아 여러 지점 다년 자료로 에어로졸 특성을 정리하는 자료원으로 보임"
+        },
+        {
+          "term": "aerosol optical depth",
+          "ko": "에어로졸 광학두께(AOD)",
+          "def": "연직 기주 전체의 에어로졸이 특정 파장의 빛을 산란·흡수해 감쇠시키는 정도를 나타내는 무차원 적분량이다.",
+          "why": "지점·계절별 에어로졸 부하와 유형 분류의 기본 변수로 보임"
+        }
+      ],
+      "discuss": [
+        "AOD와 옹스트롬 지수 기반 에어로졸 유형 분류에서 황사·해염·오염 혼합형이 잘못 분류될 수 있는 경우는 무엇일까?",
+        "기주 적분량인 AERONET 자료를 지표 PM2.5 노출이나 배출 저감 효과 평가에 연결하려면 어떤 가정이 필요할까?"
+      ]
     },
     "10.5194/amt-19-8265-2026": {
       "rank": 12,
@@ -171,20 +464,76 @@
       "limitations": "위성 산출이 배경 조건의 고정 입자 수농도 분포를 가정하고, 모델은 OH·화산재 관련 화학이 과소 표현됨",
       "aiMethod": "해당 없음",
       "benchmark": "위성 산출 가정과 모델 모수화를 동시에 점검하는 '상호 검증' 설계. 국내 위성(GEMS) 에어로졸 산출과 화학수송모델 비교 시 가정 차이를 분리해 보는 방식으로 참고 가능",
-      "tags": ["stratospheric aerosol", "sciamachy", "echam", "volcanic eruption", "satellite retrieval"],
-      "basis": "web"
+      "tags": [
+        "stratospheric aerosol",
+        "sciamachy",
+        "echam",
+        "volcanic eruption",
+        "satellite retrieval"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "stratospheric aerosol",
+          "ko": "성층권 에어로졸",
+          "def": "주로 화산 분출 등으로 주입된 SO2가 산화된 황산 액적으로 이루어진 성층권 입자층으로, 태양복사를 산란해 지표를 냉각시킨다.",
+          "why": "화산 분출 뒤 분포와 입자 크기 변화를 위성과 모델로 비교한 대상이다"
+        },
+        {
+          "term": "satellite retrieval",
+          "ko": "위성 산출",
+          "def": "위성이 측정한 복사량에 복사전달 모델과 사전 가정을 적용해 농도·입경 등 대기 변수를 역으로 추정하는 과정이다.",
+          "why": "SCIAMACHY 소멸계수·유효 반경 산출이 입자 수농도 분포 가정에 의존한다는 점이 비교 해석의 관건이다"
+        },
+        {
+          "term": "nudging",
+          "ko": "너징(뉴턴 완화)",
+          "def": "모델 변수를 재분석장 등 기준값 쪽으로 일정 완화 시간에 따라 끌어당겨 모의된 기상장을 관측에 가깝게 유지하는 기법이다.",
+          "why": "ERA5 너징을 적용하자 모델 결과가 관측에 더 가까워졌다"
+        }
+      ],
+      "discuss": [
+        "위성 산출과 모델이 어긋날 때, 산출의 고정 수농도 가정과 모델의 주입 고도·면적 가정 중 어느 쪽 오차가 더 큰지 어떻게 구분할 수 있을까?",
+        "화산 SO2의 황산 에어로졸 전환 과정에 대한 이해가 산업 SO2 배출의 대류권 황산염 생성 평가에 주는 시사점은 무엇일까?"
+      ],
+      "gap": "위성 산출이 배경 조건의 고정 입자 수농도 분포를 가정하고 모델이 OH·화산재 화학을 과소 표현하므로, 이 두 가정을 완화한 산출·모의로 Manam 사례의 불일치를 다시 검토할 필요가 있다."
     },
     "10.1016/j.jhazmat.2026.144435": {
       "rank": 13,
       "oneLiner": "대기오염과 여성 생식 내분비 건강의 관계를 호르몬 수준·관련 질환으로 메타분석(초록 미제공)",
       "question": "제목상, 대기오염 노출이 여성의 생식 호르몬 수준과 관련 질환에 미치는 영향을 체계적 문헌고찰·메타분석으로 정리하려는 연구로 보임",
       "dataMethod": "제목상 체계적 문헌고찰과 메타분석 (포함 연구 수·오염물질 종류는 원문 확인 필요)",
-      "findings": ["초록 미제공 — 결과는 원문 확인 필요"],
+      "findings": [
+        "초록 미제공 — 결과는 원문 확인 필요"
+      ],
       "limitations": "초록 미제공으로 방법·수치를 확인하지 못함",
       "aiMethod": "해당 없음",
       "benchmark": "저감 편익 평가에서 호흡기·심혈관 외 생식 건강 지표를 건강 영향 함수에 추가할 수 있는지 판단하는 근거 자료(원문의 효과 크기 확인 필요)",
-      "tags": ["air pollution", "reproductive health", "endocrine", "meta-analysis"],
-      "basis": "title"
+      "tags": [
+        "air pollution",
+        "reproductive health",
+        "endocrine",
+        "meta-analysis"
+      ],
+      "basis": "title",
+      "concepts": [
+        {
+          "term": "meta-analysis",
+          "ko": "메타분석",
+          "def": "독립된 여러 연구의 효과 크기를 통계적으로 가중 결합해 전체 효과와 연구 간 이질성을 추정하는 방법이다.",
+          "why": "대기오염과 여성 생식 호르몬·질환의 관련성을 여러 연구에서 종합하는 방법으로 보임"
+        },
+        {
+          "term": "endocrine disruption",
+          "ko": "내분비 교란",
+          "def": "외부 화학물질이 호르몬의 합성·분비·수송·작용을 방해해 생식·대사 등 내분비 기능에 이상을 일으키는 현상이다.",
+          "why": "대기오염 노출이 호르몬 수준에 영향을 준다는 가설의 기전적 배경으로 보임"
+        }
+      ],
+      "discuss": [
+        "노출 평가 방식(거주지 모델 추정 vs 개인 측정)이 연구마다 다를 때 메타분석 결과의 이질성과 출판 편향은 어떻게 해석해야 할까?",
+        "호르몬 영향의 원인 성분(PM2.5 속 PAH·중금속 등)을 특정하려면 어떤 후속 연구 설계가 필요할까?"
+      ]
     },
     "10.5194/acp-26-17655-2026": {
       "rank": 14,
@@ -199,8 +548,32 @@
       "limitations": "초록상 언급 없음 (한 겨울철 관측)",
       "aiMethod": "해당 없음",
       "benchmark": "재분석 기상장의 하층 습도 편향을 라이다로 정량화하는 방법은 대기질 모델 입력 기상장(습도→2차 생성·흡습 성장) 오차 점검에도 응용 가능",
-      "tags": ["raman lidar", "water vapor", "antarctica", "era5 evaluation", "moisture transport"],
-      "basis": "web"
+      "tags": [
+        "raman lidar",
+        "water vapor",
+        "antarctica",
+        "era5 evaluation",
+        "moisture transport"
+      ],
+      "basis": "web",
+      "concepts": [
+        {
+          "term": "Raman lidar",
+          "ko": "라만 라이다",
+          "def": "레이저 빛이 분자에 의해 파장이 바뀌어 되돌아오는 라만 산란 신호를 측정해 수증기·온도 등의 연직 분포를 산출하는 원격탐사 장비다.",
+          "why": "남극 겨울철 수증기 혼합비 연직 분포를 연속 관측한 장비다"
+        },
+        {
+          "term": "reanalysis",
+          "ko": "재분석 자료",
+          "def": "고정된 수치모델과 자료동화 체계로 과거 관측을 일관되게 동화해 만든 장기 격자형 대기 상태 자료로, ERA5가 대표적이다.",
+          "why": "ERA5가 남극 하층 대류권 수증기를 건조하게 편향 재현하는지 평가받은 대상이다"
+        }
+      ],
+      "discuss": [
+        "ERA5의 하층 건조 편향이 경계층 혼합 불확실성 때문이라는 해석 외에 관측 동화 부족이나 라이다 근거리 보정 같은 대체 설명은 없을까?",
+        "재분석 자료를 대기질 모델 입력이나 ML 학습 자료로 쓸 때, 관측이 드문 지역의 체계적 편향을 어떻게 점검해야 할까?"
+      ]
     }
   }
 }
