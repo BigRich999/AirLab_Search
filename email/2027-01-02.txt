@@ -1,0 +1,51 @@
+[AirLab Daily] 1월 2일 (토)
+🎯 CO2 포집-메탄화 이중기능 소재·다공성 탄소 CO2 전환 촉매, 건조 도시 PAH 위해성, 입자분해 전 지구 에어로졸 모델 등 8편
+
+웹에서 보기: https://bigrich999.github.io/AirLab_Search/#2027-01-02
+
+- 🎯 연구 초점(탄소저감): 페로브스카이트 유래 이중기능 소재로 CO2 포집과 메탄화를 한 반응기에서 수행하는 운전 창 탐색 [1], 다공성 탄소 전기촉매의 CO2→C1 전환 활성점·세공·전극 구조 재검토 [2] — 두 편 모두 초록 미확보
+- PM2.5와 강수의 장기·계절 화학 특성과 배출원 추정: 북서 중국 건조 도시의 PM2.5 결합 PAH 계절 변화·배출원·흡입 발암위해 [3], 보하이 연안 11년 습식 침적 기록 [4] (초록 미확보)
+- 대기오염·기후변화의 복합 영향: 방글라데시의 식량안보·보건·도시 지속가능성 위협을 함께 다룬 연구 [5] (초록 미확보)
+- 에어로졸-구름 미세물리 프리프린트: 입자 하나하나의 조성을 추적하는 전 지구 입자분해 모델 MPAS-PartMC [6], 약한 강제 구름에서 과포화 요동이 만드는 액적 활성화를 장벽 넘기로 해석 [7]
+- AI 기후예측의 학습자료 설계: 21개 기후모의 중 기여도 높은 3개만으로 전체 아카이브의 ENSO 예측 성능을 회복 [8]
+
+■ 정독 추천
+#1 Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor
+  Jon A. Onrubia-Calvo, E. Gómez-Bravo, Unai De-La-Torre 외 3명 / Carbon Capture Science & Technology (Elsevier)
+  DOI: https://doi.org/10.1016/j.ccst.2026.100744
+  요약: 페로브스카이트 유래 이중기능 소재로 CO2 포집-메탄화 통합 공정의 운전 조건 최적화(초록 미확보)
+
+#2 Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture
+  Mathivanan Durai, Lalitha Gnanasekaran, Dharani Shanmugapriya 외 2명 / Fuel (Elsevier)
+  DOI: https://doi.org/10.1016/j.fuel.2026.142933
+  요약: 다공성 탄소 전기촉매의 CO2→C1 환원 활성점·세공 미세환경·전극 구조를 비판적으로 재검토(초록 미확보)
+
+#3 PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk
+  Huijun Zheng, Shichang Kang, Hui Liu 외 3명 / Atmospheric Pollution Research (Elsevier)
+  DOI: https://doi.org/10.1016/j.apr.2026.103335
+  요약: 북서 중국 건조 도시 PM2.5 결합 PAH의 계절 변화·배출원·흡입 발암위해 평가(초록 미확보)
+
+#4 Atmospheric wet deposition to coastal Bohai Rim ecosystems: An 11-year in situ record of precipitation chemistry, trends, and source apportionment
+  Xiaoyang Yang, Gang Li, Xiaohuan Wang 외 7명 / Environmental Pollution (Elsevier)
+  DOI: https://doi.org/10.1016/j.envpol.2026.129854
+  요약: 보하이 연안 생태계로의 습식 침적: 11년 현장 강수화학 기록의 추세와 배출원(초록 미확보)
+
+#5 Air pollution and climate change as interconnected threats to food security, public health, and sustainable cities in Bangladesh
+  Israt Jahan, Muhammad Nurul Huda, Fatema-Tuz-Zohora 외 1명 / Science of the Total Environment (Elsevier)
+  DOI: https://doi.org/10.1016/j.scitotenv.2026.182488
+  요약: 방글라데시에서 대기오염·기후변화가 식량안보·보건·도시 지속가능성에 주는 복합 위협(초록 미확보)
+
+■ 오늘의 핵심 개념
+- 이중기능 소재(DFM) (dual function material): CO2 흡착점(알칼리·알칼리토 금속 산화물 등)과 촉매 활성점(Ni·Ru 등)을 한 소재에 담아, 흡착한 CO2를 같은 자리에서 H2와 반응시켜 연료로 전환하는 소재. 포집과 전환 사이의 탈착·이송 단계를 줄인다. [#1]
+- CO2 메탄화(사바티에 반응) (CO2 methanation): CO2와 H2를 촉매 위에서 반응시켜 CH4와 H2O를 만드는 발열 반응(CO2 + 4H2 → CH4 + 2H2O). 대개 250~450 ℃에서 Ni·Ru 촉매를 쓰며, 재생 수소로 합성천연가스를 만드는 탄소 활용 경로다. [#1]
+- 전기화학적 CO2 환원(CO2RR) (electrochemical CO2 reduction): 전극에 전압을 걸어 공급한 전자와 양성자로 CO2를 CO·포름산·메탄·에틸렌 등으로 환원하는 반응. 생성물 분포는 촉매와 전해질·국부 pH·CO2 공급 조건에 크게 좌우된다. [#2]
+- 패러데이 효율 (Faradaic efficiency): 전기화학 반응에 흘린 전하 중 특정 생성물을 만드는 데 쓰인 전하의 비율. 생성물 선택도를 나타내는 대표 지표로, 전류밀도와 함께 보고해야 실용성을 판단할 수 있다. [#2]
+- 기체확산전극(GDE) (gas diffusion electrode): 기체 반응물이 다공성 층을 통해 촉매층까지 직접 확산하도록 만든 전극. 용액에 녹은 CO2만 쓰는 방식보다 물질전달 한계를 줄여 높은 전류밀도를 얻는다. [#2]
+- 다환방향족탄화수소(PAHs) (PAHs): 벤젠 고리가 두 개 이상 붙은 유기화합물로, 석탄·나무·연료의 불완전 연소로 주로 생긴다. 고리가 많은 종일수록 입자상에 많이 분배되고 벤조[a]피렌처럼 발암성이 강한 종이 포함된다. [#3]
+- 배출원 기여도 추정 (source apportionment): 측정한 오염물질 농도를 교통·연소·산업 등 배출원별 기여로 나누는 분석. 수용모델(PMF 등)이나 화학수송모델을 쓴다. [#3]
+- 초과 평생 발암위해도(ILCR) (incremental lifetime cancer risk): 특정 물질에 평생 노출됐을 때 추가로 암이 발생할 확률을 노출량과 발암 기울기 계수로 계산한 값. 보통 10^-6~10^-4 범위를 허용·주의 기준으로 해석한다. [#3]
+
+■ 함께 볼 논문 · 프리프린트
+#6 MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport — arXiv https://arxiv.org/abs/2612.50409
+#7 Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds — arXiv https://arxiv.org/abs/2612.51016
+#8 Effective climate simulations underpin AI-based ENSO prediction — arXiv https://arxiv.org/abs/2612.49687

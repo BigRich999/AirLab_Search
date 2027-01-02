@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:14+09:00",
+ "updated": "2027-01-02T23:03+09:00",
  "terms": [
   {
    "term": "4DEnVar",
@@ -183,9 +183,16 @@
   {
    "term": "aerosol mixing state",
    "ko": "에어로졸 혼합 상태",
-   "def": "입자 집단에서 화학 성분이 입자마다 어떻게 분포하는지를 나타내며, 모든 입자가 같은 조성이면 내부 혼합, 조성이 다른 입자가 섞여 있으면 외부 혼합이라 한다.",
+   "def": "여러 화학 성분이 입자 사이에 어떻게 나뉘어 있는지(각 성분이 따로 있는 외부 혼합, 한 입자에 섞인 내부 혼합)를 나타내는 특성. 흡습성·광흡수·구름응결핵 활성에 영향을 준다.",
    "first": "2026-12-07",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 6,
+     "t": "MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport",
+     "why": "바이오매스 연소 지역이 원격 해양보다 더 내부 혼합된 것으로 나타났고, 혼합 상태 가정의 영향을 시험하는 것이 모델의 목적",
+     "f": 0
+    },
     {
      "d": "2026-12-12",
      "n": 6,
@@ -1377,9 +1384,16 @@
   {
    "term": "cloud condensation nuclei",
    "ko": "구름응결핵(CCN)",
-   "def": "주어진 과포화도에서 수증기가 응결해 구름 방울로 자랄 수 있는 에어로졸 입자다. 크기와 화학 조성(흡습성)에 따라 활성화 여부가 정해지며, CCN 계수기로 과포화도별 수농도를 측정한다.",
+   "def": "주어진 과포화도에서 활성화해 구름 방울로 자랄 수 있는 에어로졸 입자. 크기와 흡습성(조성)에 따라 활성화 여부가 정해진다.",
    "first": "2026-12-12",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 7,
+     "t": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+     "why": "어떤 입자가 헤이즈로 남고 어떤 입자가 구름 방울이 되는지를 가르는 대상",
+     "f": 0
+    },
     {
      "d": "2026-12-21",
      "n": 4,
@@ -1495,10 +1509,17 @@
   },
   {
    "term": "co-benefit",
-   "ko": "공동편익(co-benefit)",
-   "def": "한 정책이 본래 목표 외에 부수적으로 가져오는 이익을 뜻한다. 온실가스 감축 대책이 같은 배출원의 대기오염물질도 함께 줄이는 경우가 대표적이다.",
+   "ko": "공편익",
+   "def": "한 정책이 원래 목표 외에 다른 분야에서도 이익을 주는 효과. 예를 들어 화석연료 감축은 온실가스와 함께 PM2.5·NOx를 줄여 건강 편익을 낸다.",
    "first": "2026-12-17",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 5,
+     "t": "Air pollution and climate change as interconnected threats to food security, public health, and sustainable cities in Bangladesh",
+     "why": "대기오염과 기후변화를 함께 다루는 관점의 틀로 보임",
+     "f": 0
+    },
     {
      "d": "2026-12-17",
      "n": 1,
@@ -1520,6 +1541,21 @@
      "t": "BVOC-aerosol-climate feedback in past, present and future",
      "why": "CO2 시비에 따른 LAI 증가가 BVOC 배출 변화의 가장 큰 요인이었고, CO2 반응을 포함한 민감도가 온도만 고려한 되먹임보다 크게 나와 둘을 구분해 정의함",
      "f": 0
+    }
+   ]
+  },
+  {
+   "term": "CO2 methanation",
+   "ko": "CO2 메탄화(사바티에 반응)",
+   "def": "CO2와 H2를 촉매 위에서 반응시켜 CH4와 H2O를 만드는 발열 반응(CO2 + 4H2 → CH4 + 2H2O). 대개 250~450 ℃에서 Ni·Ru 촉매를 쓰며, 재생 수소로 합성천연가스를 만드는 탄소 활용 경로다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 1,
+     "t": "Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor",
+     "why": "포집한 CO2를 전환하는 반응으로 보임",
+     "f": 1
     }
    ]
   },
@@ -2220,6 +2256,21 @@
    ]
   },
   {
+   "term": "dual function material",
+   "ko": "이중기능 소재(DFM)",
+   "def": "CO2 흡착점(알칼리·알칼리토 금속 산화물 등)과 촉매 활성점(Ni·Ru 등)을 한 소재에 담아, 흡착한 CO2를 같은 자리에서 H2와 반응시켜 연료로 전환하는 소재. 포집과 전환 사이의 탈착·이송 단계를 줄인다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 1,
+     "t": "Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor",
+     "why": "포집과 메탄화를 한 반응기에서 수행하게 하는 핵심 소재로 보임",
+     "f": 1
+    }
+   ]
+  },
+  {
    "term": "dust storm",
    "ko": "먼지 폭풍(dust storm)",
    "def": "강한 지표풍이 지표 먼지를 들어 올려 넓은 지역의 대기 광학두께를 크게 높이는 현상으로, 화성에서는 지역 폭풍이 전지구 규모로 합쳐지기도 한다.",
@@ -2336,6 +2387,21 @@
      "t": "Strong cloud-mediated aerosol cooling in TaiESM1 diagnosed using cloud radiative kernels and APRP decomposition",
      "why": "piClim-aer−piClim-control로 구한 단파 ERFaer −2.14 W m⁻²가 CMIP6에서 두 번째로 강해 TaiESM1의 약한 역사기간 온난화를 설명함",
      "f": 0
+    }
+   ]
+  },
+  {
+   "term": "electrochemical CO2 reduction",
+   "ko": "전기화학적 CO2 환원(CO2RR)",
+   "def": "전극에 전압을 걸어 공급한 전자와 양성자로 CO2를 CO·포름산·메탄·에틸렌 등으로 환원하는 반응. 생성물 분포는 촉매와 전해질·국부 pH·CO2 공급 조건에 크게 좌우된다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 2,
+     "t": "Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture",
+     "why": "다공성 탄소 촉매가 수행하는 대상 반응으로 보임",
+     "f": 1
     }
    ]
   },
@@ -2651,9 +2717,16 @@
   {
    "term": "ENSO",
    "ko": "엘니뇨-남방진동(ENSO)",
-   "def": "열대 태평양 해수면온도와 대기 순환이 결합해 2~7년 주기로 따뜻한 엘니뇨와 차가운 라니냐 상태를 오가는 현상으로, 전 지구 기후 변동의 가장 큰 연간 원천이다.",
+   "def": "열대 태평양 해수면 온도와 대기 순환이 수년 주기로 함께 변동하는 현상으로, 따뜻한 위상(엘니뇨)과 찬 위상(라니냐)이 번갈아 나타나 전 지구 기상에 영향을 준다.",
    "first": "2026-12-07",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 8,
+     "t": "Effective climate simulations underpin AI-based ENSO prediction",
+     "why": "AI 모델의 예측 대상",
+     "f": 0
+    },
     {
      "d": "2026-12-07",
      "n": 19,
@@ -2720,6 +2793,21 @@
      "t": "Expanding the Molecular Coverage for Characterizing Atmospheric Organic Aerosols via Real-Time Polarity-Switching Extractive Electrospray Ionization Coupled to Orbitrap Mass Spectrometry",
      "why": "유기 에어로졸을 실시간·광범위하게 측정하기 위해 쓴 이온화 기법",
      "f": 0
+    }
+   ]
+  },
+  {
+   "term": "Faradaic efficiency",
+   "ko": "패러데이 효율",
+   "def": "전기화학 반응에 흘린 전하 중 특정 생성물을 만드는 데 쓰인 전하의 비율. 생성물 선택도를 나타내는 대표 지표로, 전류밀도와 함께 보고해야 실용성을 판단할 수 있다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 2,
+     "t": "Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture",
+     "why": "C1 생성물 선택도를 비교하는 기본 지표로 보임",
+     "f": 1
     }
    ]
   },
@@ -2891,6 +2979,21 @@
      "t": "Gap filling and surface-informed adjustment of daily TROPOMI tropospheric NO2 columns over Paris",
      "why": "구름 등으로 생긴 일별 NO2 칼럼의 빈 구간을 메우려는 연구의 핵심 절차로 보임",
      "f": 0
+    }
+   ]
+  },
+  {
+   "term": "gas diffusion electrode",
+   "ko": "기체확산전극(GDE)",
+   "def": "기체 반응물이 다공성 층을 통해 촉매층까지 직접 확산하도록 만든 전극. 용액에 녹은 CO2만 쓰는 방식보다 물질전달 한계를 줄여 높은 전류밀도를 얻는다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 2,
+     "t": "Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture",
+     "why": "제목의 전극 구조(electrode architecture) 논의와 관련될 것으로 보임",
+     "f": 1
     }
    ]
   },
@@ -3454,6 +3557,21 @@
    ]
   },
   {
+   "term": "incremental lifetime cancer risk",
+   "ko": "초과 평생 발암위해도(ILCR)",
+   "def": "특정 물질에 평생 노출됐을 때 추가로 암이 발생할 확률을 노출량과 발암 기울기 계수로 계산한 값. 보통 10^-6~10^-4 범위를 허용·주의 기준으로 해석한다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 3,
+     "t": "PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk",
+     "why": "흡입 발암위해 평가에 쓰였을 가능성이 있는 지표로 보임(원문 확인 필요)",
+     "f": 0
+    }
+   ]
+  },
+  {
    "term": "indoor air quality",
    "ko": "실내 공기질",
    "def": "주거·사무 공간 등 실내 공기 중 오염물질 농도 상태로, 실내 배출원·환기·실외 유입의 영향을 함께 받는다.",
@@ -3715,6 +3833,21 @@
    ]
   },
   {
+   "term": "Köhler theory",
+   "ko": "쾰러 이론",
+   "def": "용질 효과(라울 법칙)와 곡률 효과(켈빈 효과)를 합쳐, 에어로졸 입자 위 평형 수증기 과포화도를 입자 크기의 함수로 나타내는 이론. 곡선의 최댓값이 활성화에 필요한 임계 과포화도다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 7,
+     "t": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+     "why": "평균 과포화도가 이 임계값보다 낮은데도 활성화가 일어나는 현상을 다루는 기준",
+     "f": 0
+    }
+   ]
+  },
+  {
    "term": "Lagrangian data assimilation",
    "ko": "라그랑주 자료동화",
    "def": "표류부이·풍선처럼 흐름을 따라 움직이는 관측체의 위치 궤적을 직접 관측으로 삼아 유속장 등 모델 상태를 보정하는 자료동화 방법이다. 궤적이 지나간 경로 주변의 흐름 정보를 제공한다.",
@@ -3732,9 +3865,16 @@
   {
    "term": "Lagrangian transport model",
    "ko": "라그랑주 수송 모델",
-   "def": "공기 덩어리를 대표하는 입자들을 바람장을 따라 추적해 물질 수송을 계산하는 모델이다. 수용점에서 시간을 거꾸로 입자를 풀어 발자국(배출 민감도)을 구할 수 있으며 STILT·FLEXPART가 대표적이다.",
+   "def": "고정 격자에서 농도를 계산하는 대신 공기 덩어리나 입자를 바람을 따라 이동시키며 추적하는 수송 방식. 기원·이력 추적에 유리하다.",
    "first": "2026-12-18",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 6,
+     "t": "MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport",
+     "why": "질량 플럭스에 맞춘 속도로 계산 입자를 이동시켜 입자 수 편차를 크게 줄임",
+     "f": 0
+    },
     {
      "d": "2026-12-18",
      "n": 2,
@@ -3792,6 +3932,21 @@
      "n": 12,
      "t": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
      "why": "모델 용량만 바꿔도 선택 정확 일치가 0.972에서 0.722로 떨어져, 결정론적 보조장치의 필요성이 모델 용량에 좌우됨을 보여준 변수다.",
+     "f": 0
+    }
+   ]
+  },
+  {
+   "term": "large-eddy simulation",
+   "ko": "큰에디모사(LES)",
+   "def": "난류의 큰 소용돌이는 직접 계산하고 격자보다 작은 규모만 모수화하는 수치 모사 기법. 경계층·구름의 난류 구조를 수십 m 해상도로 재현한다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 7,
+     "t": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+     "why": "챔버 실험과 함께 과포화 요동 통계를 얻는 데 쓰임",
      "f": 0
     }
    ]
@@ -5063,10 +5218,17 @@
   },
   {
    "term": "PAHs",
-   "ko": "다환방향족탄화수소",
-   "def": "벤젠 고리가 둘 이상 붙은 방향족 탄화수소 화합물군. 화석연료·바이오매스의 불완전 연소로 생성되며 벤조[a]피렌처럼 발암성이 큰 물질을 포함해 대기 입자의 주요 독성 성분으로 관리된다.",
+   "ko": "다환방향족탄화수소(PAHs)",
+   "def": "벤젠 고리가 두 개 이상 붙은 유기화합물로, 석탄·나무·연료의 불완전 연소로 주로 생긴다. 고리가 많은 종일수록 입자상에 많이 분배되고 벤조[a]피렌처럼 발암성이 강한 종이 포함된다.",
    "first": "2027-01-01",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 3,
+     "t": "PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk",
+     "why": "PM2.5에 결합한 분석 대상 물질로 보임",
+     "f": 0
+    },
     {
      "d": "2027-01-01",
      "n": 8,
@@ -5093,10 +5255,17 @@
   },
   {
    "term": "particle-resolved aerosol model",
-   "ko": "입자 분해 에어로졸 모델",
-   "def": "PartMC-MOSAIC처럼 수많은 개별 입자의 크기와 조성을 확률적으로 추적해 혼합상태를 직접 모의하는 고비용 에어로졸 모델이다.",
+   "ko": "입자분해 에어로졸 모델",
+   "def": "에어로졸을 크기 구간이나 모드로 묶지 않고 대표 계산 입자 각각의 크기와 화학 조성을 따로 추적하는 모델. 혼합 상태를 가정 없이 모의할 수 있지만 계산 비용이 크다.",
    "first": "2026-12-08",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 6,
+     "t": "MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport",
+     "why": "PartMC-MOSAIC를 전 지구 모델에 결합한 핵심 구성 요소",
+     "f": 0
+    },
     {
      "d": "2026-12-08",
      "n": 14,
@@ -6220,6 +6389,21 @@
    ]
   },
   {
+   "term": "sea-salt fraction",
+   "ko": "해염 기원 분율",
+   "def": "강수나 에어로졸 속 이온 중 해수에서 온 부분의 비율로, 보통 Na+ 등 기준 이온과 해수 이온비를 써서 계산한다. 나머지(비해염 성분)를 인위·토양 기원으로 해석하는 출발점이 된다.",
+   "first": "2027-01-02",
+   "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 4,
+     "t": "Atmospheric wet deposition to coastal Bohai Rim ecosystems: An 11-year in situ record of precipitation chemistry, trends, and source apportionment",
+     "why": "연안 강수의 배출원 구분에 쓰였을 가능성이 있는 개념으로 보임(원문 확인 필요)",
+     "f": 0
+    }
+   ]
+  },
+  {
    "term": "seasonal forecasting",
    "ko": "계절 예측",
    "def": "해양·지면·해빙 등 느린 구성요소의 기억을 이용해 수 주~수 개월 앞의 기후 상태를 확률적으로 예측하는 것이다.",
@@ -6591,10 +6775,17 @@
   },
   {
    "term": "source apportionment",
-   "ko": "배출원 기여도 분석",
-   "def": "측정되거나 모의된 오염물질 농도를 배출원(부문·지역)별 기여로 나누는 분석이다. 관측 기반 수용모델(PMF 등)과 화학수송모델 기반 방법(감축 실험·태깅)으로 나뉘며, 방법에 따라 기여의 정의가 다르다.",
+   "ko": "배출원 기여도 추정",
+   "def": "측정한 오염물질 농도를 교통·연소·산업 등 배출원별 기여로 나누는 분석. 수용모델(PMF 등)이나 화학수송모델을 쓴다.",
    "first": "2026-12-07",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 3,
+     "t": "PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk",
+     "why": "PAH의 계절별 배출원 구분에 쓰인 것으로 보임",
+     "f": 0
+    },
     {
      "d": "2026-12-29",
      "n": 1,
@@ -6797,10 +6988,17 @@
   },
   {
    "term": "spring predictability barrier",
-   "ko": "봄철 예측 장벽",
-   "def": "북반구 봄에 ENSO 상태의 지속성이 급격히 떨어져, 봄 이전의 관측으로 여름 이후 ENSO 상태를 예측하기 어려운 현상이다. 몬순 등 ENSO와 연결된 계절 예보의 기술을 제한한다.",
+   "ko": "봄철 예측성 장벽",
+   "def": "북반구 봄을 지나는 ENSO 예측의 성능이 급격히 떨어지는 현상. 봄철에 열대 해양-대기 결합이 약하고 작은 교란에 민감해지는 것이 원인으로 꼽힌다.",
    "first": "2026-12-07",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 8,
+     "t": "Effective climate simulations underpin AI-based ENSO prediction",
+     "why": "상위 3개 모의로 학습한 모델이 이 장벽을 넘는 장기 예측 성능을 유지",
+     "f": 0
+    },
     {
      "d": "2026-12-30",
      "n": 4,
@@ -7356,10 +7554,17 @@
   },
   {
    "term": "transfer learning",
-   "ko": "전이학습(transfer learning)",
-   "def": "한 과제나 자료에서 학습한 모델의 가중치·표현을 다른 관련 과제나 자료에 재사용하고 필요하면 일부 층만 추가 학습하는 기법이다.",
+   "ko": "전이학습",
+   "def": "한 자료(원천 영역)에서 학습한 모델의 지식을 다른 자료(목표 영역)에 옮겨 쓰는 기계학습 방식. 목표 자료가 적을 때 성능을 높인다.",
    "first": "2026-12-14",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 8,
+     "t": "Effective climate simulations underpin AI-based ENSO prediction",
+     "why": "기후모의로 학습한 지식이 관측 기후로 얼마나 옮겨지는지가 연구의 핵심 질문",
+     "f": 0
+    },
     {
      "d": "2026-12-14",
      "n": 9,
@@ -7780,10 +7985,17 @@
   },
   {
    "term": "wet deposition",
-   "ko": "습식침적(wet deposition)",
-   "def": "구름 속 응결·빙정 과정(rainout)이나 낙하하는 빗방울·눈송이의 포획(washout)으로 대기 중 입자·기체가 강수와 함께 지표로 제거되는 과정이다. 강수 발생과 세기, 입자 크기·용해도에 좌우된다.",
+   "ko": "습식 침적",
+   "def": "대기 중 기체·입자 오염물질이 비·눈·안개 등 강수에 녹거나 포획돼 지표로 제거되는 과정. 구름 내 세정과 구름 아래 세정으로 나뉘며, 건식 침적과 함께 대기 물질의 주요 제거 경로다.",
    "first": "2026-12-17",
    "papers": [
+    {
+     "d": "2027-01-02",
+     "n": 4,
+     "t": "Atmospheric wet deposition to coastal Bohai Rim ecosystems: An 11-year in situ record of precipitation chemistry, trends, and source apportionment",
+     "why": "11년 관측의 대상 과정으로 보임",
+     "f": 0
+    },
     {
      "d": "2026-12-17",
      "n": 11,

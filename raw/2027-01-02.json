@@ -12,9 +12,61 @@
     "Crossref(2114)",
     "arXiv(100)"
    ]
+  },
+  {
+   "at": "2027-01-02T22:57+09:00",
+   "fetched": 549,
+   "new": 33,
+   "added": 2,
+   "via": [
+    "Crossref(2147)",
+    "arXiv(100)"
+   ]
   }
  ],
  "items": [
+  {
+   "id": "10.1016/j.ccst.2026.100744",
+   "category": "대기환경",
+   "score": 12.6,
+   "score_atmos": 0.0,
+   "score_ai": 0.0,
+   "terms_atmos": [],
+   "terms_ai": [],
+   "title": "Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor",
+   "authors": [
+    "Jon A. Onrubia-Calvo",
+    "E. Gómez-Bravo",
+    "Unai De-La-Torre",
+    "Beñat Pereda-Ayo",
+    "José A. González-Marcos",
+    "Juan R. González-Velasco"
+   ],
+   "journal": "Carbon Capture Science & Technology",
+   "journal_abbr": "CCST",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pub_date": "2027-01-01",
+   "created": "2027-01-01",
+   "doi": "10.1016/j.ccst.2026.100744",
+   "doi_url": "https://doi.org/10.1016/j.ccst.2026.100744",
+   "url": "https://doi.org/10.1016/j.ccst.2026.100744",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": null,
+   "sub_label": null,
+   "is_oa": true,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": true,
+   "score_focus": 5.4,
+   "terms_focus": [
+    "co2 capture"
+   ]
+  },
   {
    "id": "10.1016/j.fuel.2026.142933",
    "category": "대기환경",
@@ -137,6 +189,46 @@
    "oa_landing": null,
    "proxy_url": "http://libproxy.jnu.ac.kr/_Lib_Proxy_Url/https://doi.org/10.1016/j.envpol.2026.129854",
    "sub_url": "https://doi.org/10.1016/j.envpol.2026.129854",
+   "sub_label": "🏛️ ScienceDirect (전남대 계정)",
+   "is_oa": false,
+   "has_abstract": false,
+   "abstract_source": null,
+   "preprint": false,
+   "source": "crossref",
+   "focus": false,
+   "score_focus": 0.0,
+   "terms_focus": []
+  },
+  {
+   "id": "10.1016/j.scitotenv.2026.182488",
+   "category": "대기환경",
+   "score": 5.5,
+   "score_atmos": 4.5,
+   "score_ai": 0.0,
+   "terms_atmos": [
+    "air pollution"
+   ],
+   "terms_ai": [],
+   "title": "Air pollution and climate change as interconnected threats to food security, public health, and sustainable cities in Bangladesh",
+   "authors": [
+    "Israt Jahan",
+    "Muhammad Nurul Huda",
+    "Fatema-Tuz-Zohora",
+    "Mohammad Harun-Ur-Rashid"
+   ],
+   "journal": "Science of the Total Environment",
+   "journal_abbr": "STOTEN",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pub_date": "2027-01-01",
+   "created": "2027-01-02",
+   "doi": "10.1016/j.scitotenv.2026.182488",
+   "doi_url": "https://doi.org/10.1016/j.scitotenv.2026.182488",
+   "url": "https://doi.org/10.1016/j.scitotenv.2026.182488",
+   "pdf_url": null,
+   "oa_landing": null,
+   "proxy_url": null,
+   "sub_url": "https://doi.org/10.1016/j.scitotenv.2026.182488",
    "sub_label": "🏛️ ScienceDirect (전남대 계정)",
    "is_oa": false,
    "has_abstract": false,
@@ -279,23 +371,23 @@
    "terms_focus": []
   }
  ],
- "window": "2027-01-01 05:29 ~ 2027-01-02 05:49 (KST, 신규 등록 기준)",
+ "window": "2027-01-01 05:29 ~ 2027-01-02 22:57 (KST, 신규 등록 기준)",
  "counts": {
-  "fetchedNew": 33,
-  "journals": 3,
+  "fetchedNew": 66,
+  "journals": 5,
   "preprints": 3,
-  "noAbstract": 3,
-  "focus": 1
+  "noAbstract": 5,
+  "focus": 2
  },
  "access": {
   "unpaywall": false,
-  "institution_proxy": true,
+  "institution_proxy": false,
   "sciencedirect": true,
   "acs": false,
-  "elsevier": true,
+  "elsevier": false,
   "springer_nature": false,
   "wiley": false,
   "ams": false
  },
- "generatedAt": "2027-01-02T05:49+09:00"
+ "generatedAt": "2027-01-02T22:57+09:00"
 }

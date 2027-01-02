@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T03:14+09:00",
+ "updated": "2027-01-02T23:03+09:00",
  "recentWeeks": 4,
  "baselineWeeks": 12,
- "recentN": 175,
+ "recentN": 180,
  "baseN": 767,
  "weekly": [
   {
@@ -98,7 +98,7 @@
   {
    "week": "2026-W53",
    "AI×대기환경": 0,
-   "대기환경": 12,
+   "대기환경": 17,
    "AI×환경(벤치마킹)": 6
   }
  ],
@@ -109,7 +109,7 @@
   },
   {
    "term": "pm2.5",
-   "n": 25
+   "n": 26
   },
   {
    "term": "machine learning",
@@ -128,6 +128,14 @@
    "n": 13
   },
   {
+   "term": "source apportionment",
+   "n": 11
+  },
+  {
+   "term": "air pollution",
+   "n": 10
+  },
+  {
    "term": "black carbon",
    "n": 10
   },
@@ -141,14 +149,6 @@
   },
   {
    "term": "artificial intelligence",
-   "n": 9
-  },
-  {
-   "term": "source apportionment",
-   "n": 9
-  },
-  {
-   "term": "air pollution",
    "n": 9
   },
   {
@@ -169,91 +169,91 @@
    "term": "carbon capture",
    "recent": 4,
    "base": 0,
-   "ratio": 21.82
+   "ratio": 21.22
   },
   {
    "term": "ammonia",
    "recent": 9,
    "base": 11,
-   "ratio": 3.64
+   "ratio": 3.54
   },
   {
    "term": "atmospheric oxidation",
    "recent": 4,
    "base": 5,
-   "ratio": 3.64
+   "ratio": 3.54
   },
   {
    "term": "tree ensemble (rf/gbm)",
    "recent": 8,
    "base": 13,
-   "ratio": 2.81
+   "ratio": 2.73
   },
   {
    "term": "geos-chem",
    "recent": 4,
    "base": 7,
-   "ratio": 2.73
+   "ratio": 2.65
   },
   {
    "term": "emission inventory",
    "recent": 3,
    "base": 6,
-   "ratio": 2.49
+   "ratio": 2.42
   },
   {
    "term": "satellite retrieval",
    "recent": 3,
    "base": 6,
-   "ratio": 2.49
+   "ratio": 2.42
   },
   {
    "term": "health impact",
    "recent": 3,
    "base": 7,
-   "ratio": 2.18
+   "ratio": 2.12
   },
   {
    "term": "black carbon",
    "recent": 10,
    "base": 23,
-   "ratio": 2.0
+   "ratio": 1.94
   },
   {
    "term": "greenhouse gas",
    "recent": 8,
    "base": 19,
-   "ratio": 1.96
+   "ratio": 1.91
   },
   {
    "term": "new particle formation",
    "recent": 7,
    "base": 17,
-   "ratio": 1.94
+   "ratio": 1.89
   },
   {
    "term": "haze",
    "recent": 6,
    "base": 15,
-   "ratio": 1.91
+   "ratio": 1.86
   },
   {
    "term": "atmospheric chemistry",
    "recent": 5,
    "base": 13,
-   "ratio": 1.87
+   "ratio": 1.82
   },
   {
    "term": "ultrafine particle",
    "recent": 3,
    "base": 9,
-   "ratio": 1.75
+   "ratio": 1.7
   },
   {
    "term": "so2",
    "recent": 3,
    "base": 10,
-   "ratio": 1.59
+   "ratio": 1.54
   }
  ],
  "aiMethods": [
@@ -317,7 +317,7 @@
   },
   {
    "j": "Environ. Pollut.",
-   "n": 21
+   "n": 22
   },
   {
    "j": "Atmos. Environ.",
@@ -342,14 +342,30 @@
   {
    "j": "Atmos. Res.",
    "n": 8
+  },
+  {
+   "j": "STOTEN",
+   "n": 1
+  },
+  {
+   "j": "CCST",
+   "n": 1
+  },
+  {
+   "j": "Fuel",
+   "n": 1
+  },
+  {
+   "j": "Atmos. Pollut. Res.",
+   "n": 1
   }
  ],
  "categories": {
   "AI×대기환경": 7,
-  "대기환경": 139,
+  "대기환경": 144,
   "AI×환경(벤치마킹)": 29
  },
- "focusN": 13,
+ "focusN": 15,
  "focusTerms": [
   {
    "term": "carbon capture",
@@ -376,6 +392,14 @@
    "n": 2
   },
   {
+   "term": "co2 capture",
+   "n": 1
+  },
+  {
+   "term": "co2 reduction",
+   "n": 1
+  },
+  {
    "term": "emission reduction",
    "n": 1
   },
@@ -389,14 +413,6 @@
   },
   {
    "term": "nh3 conversion",
-   "n": 1
-  },
-  {
-   "term": "simultaneous removal",
-   "n": 1
-  },
-  {
-   "term": "decarbonisation",
    "n": 1
   }
  ]

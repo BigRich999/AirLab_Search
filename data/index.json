@@ -1,11 +1,34 @@
 {
- "updated": "2027-01-02T03:14+09:00",
+ "updated": "2027-01-02T23:03+09:00",
  "categories": [
   "AI×대기환경",
   "대기환경",
   "AI×환경(벤치마킹)"
  ],
  "dates": [
+  {
+   "date": "2027-01-02",
+   "headline": "🎯 CO2 포집-메탄화 이중기능 소재·다공성 탄소 CO2 전환 촉매, 건조 도시 PAH 위해성, 입자분해 전 지구 에어로졸 모델 등 8편",
+   "counts": {
+    "journals": 5,
+    "preprints": 3,
+    "detailed": 8,
+    "titleOnly": 0,
+    "fetchedNew": 66,
+    "byCategory": {
+     "AI×대기환경": 0,
+     "대기환경": 5,
+     "AI×환경(벤치마킹)": 0
+    },
+    "focus": 2,
+    "fulltext": 0
+   },
+   "top": [
+    "Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor",
+    "Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture",
+    "PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk"
+   ]
+  },
   {
    "date": "2027-01-01",
    "headline": "다성분 VOC 산화·NOx-염소계 VOC 동시 제거 촉매, 배출 지식 LLM 에이전트, 대체연료 오존생성잠재력 등 15편",
@@ -631,8 +654,8 @@
   }
  ],
  "totals": {
-  "published": 230,
-  "catalog": 997,
-  "days": 26
+  "published": 238,
+  "catalog": 1005,
+  "days": 27
  }
 }

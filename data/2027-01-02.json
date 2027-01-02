@@ -1,0 +1,702 @@
+{
+ "date": "2027-01-02",
+ "window": "2027-01-01 05:29 ~ 2027-01-02 22:57 (KST, 신규 등록 기준)",
+ "source": "Crossref + arXiv",
+ "generatedAt": "2027-01-02T23:03+09:00",
+ "headline": "🎯 CO2 포집-메탄화 이중기능 소재·다공성 탄소 CO2 전환 촉매, 건조 도시 PAH 위해성, 입자분해 전 지구 에어로졸 모델 등 8편",
+ "trends": [
+  "🎯 연구 초점(탄소저감): 페로브스카이트 유래 이중기능 소재로 CO2 포집과 메탄화를 한 반응기에서 수행하는 운전 창 탐색 [1], 다공성 탄소 전기촉매의 CO2→C1 전환 활성점·세공·전극 구조 재검토 [2] — 두 편 모두 초록 미확보",
+  "PM2.5와 강수의 장기·계절 화학 특성과 배출원 추정: 북서 중국 건조 도시의 PM2.5 결합 PAH 계절 변화·배출원·흡입 발암위해 [3], 보하이 연안 11년 습식 침적 기록 [4] (초록 미확보)",
+  "대기오염·기후변화의 복합 영향: 방글라데시의 식량안보·보건·도시 지속가능성 위협을 함께 다룬 연구 [5] (초록 미확보)",
+  "에어로졸-구름 미세물리 프리프린트: 입자 하나하나의 조성을 추적하는 전 지구 입자분해 모델 MPAS-PartMC [6], 약한 강제 구름에서 과포화 요동이 만드는 액적 활성화를 장벽 넘기로 해석 [7]",
+  "AI 기후예측의 학습자료 설계: 21개 기후모의 중 기여도 높은 3개만으로 전체 아카이브의 ENSO 예측 성능을 회복 [8]"
+ ],
+ "aiWatch": "ENSO 예측 프리프린트 [8]는 학습자료를 '양'이 아니라 관측에 옮겨지는 예측 정보의 '기여도'로 골라, 상위 3개 모의만으로 21개 전체와 같은 장기 예측 성능을 냈다고 보고했습니다. 대기질 예측에서도 여러 배출 시나리오·모델 출력 중 관측 제약으로 기여도가 큰 자료를 가려 학습시키는 설계로 옮겨 볼 만합니다.",
+ "counts": {
+  "journals": 5,
+  "preprints": 3,
+  "detailed": 8,
+  "titleOnly": 0,
+  "fetchedNew": 66,
+  "byCategory": {
+   "AI×대기환경": 0,
+   "대기환경": 5,
+   "AI×환경(벤치마킹)": 0
+  },
+  "focus": 2,
+  "fulltext": 0
+ },
+ "access": {
+  "unpaywall": false,
+  "institution_proxy": false,
+  "sciencedirect": true,
+  "acs": false,
+  "elsevier": false,
+  "springer_nature": false,
+  "wiley": false,
+  "ams": false
+ },
+ "items": [
+  {
+   "id": "10.1016/j.ccst.2026.100744",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Integrated CO2 Capture and Methanation over Perovskite-Derived Dual Function Material: Parametric Optimization and Operating-Window Identification in a Bench-Scale Fixed-Bed Reactor",
+   "authors": [
+    "Jon A. Onrubia-Calvo",
+    "E. Gómez-Bravo",
+    "Unai De-La-Torre",
+    "Beñat Pereda-Ayo",
+    "José A. González-Marcos",
+    "Juan R. González-Velasco"
+   ],
+   "journal": "Carbon Capture Science & Technology",
+   "journalAbbr": "CCST",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pubDate": "2027-01-01",
+   "created": "2027-01-01",
+   "doi": "10.1016/j.ccst.2026.100744",
+   "doiUrl": "https://doi.org/10.1016/j.ccst.2026.100744",
+   "url": "https://doi.org/10.1016/j.ccst.2026.100744",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": true,
+   "termsFocus": [
+    "co2 capture"
+   ],
+   "isOA": true,
+   "hasAbstract": false,
+   "score": 12.6,
+   "termsAtmos": [],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 1,
+   "summary": {
+    "oneLiner": "페로브스카이트 유래 이중기능 소재로 CO2 포집-메탄화 통합 공정의 운전 조건 최적화(초록 미확보)",
+    "question": "제목상 페로브스카이트에서 유도한 이중기능 소재(DFM)로 CO2 포집과 메탄화를 한 고정층에서 연속 수행할 때, 어떤 운전 변수 조합에서 성능이 안정적으로 나오는지(운전 창)를 찾으려는 것으로 보임",
+    "dataMethod": "제목상 벤치 규모 고정층 반응기에서 온도·유량·가스 조성 등 운전 변수를 바꿔 가며 포집-메탄화 성능을 평가하는 매개변수 최적화 실험으로 보임. 소재 조성·평가 지표·사이클 수는 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "🎯 포집-전환 통합(ICCM)은 CO2 탈착·압축·수송 단계를 줄여 배가스 CO2 활용 비용을 낮출 수 있는 방식. 원문에서 포집·메탄화 단계 전환 시 CO2 전환율과 CH4 선택도, 실제 배가스에 있는 O2·수분·SO2 공존 시 활성 저하, 반복 사이클 내구성, 필요한 H2 양을 확인해 현장 적용 가능성을 판단할 것",
+    "basis": "title",
+    "discuss": [
+     "포집 단계와 메탄화 단계의 최적 온도가 다를 때, 하나의 온도로 두 단계를 운전하는 것과 온도를 바꾸는 것 중 어느 쪽이 현장에서 유리할까?",
+     "실제 배가스의 O2가 DFM의 금속 활성점을 산화시킨다면, 소재 설계와 공정 운전 중 어느 쪽에서 먼저 해결해야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "dual function material",
+     "ko": "이중기능 소재(DFM)",
+     "def": "CO2 흡착점(알칼리·알칼리토 금속 산화물 등)과 촉매 활성점(Ni·Ru 등)을 한 소재에 담아, 흡착한 CO2를 같은 자리에서 H2와 반응시켜 연료로 전환하는 소재. 포집과 전환 사이의 탈착·이송 단계를 줄인다.",
+     "why": "포집과 메탄화를 한 반응기에서 수행하게 하는 핵심 소재로 보임"
+    },
+    {
+     "term": "CO2 methanation",
+     "ko": "CO2 메탄화(사바티에 반응)",
+     "def": "CO2와 H2를 촉매 위에서 반응시켜 CH4와 H2O를 만드는 발열 반응(CO2 + 4H2 → CH4 + 2H2O). 대개 250~450 ℃에서 Ni·Ru 촉매를 쓰며, 재생 수소로 합성천연가스를 만드는 탄소 활용 경로다.",
+     "why": "포집한 CO2를 전환하는 반응으로 보임"
+    }
+   ],
+   "tags": [
+    "co2 capture",
+    "co2 methanation",
+    "dual function material",
+    "perovskite",
+    "fixed-bed reactor"
+   ],
+   "n": 1,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.fuel.2026.142933",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Porous carbon electrocatalysts for CO2 reduction to C1 products: A critical reassessment of active sites, pore microenvironments and electrode architecture",
+   "authors": [
+    "Mathivanan Durai",
+    "Lalitha Gnanasekaran",
+    "Dharani Shanmugapriya",
+    "Sivalingam Gopi",
+    "Ramkumar Vanaraj"
+   ],
+   "journal": "Fuel",
+   "journalAbbr": "Fuel",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pubDate": "2027-04-01",
+   "created": "2027-01-01",
+   "doi": "10.1016/j.fuel.2026.142933",
+   "doiUrl": "https://doi.org/10.1016/j.fuel.2026.142933",
+   "url": "https://doi.org/10.1016/j.fuel.2026.142933",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": "http://libproxy.jnu.ac.kr/_Lib_Proxy_Url/https://doi.org/10.1016/j.fuel.2026.142933",
+   "subUrl": "https://doi.org/10.1016/j.fuel.2026.142933",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": true,
+   "termsFocus": [
+    "co2 reduction"
+   ],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 11.6,
+   "termsAtmos": [],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 2,
+   "summary": {
+    "oneLiner": "다공성 탄소 전기촉매의 CO2→C1 환원 활성점·세공 미세환경·전극 구조를 비판적으로 재검토(초록 미확보)",
+    "question": "제목상 다공성 탄소 기반 전기촉매로 CO2를 CO·포름산 등 C1 생성물로 환원할 때, 성능을 좌우한다고 알려진 활성점·세공 미세환경·전극 구조에 대한 기존 해석을 비판적으로 다시 평가하려는 리뷰로 보임",
+    "dataMethod": "제목상 기존 문헌을 종합·재해석하는 비판적 리뷰로 보임. 다룬 촉매 종류(헤테로원자 도핑, 단일원자 촉매 등 여부)와 평가 기준은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "🎯 전기화학 CO2 전환은 재생전력으로 배출 CO2를 원료화하는 탄소저감 경로. 원문에서 실험실 지표(패러데이 효율)와 현장 지표(전류밀도·장기 안정성·배가스 수준 저농도 CO2 적용성)의 간극, 그리고 활성점 주장이 어떤 근거로 재검토됐는지 확인할 것",
+    "basis": "title",
+    "discuss": [
+     "탄소 촉매의 활성점을 '도핑된 헤테로원자' 때문이라고 할 때, 미량 금속 불순물의 기여를 어떻게 배제할 수 있을까?",
+     "배가스처럼 CO2 농도가 10~15%인 원료를 직접 환원하려면 세공 구조와 전극 설계에서 무엇이 달라져야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "electrochemical CO2 reduction",
+     "ko": "전기화학적 CO2 환원(CO2RR)",
+     "def": "전극에 전압을 걸어 공급한 전자와 양성자로 CO2를 CO·포름산·메탄·에틸렌 등으로 환원하는 반응. 생성물 분포는 촉매와 전해질·국부 pH·CO2 공급 조건에 크게 좌우된다.",
+     "why": "다공성 탄소 촉매가 수행하는 대상 반응으로 보임"
+    },
+    {
+     "term": "Faradaic efficiency",
+     "ko": "패러데이 효율",
+     "def": "전기화학 반응에 흘린 전하 중 특정 생성물을 만드는 데 쓰인 전하의 비율. 생성물 선택도를 나타내는 대표 지표로, 전류밀도와 함께 보고해야 실용성을 판단할 수 있다.",
+     "why": "C1 생성물 선택도를 비교하는 기본 지표로 보임"
+    },
+    {
+     "term": "gas diffusion electrode",
+     "ko": "기체확산전극(GDE)",
+     "def": "기체 반응물이 다공성 층을 통해 촉매층까지 직접 확산하도록 만든 전극. 용액에 녹은 CO2만 쓰는 방식보다 물질전달 한계를 줄여 높은 전류밀도를 얻는다.",
+     "why": "제목의 전극 구조(electrode architecture) 논의와 관련될 것으로 보임"
+    }
+   ],
+   "tags": [
+    "co2 electroreduction",
+    "porous carbon",
+    "electrocatalysis",
+    "review",
+    "carbon utilization"
+   ],
+   "n": 2,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.apr.2026.103335",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "PM2.5-bound polycyclic aromatic hydrocarbons in an arid city of Northwest China: Seasonal variations, source apportionment, and inhalation cancer risk",
+   "authors": [
+    "Huijun Zheng",
+    "Shichang Kang",
+    "Hui Liu",
+    "Quanlian Li",
+    "Xiaoling Zhong",
+    "Pengfei Chen"
+   ],
+   "journal": "Atmospheric Pollution Research",
+   "journalAbbr": "Atmos. Pollut. Res.",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pubDate": "2027-01-01",
+   "created": "2027-01-01",
+   "doi": "10.1016/j.apr.2026.103335",
+   "doiUrl": "https://doi.org/10.1016/j.apr.2026.103335",
+   "url": "https://doi.org/10.1016/j.apr.2026.103335",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": "http://libproxy.jnu.ac.kr/_Lib_Proxy_Url/https://doi.org/10.1016/j.apr.2026.103335",
+   "subUrl": "https://doi.org/10.1016/j.apr.2026.103335",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 11.5,
+   "termsAtmos": [
+    "china",
+    "pm2.5",
+    "source apportionment"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 3,
+   "summary": {
+    "oneLiner": "북서 중국 건조 도시 PM2.5 결합 PAH의 계절 변화·배출원·흡입 발암위해 평가(초록 미확보)",
+    "question": "제목상 북서 중국 건조 도시에서 PM2.5에 결합한 다환방향족탄화수소(PAHs)의 계절별 농도 변화, 배출원, 흡입에 따른 발암 위해를 평가하려는 것으로 보임",
+    "dataMethod": "제목상 PM2.5 시료의 PAH 분석, 배출원 추정(source apportionment), 흡입 발암위해 평가를 결합한 것으로 보임. 측정 기간·지점·배출원 추정 기법(진단비·PMF 등)은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "난방기 석탄 연소와 사막 먼지가 겹치는 건조 도시는 PAH 배출원이 계절에 따라 크게 바뀌는 사례. 원문에서 계절별 주요 배출원 기여와 발암위해를 가장 크게 만든 배출원을 확인하면, 어떤 배출원 저감이 위해도를 가장 많이 낮추는지 판단하는 근거로 쓸 수 있음",
+    "basis": "title",
+    "discuss": [
+     "PAH 진단비는 대기 중 광분해로 값이 바뀔 수 있는데, 건조·강한 일사 환경에서 배출원 판정을 얼마나 믿을 수 있을까?",
+     "농도 기준 배출원 기여와 발암위해 기준 배출원 기여가 다를 때, 저감 우선순위는 어느 쪽에 맞춰야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "PAHs",
+     "ko": "다환방향족탄화수소(PAHs)",
+     "def": "벤젠 고리가 두 개 이상 붙은 유기화합물로, 석탄·나무·연료의 불완전 연소로 주로 생긴다. 고리가 많은 종일수록 입자상에 많이 분배되고 벤조[a]피렌처럼 발암성이 강한 종이 포함된다.",
+     "why": "PM2.5에 결합한 분석 대상 물질로 보임"
+    },
+    {
+     "term": "source apportionment",
+     "ko": "배출원 기여도 추정",
+     "def": "측정한 오염물질 농도를 교통·연소·산업 등 배출원별 기여로 나누는 분석. 수용모델(PMF 등)이나 화학수송모델을 쓴다.",
+     "why": "PAH의 계절별 배출원 구분에 쓰인 것으로 보임"
+    },
+    {
+     "term": "incremental lifetime cancer risk",
+     "ko": "초과 평생 발암위해도(ILCR)",
+     "def": "특정 물질에 평생 노출됐을 때 추가로 암이 발생할 확률을 노출량과 발암 기울기 계수로 계산한 값. 보통 10^-6~10^-4 범위를 허용·주의 기준으로 해석한다.",
+     "why": "흡입 발암위해 평가에 쓰였을 가능성이 있는 지표로 보임(원문 확인 필요)"
+    }
+   ],
+   "tags": [
+    "pahs",
+    "pm2.5",
+    "source apportionment",
+    "cancer risk",
+    "arid city"
+   ],
+   "n": 3,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.envpol.2026.129854",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Atmospheric wet deposition to coastal Bohai Rim ecosystems: An 11-year in situ record of precipitation chemistry, trends, and source apportionment",
+   "authors": [
+    "Xiaoyang Yang",
+    "Gang Li",
+    "Xiaohuan Wang",
+    "Deyu Ji",
+    "Manhua Wang",
+    "Jun He",
+    "Xiaojuan Xu",
+    "Yuesi Wang",
+    "Yuanguan Gao",
+    "Dongsheng Ji"
+   ],
+   "journal": "Environmental Pollution",
+   "journalAbbr": "Environ. Pollut.",
+   "publisher": "Elsevier",
+   "jif": 7.2,
+   "pubDate": "2027-01-01",
+   "created": "2027-01-01",
+   "doi": "10.1016/j.envpol.2026.129854",
+   "doiUrl": "https://doi.org/10.1016/j.envpol.2026.129854",
+   "url": "https://doi.org/10.1016/j.envpol.2026.129854",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": "http://libproxy.jnu.ac.kr/_Lib_Proxy_Url/https://doi.org/10.1016/j.envpol.2026.129854",
+   "subUrl": "https://doi.org/10.1016/j.envpol.2026.129854",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 7.0,
+   "termsAtmos": [
+    "deposition",
+    "source apportionment"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 4,
+   "summary": {
+    "oneLiner": "보하이 연안 생태계로의 습식 침적: 11년 현장 강수화학 기록의 추세와 배출원(초록 미확보)",
+    "question": "제목상 중국 보하이 연안(Bohai Rim)에서 11년간 현장 관측한 강수 화학 자료로 대기 습식 침적의 장기 추세와 배출원을 밝히려는 것으로 보임",
+    "dataMethod": "제목상 11년 장기 강수 시료의 이온 성분 분석, 추세 분석, 배출원 추정을 결합한 것으로 보임. 관측 지점 수·분석 성분·배출원 추정 기법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "중국의 SO2·NOx 저감 정책 기간과 겹치는 11년 기록이므로, 원문에서 황산염·질산염·암모늄 침적량 추세가 배출 저감과 어떻게 대응하는지 확인하면 배출 저감 효과를 침적 쪽에서 검증하는 사례로 쓸 수 있음. 한반도 서해안으로의 장거리 수송 해석에도 참고 가능",
+    "basis": "title",
+    "discuss": [
+     "강수량 변화가 침적량 추세를 가릴 수 있는데, 농도 추세와 침적 플럭스 추세를 어떻게 나눠 해석해야 배출 저감 효과를 볼 수 있을까?",
+     "SO2 저감으로 황산염 침적이 줄어도 암모늄·질산염이 남는다면 연안 생태계의 질소 부하 관리는 어디에 초점을 둬야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "wet deposition",
+     "ko": "습식 침적",
+     "def": "대기 중 기체·입자 오염물질이 비·눈·안개 등 강수에 녹거나 포획돼 지표로 제거되는 과정. 구름 내 세정과 구름 아래 세정으로 나뉘며, 건식 침적과 함께 대기 물질의 주요 제거 경로다.",
+     "why": "11년 관측의 대상 과정으로 보임"
+    },
+    {
+     "term": "sea-salt fraction",
+     "ko": "해염 기원 분율",
+     "def": "강수나 에어로졸 속 이온 중 해수에서 온 부분의 비율로, 보통 Na+ 등 기준 이온과 해수 이온비를 써서 계산한다. 나머지(비해염 성분)를 인위·토양 기원으로 해석하는 출발점이 된다.",
+     "why": "연안 강수의 배출원 구분에 쓰였을 가능성이 있는 개념으로 보임(원문 확인 필요)"
+    }
+   ],
+   "tags": [
+    "wet deposition",
+    "precipitation chemistry",
+    "long-term trend",
+    "source apportionment",
+    "bohai rim"
+   ],
+   "n": 4,
+   "featured": true
+  },
+  {
+   "id": "10.1016/j.scitotenv.2026.182488",
+   "category": "대기환경",
+   "preprint": false,
+   "title": "Air pollution and climate change as interconnected threats to food security, public health, and sustainable cities in Bangladesh",
+   "authors": [
+    "Israt Jahan",
+    "Muhammad Nurul Huda",
+    "Fatema-Tuz-Zohora",
+    "Mohammad Harun-Ur-Rashid"
+   ],
+   "journal": "Science of the Total Environment",
+   "journalAbbr": "STOTEN",
+   "publisher": "Elsevier",
+   "jif": null,
+   "pubDate": "2027-01-01",
+   "created": "2027-01-02",
+   "doi": "10.1016/j.scitotenv.2026.182488",
+   "doiUrl": "https://doi.org/10.1016/j.scitotenv.2026.182488",
+   "url": "https://doi.org/10.1016/j.scitotenv.2026.182488",
+   "pdfUrl": null,
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": "https://doi.org/10.1016/j.scitotenv.2026.182488",
+   "subLabel": "🏛️ ScienceDirect (전남대 계정)",
+   "focus": false,
+   "termsFocus": [],
+   "isOA": false,
+   "hasAbstract": false,
+   "score": 5.5,
+   "termsAtmos": [
+    "air pollution"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 5,
+   "summary": {
+    "oneLiner": "방글라데시에서 대기오염·기후변화가 식량안보·보건·도시 지속가능성에 주는 복합 위협(초록 미확보)",
+    "question": "제목상 방글라데시에서 대기오염과 기후변화를 서로 얽힌 위협으로 보고, 식량안보·공중보건·지속가능한 도시에 미치는 영향을 함께 다루려는 것으로 보임",
+    "dataMethod": "제목상 대기오염과 기후변화의 영향을 여러 부문에 걸쳐 종합한 연구로 보임. 리뷰인지 자료 분석인지, 사용 자료와 방법은 원문 확인 필요",
+    "findings": [
+     "초록 미제공 — 결과는 원문 확인 필요"
+    ],
+    "limitations": "초록 미확보로 판단 불가 — 원문 확인 필요",
+    "aiMethod": "해당 없음",
+    "benchmark": "대기오염 저감과 온실가스 감축을 함께 보는 공편익(co-benefit) 관점의 사례. 원문에서 오존·PM2.5가 작물 수확량과 건강에 주는 영향을 어떻게 수량화했는지, 저감 정책 제안이 있는지 확인할 것",
+    "basis": "title",
+    "discuss": [
+     "대기오염과 기후변화를 '얽힌 위협'으로 볼 때, 저감 정책에서 한쪽을 줄이면 다른 쪽이 늘어나는 상충(예: 황산염 감소에 따른 냉각 효과 감소)은 어떻게 다뤄야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "co-benefit",
+     "ko": "공편익",
+     "def": "한 정책이 원래 목표 외에 다른 분야에서도 이익을 주는 효과. 예를 들어 화석연료 감축은 온실가스와 함께 PM2.5·NOx를 줄여 건강 편익을 낸다.",
+     "why": "대기오염과 기후변화를 함께 다루는 관점의 틀로 보임"
+    }
+   ],
+   "tags": [
+    "air pollution",
+    "climate change",
+    "food security",
+    "public health",
+    "bangladesh"
+   ],
+   "n": 5,
+   "featured": true
+  },
+  {
+   "id": "arXiv:2612.50409",
+   "category": "대기환경",
+   "preprint": true,
+   "title": "MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Flux-Matched Lagrangian Transport",
+   "authors": [
+    "Matthew West",
+    "Nicole Riemer"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-31",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.50409",
+   "url": "https://arxiv.org/abs/2612.50409",
+   "pdfUrl": "https://arxiv.org/pdf/2612.50409",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.6,
+   "termsAtmos": [
+    "aerosol",
+    "black carbon",
+    "new particle formation"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 6,
+   "summary": {
+    "oneLiner": "개별 입자의 조성·배출 이력을 추적하는 첫 전 지구 입자분해 에어로졸 모델 MPAS-PartMC",
+    "question": "입자를 모드·크기 구간으로 묶고 같은 조성을 가정하는 기존 전 지구 에어로졸 모델의 한계를 넘어, 입자 하나하나의 조성과 배출 이력을 전 지구 규모로 추적할 수 있는가",
+    "dataMethod": "입자분해 모델 PartMC-MOSAIC를 MPAS-Atmosphere에 결합하고, 대기 질량 플럭스로 속도를 만드는 플럭스 정합 라그랑주 수송을 적용. 2022년을 120 km 해상도, 계산 입자 5,100만 개로 모의하고 지상 관측소·해양 영역 관측과 비교",
+    "findings": [
+     "5일 시험에서 지표 부근 입자 수 편차가 보간 바람장을 쓸 때 18%에서 플럭스 정합 수송으로 0.64%로 줄었음",
+     "100 nm보다 큰 입자 수는 18개 관측소 중 15곳과 10개 해양 영역 전부에서 관측의 2배 이내였으나, 해양의 작은 입자는 신규입자생성 부재로 부족하고 상층의 황산염·유기 에어로졸·블랙카본은 과다",
+     "과포화도 0.3%에서 오염·바이오매스 연소 지역 1 km 아래 구름응결핵은 대부분 3일 미만의 '젊은' 입자였고, 열대 태평양에서는 여러 대륙에서 왔으며 절반 이상이 2주보다 오래됨"
+    ],
+    "limitations": "신규입자생성(NPF)이 빠져 해양의 작은 입자가 부족하고, 상층 황산염·유기물·블랙카본이 과대 모의됨. 2022년 한 해 모의에 512 CPU 코어로 6일이 걸려 계산 비용이 큼",
+    "aiMethod": "해당 없음",
+    "benchmark": "입자마다 배출 이력이 남기 때문에, 특정 배출원(예: 선박·발전소 배가스)을 줄였을 때 구름응결핵과 복사 효과가 얼마나 바뀌는지를 혼합 상태 가정 없이 추적하는 저감 효과 평가에 쓸 수 있는 도구. 모드형 모델 결과와의 차이를 혼합 상태 가정의 불확도로 해석할 수 있음",
+    "basis": "abstract",
+    "gap": "신규입자생성 과정을 넣어 해양의 작은 입자 부족을 해소하고, 상층 황산염·유기물·블랙카본 과대 모의의 원인을 규명해야 함. 저자들은 혼합 상태 가정이 전 지구 구름응결핵·복사 효과 추정에 미치는 영향을 다음 과제로 제시",
+    "discuss": [
+     "구름응결핵의 나이가 오염 지역에서 3일 미만이라면, 배출 저감이 구름 특성에 반영되는 시간 규모도 그만큼 짧다고 볼 수 있을까?",
+     "계산 비용이 큰 입자분해 모델을, 모드형 모델의 혼합 상태 보정 계수를 만드는 '기준 모델'로 쓰는 방식은 현실적일까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "particle-resolved aerosol model",
+     "ko": "입자분해 에어로졸 모델",
+     "def": "에어로졸을 크기 구간이나 모드로 묶지 않고 대표 계산 입자 각각의 크기와 화학 조성을 따로 추적하는 모델. 혼합 상태를 가정 없이 모의할 수 있지만 계산 비용이 크다.",
+     "why": "PartMC-MOSAIC를 전 지구 모델에 결합한 핵심 구성 요소"
+    },
+    {
+     "term": "aerosol mixing state",
+     "ko": "에어로졸 혼합 상태",
+     "def": "여러 화학 성분이 입자 사이에 어떻게 나뉘어 있는지(각 성분이 따로 있는 외부 혼합, 한 입자에 섞인 내부 혼합)를 나타내는 특성. 흡습성·광흡수·구름응결핵 활성에 영향을 준다.",
+     "why": "바이오매스 연소 지역이 원격 해양보다 더 내부 혼합된 것으로 나타났고, 혼합 상태 가정의 영향을 시험하는 것이 모델의 목적"
+    },
+    {
+     "term": "Lagrangian transport model",
+     "ko": "라그랑주 수송 모델",
+     "def": "고정 격자에서 농도를 계산하는 대신 공기 덩어리나 입자를 바람을 따라 이동시키며 추적하는 수송 방식. 기원·이력 추적에 유리하다.",
+     "why": "질량 플럭스에 맞춘 속도로 계산 입자를 이동시켜 입자 수 편차를 크게 줄임"
+    }
+   ],
+   "tags": [
+    "particle-resolved model",
+    "aerosol mixing state",
+    "cloud condensation nuclei",
+    "lagrangian transport",
+    "global model"
+   ],
+   "n": 6
+  },
+  {
+   "id": "arXiv:2612.51016",
+   "category": "대기환경",
+   "preprint": true,
+   "title": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+   "authors": [
+    "Hamed Fahandezh Sadi",
+    "Fan Yang",
+    "Jesse Anderson",
+    "Kamal Kant Chandrakar",
+    "Suryadev Pratap Singh",
+    "Swafuva Varappillikudy Sulaiman",
+    "Jae Min Yeom",
+    "Will Cantrell",
+    "Raymond A. Shaw"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-31",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.51016",
+   "url": "https://arxiv.org/abs/2612.51016",
+   "pdfUrl": "https://arxiv.org/pdf/2612.51016",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 5.6,
+   "termsAtmos": [
+    "aerosol",
+    "haze"
+   ],
+   "termsAi": [],
+   "titleOnly": false,
+   "rank": 7,
+   "summary": {
+    "oneLiner": "임계 과포화 아래 구름에서 액적 활성화를 과포화 요동에 의한 에너지 장벽 넘기로 정량화",
+    "question": "평균 과포화도가 쾰러 임계값보다 낮은 약한 강제·고농도 오염 구름에서, 난류 과포화 요동이 일으키는 액적 활성화를 통계물리의 잡음 구동 장벽 넘기 과정으로 기술할 수 있는가",
+    "dataMethod": "정상 상태 대류-구름 챔버 실험과 헤이즈 입자를 다룰 수 있는 미세물리를 넣은 큰에디모사(LES)를 결합해, 건조 에어로졸 크기·주입량에 따른 헤이즈 모드와 구름 모드의 공존을 분석. LES 과포화 통계와 응결 성장식에서 얻은 운동학적 퍼텐셜로 장벽 높이 ΔU를 정의",
+    "findings": [
+     "실험과 LES 모두에서 에어로졸 주입을 늘리면 두 모드 사이 크기 분포의 골이 더 작은 습윤 직경으로 이동했고, 이는 쾰러 항을 쓴 결정론적 정상 성장으로 설명되지 않음",
+     "평균 과포화도가 0과 임계값 사이일 때 헤이즈 입자당 순 활성화율이 장벽 높이와 과포화 분산의 비에 지수적으로 의존하는 볼츠만 인자 형태를 보임",
+     "이 지수 관계에서 추정한 과포화 요동 시간규모는 약 160초로, 챔버 대류의 대규모 순환 시간과 같은 규모"
+    ],
+    "limitations": "챔버·LES의 정상 상태 조건에서 얻은 틀이며, 모델에서 벗어나는 구간은 이봉 분포가 헤이즈 우세 상태로 무너지는 전이로 해석됨 — 실제 대기 구름에의 적용성은 초록상 검증되지 않음",
+    "aiMethod": "해당 없음",
+    "benchmark": "고농도 오염 조건에서 에어로졸 증가가 구름 액적 수를 늘리는 효과가 포화되는 현상을 해석하는 물리 틀. 배출 저감으로 에어로졸이 줄 때 구름 활성화가 어떻게 바뀌는지 모수화할 때 과포화 요동 항을 고려해야 함을 시사",
+    "basis": "abstract",
+    "gap": "제시한 장벽 넘기 틀을 최근 발표된 과포화 아격자 알고리즘과 결합해 대기 모델의 활성화 모수화로 구현·검증하는 것이 후속 과제",
+    "discuss": [
+     "오염이 심할수록 평균 과포화도가 낮아진다면, 배출 저감으로 에어로졸이 줄 때 활성화되는 입자 비율은 선형이 아니라 급격히 바뀔 수 있을까?",
+     "챔버에서 얻은 약 160초의 요동 시간규모를 실제 층운·적운에 옮길 때 무엇을 근거로 다시 정해야 할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "Köhler theory",
+     "ko": "쾰러 이론",
+     "def": "용질 효과(라울 법칙)와 곡률 효과(켈빈 효과)를 합쳐, 에어로졸 입자 위 평형 수증기 과포화도를 입자 크기의 함수로 나타내는 이론. 곡선의 최댓값이 활성화에 필요한 임계 과포화도다.",
+     "why": "평균 과포화도가 이 임계값보다 낮은데도 활성화가 일어나는 현상을 다루는 기준"
+    },
+    {
+     "term": "large-eddy simulation",
+     "ko": "큰에디모사(LES)",
+     "def": "난류의 큰 소용돌이는 직접 계산하고 격자보다 작은 규모만 모수화하는 수치 모사 기법. 경계층·구름의 난류 구조를 수십 m 해상도로 재현한다.",
+     "why": "챔버 실험과 함께 과포화 요동 통계를 얻는 데 쓰임"
+    },
+    {
+     "term": "cloud condensation nuclei",
+     "ko": "구름응결핵(CCN)",
+     "def": "주어진 과포화도에서 활성화해 구름 방울로 자랄 수 있는 에어로졸 입자. 크기와 흡습성(조성)에 따라 활성화 여부가 정해진다.",
+     "why": "어떤 입자가 헤이즈로 남고 어떤 입자가 구름 방울이 되는지를 가르는 대상"
+    }
+   ],
+   "tags": [
+    "droplet activation",
+    "supersaturation fluctuation",
+    "köhler theory",
+    "cloud chamber",
+    "large-eddy simulation"
+   ],
+   "n": 7
+  },
+  {
+   "id": "arXiv:2612.49687",
+   "category": "AI×환경(벤치마킹)",
+   "preprint": true,
+   "title": "Effective climate simulations underpin AI-based ENSO prediction",
+   "authors": [
+    "Jianan Wei",
+    "Yipeng Chen",
+    "Chenxi Yu",
+    "Wen Xu",
+    "Yi Yang",
+    "Xianyao Chen",
+    "Wenguan Wang"
+   ],
+   "journal": "arXiv (preprint)",
+   "journalAbbr": "arXiv",
+   "publisher": "Cornell University",
+   "jif": null,
+   "pubDate": "2026-12-31",
+   "created": null,
+   "doi": null,
+   "doiUrl": "https://arxiv.org/abs/2612.49687",
+   "url": "https://arxiv.org/abs/2612.49687",
+   "pdfUrl": "https://arxiv.org/pdf/2612.49687",
+   "oaLanding": null,
+   "proxyUrl": null,
+   "subUrl": null,
+   "subLabel": null,
+   "focus": false,
+   "termsFocus": [],
+   "isOA": true,
+   "hasAbstract": true,
+   "score": 7.6,
+   "termsAtmos": [],
+   "termsAi": [
+    "ai",
+    "artificial intelligence",
+    "neural networks"
+   ],
+   "titleOnly": false,
+   "rank": 8,
+   "summary": {
+    "oneLiner": "관측 제약 기여도로 고른 기후모의 3개만으로 전체 아카이브의 AI ENSO 예측 성능 회복",
+    "question": "AI 기후예측에서 학습용 기후모의 아카이브를 늘리면 예측이 좋아진다는 가정 대신, 각 모의가 실제 관측 기후로 옮겨지는 예측 정보를 얼마나 담고 있는지 평가할 수 있는가",
+    "dataMethod": "21개 모의로 된 다중모델 아카이브에 대해, 관측으로 제약한 틀로 모의별 예측 관련 지식 기여도를 산정. 기여도 상·하위 부분집합으로 신경망을 학습해 ENSO 예측 성능을 비교하고, 독립적 물리 진단으로 모의 특성을 확인",
+    "findings": [
+     "예측 지식의 분포가 모의마다 매우 고르지 않았고, 기여도 상위 3개 모의만으로 학습한 신경망이 봄철 예측성 장벽을 넘는 장기 선행시간까지 전체 아카이브 수준의 성능을 회복",
+     "같은 크기의 하위 기여 부분집합은 성능이 크게 낮았고, 상위 3개를 빼면 나머지 18개로 학습해도 장기 예측 성능을 회복하지 못함",
+     "상위 모의들은 상층 해양 열 전조에서 지표 ENSO 발달로 이어지는 진행을 더 일관되게 재현"
+    ],
+    "limitations": "ENSO 한 현상과 21개 모의 아카이브에 한정된 결과로, 다른 기후 현상·더 큰 아카이브로의 일반화는 초록상 확인되지 않음",
+    "aiMethod": "신경망 기반 ENSO 예측 + 관측 제약 기여도 산정으로 학습 자료(기후모의) 선별, 부분집합 학습·제거 실험으로 기여도 검증",
+    "benchmark": "대기질 AI 예측에서도 여러 CTM 출력·재분석·배출 시나리오를 무작정 합치기보다 관측으로 제약한 기여도로 학습 자료를 고르고, 상위·하위 부분집합 학습 및 제거(ablation) 실험으로 검증하는 설계를 그대로 따라 해 볼 수 있음",
+    "basis": "abstract",
+    "gap": "학습 자료를 양이 아니라 정보 내용·역학적 충실도로 설계하는 원칙을 다른 기후 현상과 더 큰 아카이브에 적용해 검증하는 것이 후속 과제",
+    "discuss": [
+     "대기질 예측에서 '기여도 높은 모의'를 고르는 관측 제약으로 무엇(지상 PM2.5, 위성 AOD, 배출 인벤토리)을 쓰는 것이 적절할까?"
+    ]
+   },
+   "concepts": [
+    {
+     "term": "ENSO",
+     "ko": "엘니뇨-남방진동(ENSO)",
+     "def": "열대 태평양 해수면 온도와 대기 순환이 수년 주기로 함께 변동하는 현상으로, 따뜻한 위상(엘니뇨)과 찬 위상(라니냐)이 번갈아 나타나 전 지구 기상에 영향을 준다.",
+     "why": "AI 모델의 예측 대상"
+    },
+    {
+     "term": "spring predictability barrier",
+     "ko": "봄철 예측성 장벽",
+     "def": "북반구 봄을 지나는 ENSO 예측의 성능이 급격히 떨어지는 현상. 봄철에 열대 해양-대기 결합이 약하고 작은 교란에 민감해지는 것이 원인으로 꼽힌다.",
+     "why": "상위 3개 모의로 학습한 모델이 이 장벽을 넘는 장기 예측 성능을 유지"
+    },
+    {
+     "term": "transfer learning",
+     "ko": "전이학습",
+     "def": "한 자료(원천 영역)에서 학습한 모델의 지식을 다른 자료(목표 영역)에 옮겨 쓰는 기계학습 방식. 목표 자료가 적을 때 성능을 높인다.",
+     "why": "기후모의로 학습한 지식이 관측 기후로 얼마나 옮겨지는지가 연구의 핵심 질문"
+    }
+   ],
+   "tags": [
+    "enso",
+    "training data selection",
+    "climate simulation",
+    "transfer learning",
+    "neural network"
+   ],
+   "n": 8
+  }
+ ]
+}
